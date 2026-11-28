@@ -1,0 +1,63 @@
+{
+  "problem_id": "mo-258111",
+  "title": "When does this linear matrix equation have a unique symmetric, positive definite solution?",
+  "source_url": "https://mathoverflow.net/questions/258111/when-does-this-linear-matrix-equation-have-a-unique-symmetric-positive-definite",
+  "source_kind": "MathOverflow",
+  "mathematical_status": "known negative answer, observed in Andreas Thom comments in 2016/2017",
+  "known_evidence": {
+    "comment_ids": [
+      636998,
+      638810
+    ],
+    "comment_638810_date": "2017-01-06",
+    "last_question_edit": "2016-12-29",
+    "question_is_answered": true
+  },
+  "site_status": "Awaiting first Lean statement; site generic classification open is not a current mathematical-status check",
+  "result": "For every positive dimension n, skew-symmetric real A,N and positive definite Q, no positive definite X solves XA−AX+NᵀXN+Q=0.",
+  "stronger_helper": "For arbitrary real A,N and positive definite Q, there is no positive semidefinite X solving the same equation.",
+  "formalization_note": "Positive dimension n>0 is explicit; Matrix.PosDef includes symmetry for real matrices. Current source contains one N, with no N_i family.",
+  "verification": {
+    "standalone": "Lean kernel accepted",
+    "exact_type": "Lean kernel accepted for type_of% @OMA.S_mo_258111.main",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "statement_lint": true,
+    "proof_lint": true,
+    "upstream_submission": "not submitted by agent",
+    "upstream_acceptance": "not claimed"
+  },
+  "statement_placeholder": "Only the proposed statement stub and exact-type test fixture contain the mandatory statement hole; the standalone and submission proof are complete and do not depend on sorryAx.",
+  "files": {
+    "Standalone.lean": {
+      "sha256": "12680dbb45f72f0fcf16cdedfbaaab10e661c10f0be9a241c32e28fe819238f1"
+    },
+    "ExactCheck.lean": {
+      "sha256": "1549f403fa2b5d9a1d5aa0ad2554af4f2250adbd25025116cf72654cf50a1819"
+    },
+    "submission/statements/mo-258111.lean": {
+      "sha256": "b4b8346b2321ccf19e7ab8668d14b1f0984d9d230ee2c83266cd299a556aa102"
+    },
+    "submission/proofs/mo-258111.lean": {
+      "sha256": "8468c8338856da31b61b24e8c93cbe2f7e5b1db40ec5221a079f547d797ddbba"
+    },
+    "exact-validation.log": {
+      "sha256": "9b08bead35581b853c5028c82b95976e3b56aaaf63e6fd3577c27193098dcf8b"
+    },
+    "statement-lint.json": {
+      "sha256": "5ad5393a9c5f48038e2cead7c7c7fb289fb4a2361f0a1c28a1892fc0ff09cd66"
+    },
+    "proof-lint.json": {
+      "sha256": "311ea244fe7621759e99c274afb22c0efcfe33fd3575caa81245455edb4fe103"
+    },
+    "source-question.json": {
+      "sha256": "59c57f75c5815f3960d641f1a39565b3427feeb06ec60255827eccba190e9e90"
+    },
+    "source-comments.json": {
+      "sha256": "5f567491c0fcca3bce6a3a2220c5abb81904fa63a3b8607ea0dbd5016349e542"
+    }
+  }
+}
