@@ -1,0 +1,73 @@
+{
+  "problem_id": "mo-473367",
+  "title": "Nonnegative signed-graph cuts do not force a positive-semidefinite Laplacian",
+  "result": "disproof",
+  "classification": "Known counterexample independently formalized; no novelty claim",
+  "standalone_file": "/workspace/scratch/15ab6170a90b/agents/01/mo-473367.lean",
+  "statement_file": "/workspace/scratch/15ab6170a90b/agents/01/statement-mo-473367.lean",
+  "submission_file": "/workspace/scratch/15ab6170a90b/agents/01/proof-mo-473367.lean",
+  "audit_file": "/workspace/scratch/15ab6170a90b/agents/01/AuditTriangle.lean",
+  "audit_log": "/workspace/scratch/15ab6170a90b/agents/01/check-triangle.log",
+  "lean_version": "4.33.1",
+  "lean_options": [
+    "autoImplicit=false"
+  ],
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "statement_matches_original": true,
+  "witness": {
+    "A": [
+      [
+        0,
+        1,
+        -1
+      ],
+      [
+        1,
+        0,
+        1
+      ],
+      [
+        -1,
+        1,
+        0
+      ]
+    ],
+    "L": [
+      [
+        0,
+        -1,
+        1
+      ],
+      [
+        -1,
+        2,
+        -1
+      ],
+      [
+        1,
+        -1,
+        0
+      ]
+    ],
+    "x": [
+      1,
+      0,
+      -1
+    ],
+    "quadratic_value": -2,
+    "nontrivial_cut_values": [
+      0,
+      2
+    ]
+  },
+  "source_url": "https://mathoverflow.net/questions/473367/positive-semidefiniteness-of-laplacian-of-signed-graph",
+  "source_reference": "David Roberson answer, 5 July 2024",
+  "brief_file": "/workspace/scratch/15ab6170a90b/agents/01/mo-473367-brief.txt",
+  "upstream_status": "External proof PRs #9884 and #10326 already pending per root; do not duplicate upstream submission",
+  "excluded_candidate": "mse-3707157 excluded because original explicitly requests a non-witness proof, but formal statement forgets that methodological requirement.",
+  "standalone_sha256": "a1b9b04bbf3c50703ea13fcaacaf9032a9a24400c6c577327be2f516e679a8dc"
+}

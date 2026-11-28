@@ -1,0 +1,7 @@
+MO 260186: the proposed variance information gives no positive lower bound on total variation.
+
+For C>0 and delta>0, put epsilon=min(delta/4,1/4), a=sqrt(C/(2epsilon)), P=Dirac(0), Q=(1-2epsilon)Dirac(0)+epsilon Dirac(1)+epsilon Dirac(-1), and f(x)=a*x. Both means are zero. The variances are respectively 0 and 2epsilon*a^2=C. The total variation distance is at most 2epsilon<delta (in fact equality), and f is continuous. All needed integrals are finite because the measures have finite support.
+
+This is a formalization of the known construction given by Nate Eldredge in MathOverflow answer 260188 to question 260186, not a new research discovery. The finite-support scaling of f instead of atom locations is equivalent to the source construction.
+
+Sources: https://mathoverflow.net/questions/260186 and https://mathoverflow.net/a/260188

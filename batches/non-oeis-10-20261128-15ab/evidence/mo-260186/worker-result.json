@@ -1,0 +1,27 @@
+{
+  "problem_id": "mo-260186",
+  "worker": "solve_07",
+  "status": "verified",
+  "verification_session_id": 57028,
+  "standalone": "mo-260186.lean",
+  "submission": "proof-mo-260186.lean",
+  "statement": "statement-mo-260186.lean",
+  "exact_check": "ExactCheck.lean",
+  "log": "compile.log",
+  "source": "https://mathoverflow.net/questions/260186",
+  "answer": "https://mathoverflow.net/a/260188",
+  "attribution": "Nate Eldredge, known counterexample construction",
+  "summary": "For arbitrary C,\u03b4>0, equal means and variances0,C coexist with total variation<\u03b4.",
+  "publication": "none; root handles",
+  "axioms": null,
+  "root_completed": true,
+  "root_fixes": "Explicit scalar-action simplification and real coercions; explicit finite-measure rewrites; namespace opens.",
+  "audit_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "exact_audit_log": "exact-verification.log",
+  "lean_version": "4.33.1",
+  "original_statement_unchanged": true
+}

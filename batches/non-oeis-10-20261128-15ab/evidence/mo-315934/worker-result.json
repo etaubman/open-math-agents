@@ -1,0 +1,23 @@
+{
+  "id": "mo-315934",
+  "result": "disproved",
+  "source_url": "https://mathoverflow.net/questions/315934",
+  "statement_file": "/workspace/scratch/15ab6170a90b/agents/05/statement-mo-315934.lean",
+  "standalone_file": "/workspace/scratch/15ab6170a90b/agents/05/mo-315934.lean",
+  "submission_file": "/workspace/scratch/15ab6170a90b/agents/05/proof-mo-315934.lean",
+  "source_matches_statement": true,
+  "known_result": true,
+  "audit_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "existing_upstream_proof_pr": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/16188",
+  "existing_upstream_proof_pr_state": "open, unmerged (checked 2026-11-28)",
+  "notes": "Independent exact-target proof of nonrepresentability of the finite-order-element functor. Source asks yes/no and conjectures no. Universal element has finite positive order n; naturality forces each torsion element in each group to have order dividing n, contradicted by a generator of Z/(n+1). Existing upstream PR makes this an independent formalization rather than a new first submission.",
+  "standalone_theorem": "OMA.S_mo_315934.not_representable",
+  "exact_theorem": "OMA.disproof",
+  "statement_sha256": "b3049cda7928768e78cb725dd6368b05e4da526135a01afb7c3829b0639cba95",
+  "exact_check_status": "Initial exact-target check passed with allowed axioms. Later redundant autoImplicit=false recheck cancelled on parent request; parent performs final audit.",
+  "exact_log_status": "Initial log was overwritten by cancelled redundant recheck; initial successful output was recorded in agent tool history and reported to parent. Standalone verification.log and lint-verification.json are complete."
+}

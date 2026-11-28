@@ -1,0 +1,112 @@
+[
+  {
+    "pr": 9884,
+    "url": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/9884",
+    "author": "hehz2020",
+    "state": "open",
+    "merged": false,
+    "title": "mo-473367",
+    "head_sha": "0d3e4ed8f0dc4ab5c7fdb53d9cfd908fae8e3a6e",
+    "checked_date": "2026-11-28"
+  },
+  {
+    "pr": 10326,
+    "url": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/10326",
+    "author": "justusklocke-cloud",
+    "state": "open",
+    "merged": false,
+    "title": "mo-473367",
+    "head_sha": "ccde3f705306d9c74e64f03e8d4dd964cb821349",
+    "checked_date": "2026-11-28"
+  },
+  {
+    "pr": 10339,
+    "url": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/10339",
+    "author": "physbuzz",
+    "state": "open",
+    "merged": false,
+    "title": "mo-359937",
+    "head_sha": "af808a284db653ac6ff101a7a2b23fbc3d4e94ea",
+    "checked_date": "2026-11-28"
+  },
+  {
+    "pr": 10423,
+    "url": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/10423",
+    "author": "ivillar",
+    "state": "open",
+    "merged": false,
+    "title": "mo-412446",
+    "head_sha": "c01a9808c17811a0bf1e8707cd35978ae7bf5a1a",
+    "checked_date": "2026-11-28"
+  },
+  {
+    "pr": 14708,
+    "url": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/14708",
+    "author": "ivillar",
+    "state": "open",
+    "merged": false,
+    "title": "mse-3679252",
+    "head_sha": "1e1abd98a3f1f9038fff902035e5f14e98a60fea",
+    "checked_date": "2026-11-28"
+  },
+  {
+    "pr": 16188,
+    "url": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/16188",
+    "author": "AkiRA-COM-FP",
+    "state": "open",
+    "merged": false,
+    "title": "mo-315934",
+    "head_sha": "e01e3db20d0513eda6ff484cca48167b8775f5f8",
+    "checked_date": "2026-11-28"
+  },
+  {
+    "pr": 10059,
+    "url": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/10059",
+    "author": "justusklocke-cloud",
+    "state": "open",
+    "merged": false,
+    "title": "mo-424348",
+    "head_sha": "2d45bf4822e54270eeb18b59bcfc640e5313550f",
+    "checked_date": "2026-11-28"
+  },
+  {
+    "pr": 17670,
+    "url": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/17670",
+    "author": "AkiRA-COM-FP",
+    "state": "open",
+    "merged": false,
+    "title": "mo-260186",
+    "head_sha": "4a60210d94f59ac7a3ff4a746c3946b0813d786b",
+    "checked_date": "2026-11-28"
+  },
+  {
+    "pr": 10106,
+    "url": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/10106",
+    "author": "justusklocke-cloud",
+    "state": "open",
+    "merged": false,
+    "title": "mo-298064",
+    "head_sha": "337075e94c5ba033811915e47dae9caa50c744ec",
+    "checked_date": "2026-11-28"
+  },
+  {
+    "pr": 15464,
+    "url": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/15464",
+    "author": "ivillar",
+    "state": "open",
+    "merged": false,
+    "title": "mo-328122",
+    "head_sha": "5339ee0ec7bfa99362c4b4988623a56e301152df",
+    "checked_date": "2026-11-28"
+  },
+  {
+    "pr": 17629,
+    "url": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/17629",
+    "author": "AkiRA-COM-FP",
+    "state": "open",
+    "merged": false,
+    "title": "mo-143188",
+    "head_sha": "4492e708ad6ad003d9ec148648543d9eddea552f",
+    "checked_date": "2026-11-28"
+  }
+]

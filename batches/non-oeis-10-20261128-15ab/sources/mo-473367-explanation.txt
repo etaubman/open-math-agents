@@ -1,0 +1,6 @@
+The implication is false. Use the complete signed triangle with positive edges 0--1 and 1--2 and negative edge 0--2. Every nonempty proper cut has total weight 0 or 2. Its adjacency matrix is [[0,1,-1],[1,0,1],[-1,1,0]] and its Laplacian is [[0,-1,1],[-1,2,-1],[1,-1,0]]. At x=(1,0,-1), the Laplacian quadratic form equals -2, so the Laplacian is not positive semidefinite. The Lean proof verifies all finite cut cases and the exact real quadratic form, then refutes the precise universal statement.
+
+This formalizes a known counterexample already described by David Roberson on MathOverflow, 5 July 2024. It is not a new mathematical discovery. The source's displayed matrix has sign inconsistencies, so the proof uses an independently calculated adjacency/Laplacian pair and checks it exactly.
+
+Source: https://mathoverflow.net/questions/473367/positive-semidefiniteness-of-laplacian-of-signed-graph
+Status: locally kernel-checked with Lean 4.33.1, autoImplicit=false, axioms only propext, Classical.choice, Quot.sound. External pending PRs already exist, so publish this independent result in the user's proof bundle without another duplicate upstream PR.

@@ -1,0 +1,16 @@
+{
+  "id": "mo-412446",
+  "result": "proved",
+  "source_url": "https://mathoverflow.net/questions/412446",
+  "statement_file": "/workspace/scratch/15ab6170a90b/agents/03/statement-mo-412446.lean",
+  "standalone_file": "/workspace/scratch/15ab6170a90b/agents/03/mo-412446.lean",
+  "submission_file": "/workspace/scratch/15ab6170a90b/agents/03/proof-mo-412446.lean",
+  "source_matches_statement": true,
+  "known_result": true,
+  "audit_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "notes": "Exact target; all real inverse temperatures and arbitrary real energy vectors. Nonempty proper subsets required."
+}

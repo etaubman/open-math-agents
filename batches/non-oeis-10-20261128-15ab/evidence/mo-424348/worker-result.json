@@ -1,0 +1,107 @@
+{
+  "id": "mo-424348",
+  "result": "disproved",
+  "source_url": "https://mathoverflow.net/questions/424348",
+  "statement_file": "/workspace/scratch/15ab6170a90b/agents/06/statement-mo-424348.lean",
+  "standalone_file": "/workspace/scratch/15ab6170a90b/agents/06/mo-424348.lean",
+  "submission_file": "/workspace/scratch/15ab6170a90b/agents/06/proof-mo-424348.lean",
+  "exact_check_file": "/workspace/scratch/15ab6170a90b/agents/06/ExactCheck.lean",
+  "exact_verification_log": "/workspace/scratch/15ab6170a90b/agents/06/exact-verification.log",
+  "source_matches_statement": true,
+  "known_result": true,
+  "audit_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "lean_version": "4.33.1",
+  "autoImplicit": false,
+  "exact_check_exit_code": 0,
+  "static_lint": {
+    "file": "proofs/mo-424348.lean",
+    "type": "proof",
+    "problem": "mo-424348",
+    "ok": true,
+    "kind": "open",
+    "polarity": "disproof",
+    "theorem": "OMA.disproof",
+    "imports": "OMAStatements.S_mo_424348",
+    "errors": [],
+    "decl": "OMA.S_mo_424348.main"
+  },
+  "existing_upstream_proof_pr": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/10059",
+  "notes": "Explicit n=4,d=2 construction. Complete standalone body is included verbatim in successful exact-target audit, so all helper lemmas and final disproof were checked. Earlier standalone-only checks timed out during host contention; no separate standalone success is claimed. No upstream duplicate PR or lease created.",
+  "witness": {
+    "points": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        4,
+        16
+      ]
+    ],
+    "normals": [
+      [
+        1,
+        -1
+      ],
+      [
+        2,
+        -1
+      ],
+      [
+        3,
+        -1
+      ],
+      [
+        4,
+        -1
+      ],
+      [
+        5,
+        -1
+      ],
+      [
+        6,
+        -1
+      ]
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        3
+      ]
+    ]
+  },
+  "proof_sha256": "ed7babe5100abb8ada2d9b2d309ca38554d4a408a16552a661cc3cca46769e40"
+}

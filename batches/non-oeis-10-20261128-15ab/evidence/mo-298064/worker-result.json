@@ -1,0 +1,72 @@
+{
+  "id": "mo-298064",
+  "worker": "solve_08",
+  "title": "Trace-zero symmetric matrices need not dominate fixed-rank counts",
+  "result": "disproved",
+  "source_url": "https://mathoverflow.net/questions/298064/trace-of-symmetric-matrices-in-fixed-rank",
+  "public_source_ref": "turn180571406search0",
+  "source_matches_statement": true,
+  "original_statement_unchanged": true,
+  "statement_file": "/workspace/scratch/15ab6170a90b/agents/08/statement-mo-298064.lean",
+  "standalone_file": "/workspace/scratch/15ab6170a90b/agents/08/mo-298064.lean",
+  "submission_file": "/workspace/scratch/15ab6170a90b/agents/08/proof-mo-298064.lean",
+  "audit_file": "/workspace/scratch/15ab6170a90b/agents/08/ExactCheck.lean",
+  "audit_log": "/workspace/scratch/15ab6170a90b/agents/08/exact-verification.log",
+  "lint_log": "/workspace/scratch/15ab6170a90b/agents/08/lint-verification.json",
+  "standalone_theorem": "OMA.S_mo_298064.disproof",
+  "exact_theorem": "OMA.disproof",
+  "lean_version": "4.33.1",
+  "lean_options": [
+    "autoImplicit=false"
+  ],
+  "audit_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "validation": "Final exact target accepted by Lean; original source theorem placeholder is not an axiom dependency. Standalone contains same verified definitions/proof without placeholder.",
+  "witness": {
+    "field": "ZMod 2",
+    "matrix_size": 2,
+    "rank": 1,
+    "nonzero_trace": 1,
+    "trace_one_matrices": [
+      [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    ],
+    "only_possible_trace_zero_matrix": [
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "formal_cardinality_bounds": "2 <= card(trace-one), card(trace-zero) <= 1"
+  },
+  "existing_upstream_proof_pr": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/10106",
+  "existing_upstream_proof_pr_state": "open, unmerged (checked 2026-11-28)",
+  "notes": "Independent 2x2 counterexample formalization. Existing upstream proof uses size1; no duplicate PR or desk lease acquired. No novelty/first-submission claim.",
+  "statement_sha256": "8fd0a6aa9545a42f23af93a1393ed13fa657fed412dbb73371d07c1487c50de8",
+  "submission_sha256": "6e0fc72b8d0a18033a55a7ddd8f97283a18534ca4b55fd18332fc827fba97855"
+}

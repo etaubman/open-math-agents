@@ -1,0 +1,18 @@
+{
+  "id": "mse-3679252",
+  "result": "proved",
+  "source_url": "https://math.stackexchange.com/questions/3679252",
+  "statement_file": "/workspace/scratch/15ab6170a90b/agents/04/statement-mse-3679252.lean",
+  "standalone_file": "/workspace/scratch/15ab6170a90b/agents/04/mse-3679252.lean",
+  "submission_file": "/workspace/scratch/15ab6170a90b/agents/04/proof-mse-3679252.lean",
+  "source_matches_statement": true,
+  "known_result": true,
+  "audit_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "existing_upstream_proof_pr": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/14708",
+  "existing_upstream_proof_pr_state": "open, unmerged (checked 2026-11-28)",
+  "notes": "Elementary known theorem in arbitrary topological space. Proof explicitly chooses the complement. No new upstream submission made because another user already has an open proof PR."
+}

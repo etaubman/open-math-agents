@@ -1,0 +1,194 @@
+{
+  "batch_id": "non-oeis-10-20261128-15ab",
+  "date": "2026-11-28",
+  "lean_version": "4.33.1",
+  "mathlib_commit": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "allowed_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "results": [
+    {
+      "worker": "01",
+      "id": "mo-473367",
+      "title": "Nonnegative cuts do not imply a positive semidefinite signed Laplacian",
+      "polarity": "disproof",
+      "existing_prs": [
+        9884,
+        10326
+      ],
+      "source_url": "https://mathoverflow.net/questions/473367",
+      "standalone_file": "NonOeisTen/Result01.lean",
+      "submission_file": "submissions/mo-473367.lean",
+      "original_statement_file": "original-statements/mo-473367.lean",
+      "exact_theorem": "OMA.Batch01.disproof",
+      "standalone_sha256": "a1b9b04bbf3c50703ea13fcaacaf9032a9a24400c6c577327be2f516e679a8dc",
+      "original_statement_sha256": "271b4b2f167ebb9d5baa22e13683639a479d818607b502d81d34db323d151202",
+      "submission_sha256": "90208eb3169ae1df73f557f14670284265dd3720d23c25ce58c87cd17a72ae33",
+      "original_statement_bytes_match_repository": true
+    },
+    {
+      "worker": "02",
+      "id": "mo-359937",
+      "title": "Orthogonal matrices with cubic symmetry need not have equal entry magnitudes",
+      "polarity": "disproof",
+      "existing_prs": [
+        10339
+      ],
+      "source_url": "https://mathoverflow.net/questions/359937",
+      "standalone_file": "NonOeisTen/Result02.lean",
+      "submission_file": "submissions/mo-359937.lean",
+      "original_statement_file": "original-statements/mo-359937.lean",
+      "exact_theorem": "OMA.Batch02.disproof",
+      "standalone_sha256": "6c16b73c74388f758c73a30b9057d760b04c4921d46608e83b544f5b6f623300",
+      "original_statement_sha256": "96cb19681ea5dcee2339bfeaf0b85d71fb4d0e892186d1ad0562265d985badbf",
+      "submission_sha256": "73131233c3a71c57cef87cec45fdbafa316e6b757e2dc8668cd4d31c0615be12",
+      "original_statement_bytes_match_repository": true
+    },
+    {
+      "worker": "03",
+      "id": "mo-412446",
+      "title": "Restricting a Boltzmann distribution increases the probability product",
+      "polarity": "solution",
+      "existing_prs": [
+        10423
+      ],
+      "source_url": "https://mathoverflow.net/questions/412446",
+      "standalone_file": "NonOeisTen/Result03.lean",
+      "submission_file": "submissions/mo-412446.lean",
+      "original_statement_file": "original-statements/mo-412446.lean",
+      "exact_theorem": "OMA.Batch03.solution",
+      "standalone_sha256": "a9a7281a10b074f551ac1ef7d5eba468382a682d723a694a09c848166fef79a5",
+      "original_statement_sha256": "5019b0f6c5f895136fb6a543146edbc17bfb34d9e9a42cea95a897fa9c6299eb",
+      "submission_sha256": "29b4fe3ed025ed317a5a00db22dea46aaa4c776cbf06634ffca2da37e27d51bd",
+      "original_statement_bytes_match_repository": true
+    },
+    {
+      "worker": "04",
+      "id": "mse-3679252",
+      "title": "Closed nowhere dense sets are boundaries of open sets",
+      "polarity": "solution",
+      "existing_prs": [
+        14708
+      ],
+      "source_url": "https://math.stackexchange.com/questions/3679252",
+      "standalone_file": "NonOeisTen/Result04.lean",
+      "submission_file": "submissions/mse-3679252.lean",
+      "original_statement_file": "original-statements/mse-3679252.lean",
+      "exact_theorem": "OMA.Batch04.solution",
+      "standalone_sha256": "19e56124574c263e2670df599291ae74ae73246e7de4cfcf0c5fa1d312e7f24e",
+      "original_statement_sha256": "634be2861de93fdbe9b91cc8bcb14f9ff81a641b036308dea1f59160ec7a1ef0",
+      "submission_sha256": "fb296ee433bfedeace09dd79eb63b37e72f294dfcd208a37519e5e322e3381a0",
+      "original_statement_bytes_match_repository": true
+    },
+    {
+      "worker": "05",
+      "id": "mo-315934",
+      "title": "The functor of torsion elements is not representable",
+      "polarity": "disproof",
+      "existing_prs": [
+        16188
+      ],
+      "source_url": "https://mathoverflow.net/questions/315934",
+      "standalone_file": "NonOeisTen/Result05.lean",
+      "submission_file": "submissions/mo-315934.lean",
+      "original_statement_file": "original-statements/mo-315934.lean",
+      "exact_theorem": "OMA.Batch05.disproof",
+      "standalone_sha256": "4ea3ea10d78406e2a74da66424cd21aa059034b2313ed5679b4c997f0c8f8ffb",
+      "original_statement_sha256": "b3049cda7928768e78cb725dd6368b05e4da526135a01afb7c3829b0639cba95",
+      "submission_sha256": "435d7a7d8ddef290ce8641c6772469fb57a174ededb9536213a1237797d6277a",
+      "original_statement_bytes_match_repository": true
+    },
+    {
+      "worker": "06",
+      "id": "mo-424348",
+      "title": "Generic projection directions do not force points to coincide",
+      "polarity": "disproof",
+      "existing_prs": [
+        10059
+      ],
+      "source_url": "https://mathoverflow.net/questions/424348",
+      "standalone_file": "NonOeisTen/Result06.lean",
+      "submission_file": "submissions/mo-424348.lean",
+      "original_statement_file": "original-statements/mo-424348.lean",
+      "exact_theorem": "OMA.Batch06.disproof",
+      "standalone_sha256": "19aafef5b3cf785078501d26f8aa39b80c88478ecccd4de000af1f18691c7d22",
+      "original_statement_sha256": "b3fe08ee2fd825b037c4f4cd6bf7c03f8c5868cb9a5e365cfb35a7637fb4ec91",
+      "submission_sha256": "ed7babe5100abb8ada2d9b2d309ca38554d4a408a16552a661cc3cca46769e40",
+      "original_statement_bytes_match_repository": true
+    },
+    {
+      "worker": "07",
+      "id": "mo-260186",
+      "title": "Variance gaps do not impose a positive total variation separation",
+      "polarity": "solution",
+      "existing_prs": [
+        17670
+      ],
+      "source_url": "https://mathoverflow.net/questions/260186",
+      "standalone_file": "NonOeisTen/Result07.lean",
+      "submission_file": "submissions/mo-260186.lean",
+      "original_statement_file": "original-statements/mo-260186.lean",
+      "exact_theorem": "OMA.Batch07.solution",
+      "standalone_sha256": "2eea1d8ef0d468d9429ab3e5b3b31c3304116d20eea9be74b44db45d715489bd",
+      "original_statement_sha256": "03c1e2b97bee0220728a7411ece5d0bddd798dcc588f1e21e16922312942c98d",
+      "submission_sha256": "60864ae3a34cfbd6b3cc1a8a0c2abce73cafd6bec561627bd53e6ec4c7a20efd",
+      "original_statement_bytes_match_repository": true
+    },
+    {
+      "worker": "08",
+      "id": "mo-298064",
+      "title": "Fixed-rank symmetric matrices can favor nonzero trace",
+      "polarity": "disproof",
+      "existing_prs": [
+        10106
+      ],
+      "source_url": "https://mathoverflow.net/questions/298064",
+      "standalone_file": "NonOeisTen/Result08.lean",
+      "submission_file": "submissions/mo-298064.lean",
+      "original_statement_file": "original-statements/mo-298064.lean",
+      "exact_theorem": "OMA.Batch08.disproof",
+      "standalone_sha256": "335f60fe3bf510307af631270ba3f560f81e825eec3a3ce36fdba46639cc9400",
+      "original_statement_sha256": "8fd0a6aa9545a42f23af93a1393ed13fa657fed412dbb73371d07c1487c50de8",
+      "submission_sha256": "6e0fc72b8d0a18033a55a7ddd8f97283a18534ca4b55fd18332fc827fba97855",
+      "original_statement_bytes_match_repository": true
+    },
+    {
+      "worker": "09",
+      "id": "mo-328122",
+      "title": "Distributivity on generators does not imply distributivity of the lattice",
+      "polarity": "disproof",
+      "existing_prs": [
+        15464
+      ],
+      "source_url": "https://mathoverflow.net/questions/328122",
+      "standalone_file": "NonOeisTen/Result09.lean",
+      "submission_file": "submissions/mo-328122.lean",
+      "original_statement_file": "original-statements/mo-328122.lean",
+      "exact_theorem": "OMA.Batch09.disproof",
+      "standalone_sha256": "9a75e72d5b22c4db3fe49e053ec0f7591673b03b6ee304e628523056a46268c0",
+      "original_statement_sha256": "986fa7f04a5a2f1350c019622a24bd6d331f5b1db5be795403c36eb8060a5c32",
+      "submission_sha256": "f5a5e1a5feb1623278a70d215919e1ba22ecacdcfe0c8a9b4d20237a47912428",
+      "original_statement_bytes_match_repository": true
+    },
+    {
+      "worker": "10",
+      "id": "mo-143188",
+      "title": "The infinite torus is not an open subset of an infinite-dimensional Frechet space",
+      "polarity": "solution",
+      "existing_prs": [
+        17629
+      ],
+      "source_url": "https://mathoverflow.net/questions/143188",
+      "standalone_file": "NonOeisTen/Result10.lean",
+      "submission_file": "submissions/mo-143188.lean",
+      "original_statement_file": "original-statements/mo-143188.lean",
+      "exact_theorem": "OMA.Batch10.solution",
+      "standalone_sha256": "7bea5908fcbc5c30d933fb9a7c59aec7dab42a81714fc114b4cefb7d6ed7f902",
+      "original_statement_sha256": "2532ec9c56e3661bda88dc196b89ebf6d37689511635089857c30f5939345924",
+      "submission_sha256": "d1cfa285436498c80ce32717080e446188f342089c4f8da578f5f7dbca1e9445",
+      "original_statement_bytes_match_repository": true
+    }
+  ]
+}

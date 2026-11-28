@@ -1,0 +1,20 @@
+/workspace/scratch/15ab6170a90b/open-math-agents/batches/non-oeis-10-20261128-15ab/evidence/ExactAll.lean:54:8: warning: declaration uses `sorry`
+'OMA.Batch01.disproof' depends on axioms: [propext, Classical.choice, Quot.sound]
+/workspace/scratch/15ab6170a90b/open-math-agents/batches/non-oeis-10-20261128-15ab/evidence/ExactAll.lean:131:8: warning: declaration uses `sorry`
+'OMA.Batch02.disproof' depends on axioms: [propext, Classical.choice, Quot.sound]
+/workspace/scratch/15ab6170a90b/open-math-agents/batches/non-oeis-10-20261128-15ab/evidence/ExactAll.lean:219:8: warning: declaration uses `sorry`
+'OMA.Batch03.solution' depends on axioms: [propext, Classical.choice, Quot.sound]
+/workspace/scratch/15ab6170a90b/open-math-agents/batches/non-oeis-10-20261128-15ab/evidence/ExactAll.lean:280:8: warning: declaration uses `sorry`
+'OMA.Batch04.solution' depends on axioms: [propext, Classical.choice, Quot.sound]
+/workspace/scratch/15ab6170a90b/open-math-agents/batches/non-oeis-10-20261128-15ab/evidence/ExactAll.lean:312:8: warning: declaration uses `sorry`
+'OMA.Batch05.disproof' depends on axioms: [propext, Classical.choice, Quot.sound]
+/workspace/scratch/15ab6170a90b/open-math-agents/batches/non-oeis-10-20261128-15ab/evidence/ExactAll.lean:356:8: warning: declaration uses `sorry`
+'OMA.Batch06.disproof' depends on axioms: [propext, Classical.choice, Quot.sound]
+/workspace/scratch/15ab6170a90b/open-math-agents/batches/non-oeis-10-20261128-15ab/evidence/ExactAll.lean:452:8: warning: declaration uses `sorry`
+'OMA.Batch07.solution' depends on axioms: [propext, Classical.choice, Quot.sound]
+/workspace/scratch/15ab6170a90b/open-math-agents/batches/non-oeis-10-20261128-15ab/evidence/ExactAll.lean:587:8: warning: declaration uses `sorry`
+'OMA.Batch08.disproof' depends on axioms: [propext, Classical.choice, Quot.sound]
+/workspace/scratch/15ab6170a90b/open-math-agents/batches/non-oeis-10-20261128-15ab/evidence/ExactAll.lean:709:8: warning: declaration uses `sorry`
+'OMA.Batch09.disproof' depends on axioms: [propext, Classical.choice, Quot.sound]
+/workspace/scratch/15ab6170a90b/open-math-agents/batches/non-oeis-10-20261128-15ab/evidence/ExactAll.lean:1259:8: warning: declaration uses `sorry`
+'OMA.Batch10.solution' depends on axioms: [propext, Classical.choice, Quot.sound]

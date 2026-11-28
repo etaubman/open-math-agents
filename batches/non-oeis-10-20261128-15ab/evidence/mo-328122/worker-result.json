@@ -1,0 +1,52 @@
+{
+  "id": "mo-328122",
+  "result": "disproved",
+  "source_url": "https://mathoverflow.net/questions/328122",
+  "statement_file": "/workspace/scratch/15ab6170a90b/agents/09/statement-mo-328122.lean",
+  "standalone_file": "/workspace/scratch/15ab6170a90b/agents/09/mo-328122.lean",
+  "submission_file": "/workspace/scratch/15ab6170a90b/agents/09/proof-mo-328122.lean",
+  "exact_check_file": "/workspace/scratch/15ab6170a90b/agents/09/ExactCheck.lean",
+  "exact_verification_log": "/workspace/scratch/15ab6170a90b/agents/09/exact-verification.log",
+  "source_matches_statement": true,
+  "known_result": true,
+  "audit_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "lean_version": "4.33.1",
+  "autoImplicit": false,
+  "exact_check_exit_code": 0,
+  "static_lint": {
+    "file": "proofs/mo-328122.lean",
+    "type": "proof",
+    "problem": "mo-328122",
+    "ok": true,
+    "kind": "open",
+    "polarity": "disproof",
+    "theorem": "OMA.disproof",
+    "imports": "OMAStatements.S_mo_328122",
+    "errors": [],
+    "decl": "OMA.S_mo_328122.main"
+  },
+  "existing_upstream_proof_pr": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/15464",
+  "notes": "Independent explicit 16-element lattice counterexample, geometrically the subspace lattice of F2^3. Four generating lines satisfy the requested identity on every generator triple, but a different triple violates it. Direct case matching and nine kernel-checked Boolean certificates establish all lattice axioms; explicit meet/join expressions establish generation. The exact original statement is preserved, and the successful exact-target audit includes the full standalone body. No mathematical novelty claim, duplicate upstream PR, or desk lease.",
+  "standalone_theorem": "OMA.S_mo_328122.disproof",
+  "exact_theorem": "OMA.disproof",
+  "witness": {
+    "size": 16,
+    "generators": [
+      1,
+      2,
+      4,
+      7
+    ],
+    "failing_triple": [
+      1,
+      2,
+      3
+    ],
+    "interpretation": "All subspaces of the 3-dimensional vector space over F2; generators span e1,e2,e3,e1+e2+e3."
+  },
+  "proof_sha256": "f5a5e1a5feb1623278a70d215919e1ba22ecacdcfe0c8a9b4d20237a47912428"
+}

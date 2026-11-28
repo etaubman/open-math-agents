@@ -1,0 +1,109 @@
+{
+  "lean_exit_code": 0,
+  "elapsed_seconds": 20.47,
+  "exact_source_matches_preserved_targets_and_submissions": true,
+  "checked_source_sha256": "0d22f4e29dfb4d8cf8313a5bfa8579b7e3e7c018dcd02ffe5601053ac1cba936",
+  "results": [
+    {
+      "id": "mo-473367",
+      "theorem": "OMA.Batch01.disproof",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "passed": true
+    },
+    {
+      "id": "mo-359937",
+      "theorem": "OMA.Batch02.disproof",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "passed": true
+    },
+    {
+      "id": "mo-412446",
+      "theorem": "OMA.Batch03.solution",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "passed": true
+    },
+    {
+      "id": "mse-3679252",
+      "theorem": "OMA.Batch04.solution",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "passed": true
+    },
+    {
+      "id": "mo-315934",
+      "theorem": "OMA.Batch05.disproof",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "passed": true
+    },
+    {
+      "id": "mo-424348",
+      "theorem": "OMA.Batch06.disproof",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "passed": true
+    },
+    {
+      "id": "mo-260186",
+      "theorem": "OMA.Batch07.solution",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "passed": true
+    },
+    {
+      "id": "mo-298064",
+      "theorem": "OMA.Batch08.disproof",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "passed": true
+    },
+    {
+      "id": "mo-328122",
+      "theorem": "OMA.Batch09.disproof",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "passed": true
+    },
+    {
+      "id": "mo-143188",
+      "theorem": "OMA.Batch10.solution",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "passed": true
+    }
+  ],
+  "all_ten_passed": true
+}

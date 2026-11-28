@@ -1,0 +1,1 @@
+latticeClosure.{u_3} {α : Type u_3} [Lattice α] : ClosureOperator (Set α)

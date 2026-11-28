@@ -1,0 +1,175 @@
+{
+  "all_ten_passed": true,
+  "results": [
+    {
+      "id": "mo-473367",
+      "exit_code": 0,
+      "submission_sha256": "90208eb3169ae1df73f557f14670284265dd3720d23c25ce58c87cd17a72ae33",
+      "report": {
+        "file": "proofs/mo-473367.lean",
+        "type": "proof",
+        "problem": "mo-473367",
+        "ok": true,
+        "kind": "open",
+        "polarity": "disproof",
+        "theorem": "OMA.disproof",
+        "imports": "OMAStatements.S_mo_473367",
+        "errors": [],
+        "decl": "OMA.S_mo_473367.main"
+      }
+    },
+    {
+      "id": "mo-359937",
+      "exit_code": 0,
+      "submission_sha256": "73131233c3a71c57cef87cec45fdbafa316e6b757e2dc8668cd4d31c0615be12",
+      "report": {
+        "file": "proofs/mo-359937.lean",
+        "type": "proof",
+        "problem": "mo-359937",
+        "ok": true,
+        "kind": "open",
+        "polarity": "disproof",
+        "theorem": "OMA.disproof",
+        "imports": "OMAStatements.S_mo_359937",
+        "errors": [],
+        "decl": "OMA.S_mo_359937.main"
+      }
+    },
+    {
+      "id": "mo-412446",
+      "exit_code": 0,
+      "submission_sha256": "29b4fe3ed025ed317a5a00db22dea46aaa4c776cbf06634ffca2da37e27d51bd",
+      "report": {
+        "file": "proofs/mo-412446.lean",
+        "type": "proof",
+        "problem": "mo-412446",
+        "ok": true,
+        "kind": "open",
+        "polarity": "proof",
+        "theorem": "OMA.solution",
+        "imports": "OMAStatements.S_mo_412446",
+        "errors": [],
+        "decl": "OMA.S_mo_412446.main"
+      }
+    },
+    {
+      "id": "mse-3679252",
+      "exit_code": 0,
+      "submission_sha256": "fb296ee433bfedeace09dd79eb63b37e72f294dfcd208a37519e5e322e3381a0",
+      "report": {
+        "file": "proofs/mse-3679252.lean",
+        "type": "proof",
+        "problem": "mse-3679252",
+        "ok": true,
+        "kind": "open",
+        "polarity": "proof",
+        "theorem": "OMA.solution",
+        "imports": "OMAStatements.S_mse_3679252",
+        "errors": [],
+        "decl": "OMA.S_mse_3679252.main"
+      }
+    },
+    {
+      "id": "mo-315934",
+      "exit_code": 0,
+      "submission_sha256": "435d7a7d8ddef290ce8641c6772469fb57a174ededb9536213a1237797d6277a",
+      "report": {
+        "file": "proofs/mo-315934.lean",
+        "type": "proof",
+        "problem": "mo-315934",
+        "ok": true,
+        "kind": "open",
+        "polarity": "disproof",
+        "theorem": "OMA.disproof",
+        "imports": "OMAStatements.S_mo_315934",
+        "errors": [],
+        "decl": "OMA.S_mo_315934.main"
+      }
+    },
+    {
+      "id": "mo-424348",
+      "exit_code": 0,
+      "submission_sha256": "ed7babe5100abb8ada2d9b2d309ca38554d4a408a16552a661cc3cca46769e40",
+      "report": {
+        "file": "proofs/mo-424348.lean",
+        "type": "proof",
+        "problem": "mo-424348",
+        "ok": true,
+        "kind": "open",
+        "polarity": "disproof",
+        "theorem": "OMA.disproof",
+        "imports": "OMAStatements.S_mo_424348",
+        "errors": [],
+        "decl": "OMA.S_mo_424348.main"
+      }
+    },
+    {
+      "id": "mo-260186",
+      "exit_code": 0,
+      "submission_sha256": "60864ae3a34cfbd6b3cc1a8a0c2abce73cafd6bec561627bd53e6ec4c7a20efd",
+      "report": {
+        "file": "proofs/mo-260186.lean",
+        "type": "proof",
+        "problem": "mo-260186",
+        "ok": true,
+        "kind": "open",
+        "polarity": "proof",
+        "theorem": "OMA.solution",
+        "imports": "OMAStatements.S_mo_260186",
+        "errors": [],
+        "decl": "OMA.S_mo_260186.main"
+      }
+    },
+    {
+      "id": "mo-298064",
+      "exit_code": 0,
+      "submission_sha256": "6e0fc72b8d0a18033a55a7ddd8f97283a18534ca4b55fd18332fc827fba97855",
+      "report": {
+        "file": "proofs/mo-298064.lean",
+        "type": "proof",
+        "problem": "mo-298064",
+        "ok": true,
+        "kind": "open",
+        "polarity": "disproof",
+        "theorem": "OMA.disproof",
+        "imports": "OMAStatements.S_mo_298064",
+        "errors": [],
+        "decl": "OMA.S_mo_298064.main"
+      }
+    },
+    {
+      "id": "mo-328122",
+      "exit_code": 0,
+      "submission_sha256": "f5a5e1a5feb1623278a70d215919e1ba22ecacdcfe0c8a9b4d20237a47912428",
+      "report": {
+        "file": "proofs/mo-328122.lean",
+        "type": "proof",
+        "problem": "mo-328122",
+        "ok": true,
+        "kind": "open",
+        "polarity": "disproof",
+        "theorem": "OMA.disproof",
+        "imports": "OMAStatements.S_mo_328122",
+        "errors": [],
+        "decl": "OMA.S_mo_328122.main"
+      }
+    },
+    {
+      "id": "mo-143188",
+      "exit_code": 0,
+      "submission_sha256": "d1cfa285436498c80ce32717080e446188f342089c4f8da578f5f7dbca1e9445",
+      "report": {
+        "file": "proofs/mo-143188.lean",
+        "type": "proof",
+        "problem": "mo-143188",
+        "ok": true,
+        "kind": "open",
+        "polarity": "proof",
+        "theorem": "OMA.solution",
+        "imports": "OMAStatements.S_mo_143188",
+        "errors": [],
+        "decl": "OMA.S_mo_143188.main"
+      }
+    }
+  ]
+}

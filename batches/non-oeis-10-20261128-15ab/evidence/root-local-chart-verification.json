@@ -1,0 +1,35 @@
+{
+  "lean_exit_code": 0,
+  "elapsed_seconds": 1.71,
+  "source_sha256": "c753cc4bbf7066bca86bd7412b26b06fd826a81b2d6ecafe33689d8a998714c0",
+  "results": [
+    {
+      "theorem": "OMA.S_mo_143188.main",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "passed": true
+    },
+    {
+      "theorem": "OMA.S_mo_143188.finiteDimensional_of_open_locallyCompact",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "passed": true
+    },
+    {
+      "theorem": "OMA.S_mo_143188.no_local_chart",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "passed": true
+    }
+  ],
+  "all_passed": true
+}
