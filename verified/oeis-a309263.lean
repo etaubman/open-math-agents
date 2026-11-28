@@ -82,7 +82,8 @@ private theorem ratios (n : ℕ) : ConsecutiveRatios (4 * 5 ^ n) := by
       · exact smallPair (dvd_trans (by decide : 2 ∣ 4) h4) ha4 (tiny hb h5b) hlt hgap
 
 /-- Every number 4·5ⁿ belongs to A309263. -/
-theorem main (n : ℕ) : ¬6 ∣ 4 * 5 ^ n ∧ ConsecutiveRatios (4 * 5 ^ n) := by
+theorem main : ∀ n : ℕ, ¬6 ∣ 4 * 5 ^ n ∧ ConsecutiveRatios (4 * 5 ^ n) := by
+  intro n
   refine ⟨?_, ratios n⟩
   intro h
   have hp : Nat.Prime 3 := by decide
