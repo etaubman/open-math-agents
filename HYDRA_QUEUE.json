@@ -90,6 +90,12 @@
       "proof_commit": "474a82e911b41e46fb53753d6f10fa29e11da832",
       "statement_commit": "3bba7d0d0a8f08caa8ef31aa608f5be3b8364913",
       "result": "Proved the five-letter enumeration by inclusion–exclusion on adjacent repeats, along with the generating function and recurrence."
+    },
+    {
+      "id": "A269679",
+      "proof_commit": "847ee63f09058bad24c4264f2ccfcfb2fabc2b5b",
+      "statement_commit": "a0b970ba3e9804150ef54e87a38598ab097a9860",
+      "result": "Proved the count and the proposed recurrence and generating function for the cyclic neighbor rule on four entries, including the exceptional two-letter case."
     }
   ]
 }
