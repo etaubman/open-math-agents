@@ -54,6 +54,12 @@
       "proof_commit": "1f1c8e6cc20b1aae06e0184ca1e56148eab1f14f",
       "statement_commit": "a4482e5b64897f5e6d8f83bd43ed3f008ea3f8a1",
       "result": "Proved Bruno Berselli’s closed form and rational generating function from the Bernoulli-polynomial input formula in Michel Marcus’s entry."
+    },
+    {
+      "id": "A267233",
+      "proof_commit": "5fc4374dc4b114e0dec79292f73cc7111b23fb67",
+      "statement_commit": "b73a6ae7fc597cd8edd04a8b3e860462b597fb87",
+      "result": "Proved count from the first adjacent repeat, generating function, and fifth-order recurrence for four entries."
     }
   ]
 }
