@@ -72,6 +72,12 @@
       "proof_commit": "b1b43fa2cd0b697c95d794044cd0d9b3f8a3cfa4",
       "statement_commit": "cd837657e58f0b3df955ecfd0ab2296dc31cf753",
       "result": "Counts four-letter words whose second repeated value rises by two or falls by one, and proves the quartic, recurrence and rational generating function."
+    },
+    {
+      "id": "A309353",
+      "proof_commit": "6590b9a605164b69799fac6d49ab265cc986f617",
+      "statement_commit": "e38f34411a4218d916ea1b325b9f59574d2dc170",
+      "result": "Proved the integers meeting the divisor–totient condition are powers of two, since a totient cannot be an odd prime."
     }
   ]
 }
