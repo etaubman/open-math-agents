@@ -1,0 +1,70 @@
+{
+  "id": "mo-397958",
+  "solver": "solver_08",
+  "title": "Structure of certain arithmetic sets",
+  "source_url": "https://mathoverflow.net/questions/397958/structure-of-certain-arithmetic-sets",
+  "source_author": "richrow",
+  "source_date": "2021-07-20",
+  "source_license": "CC BY-SA 4.0",
+  "outcome": "Counterexample to the explicit endpoint-progression conjecture",
+  "summary": "The seven-point symmetric arithmetic set {-1,-3/4,-1/2,0,1/2,3/4,1} cannot be a union of arithmetic progressions each containing both endpoints.",
+  "mathematical_complete": true,
+  "standalone_verified": true,
+  "pinned_verified": true,
+  "verification_note": "Repository tools/check.sh accepted the exact imported target; only the allowed axioms occur.",
+  "lean_version": "4.33.1",
+  "standalone_theorem": "OMA.S_mo_397958.disproof",
+  "exact_theorem": "OMA.disproof",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "proof_method": [
+    "Verify all seven membership, interval, symmetry and midpoint conditions by exact rational arithmetic.",
+    "If an endpoint progression -1+2i/n contains3/4 then8i=7n. The index j=3i-2n is between0 andn and gives1/4.",
+    "Thus no endpoint progression contained in the witness can contain its3/4 point."
+  ],
+  "source_attribution": "The witness is the N=4 specialization of Terry Tao’s source-comment family. Known mathematics, no discovery claim.",
+  "limitations": [
+    "This resolves the source’s explicit proposed characterization, not its broader open-ended request to classify all arithmetic sets.",
+    "The separate statement file intentionally contains one sorry for upstream human translation review; the complete proof files contain none.",
+    "No upstream acceptance claimed."
+  ],
+  "files": {
+    "standalone/mo-397958.lean": {
+      "sha256": "cc8f89706c9fa6941faf0713a640eb37c12857583491ff3deab04109c61d574d",
+      "bytes": 4489
+    },
+    "statements/mo-397958.lean": {
+      "sha256": "70aca1ffeb02aa6f3eadba3e09b9f458681b82577c0e4486a405243064cb0f05",
+      "bytes": 2147
+    },
+    "proofs/mo-397958.lean": {
+      "sha256": "3d2a9d9af9425c61524639ca6922928bb92591fcbf272c30cccbc694e298d3d7",
+      "bytes": 2518
+    },
+    "verification/mo-397958.json": {
+      "sha256": "91f596c97cd1cf0b728a87cfbd6d9afea7db81efab0218da655eef43aaf6e906",
+      "bytes": 429
+    },
+    "explanations/mo-397958.md": {
+      "sha256": "30c9fdf1919c5aa0165ccec90f95dcfe4f5d8c83e3db30a0c0391f0325b69629",
+      "bytes": 1247
+    },
+    "audits/mo-397958.log": {
+      "sha256": "331092385136d1935a4a6bfc98a64de37d17df3d60a35700a45b56e0e37c54bf",
+      "bytes": 127
+    }
+  },
+  "problem_id": "mo-397958",
+  "complete": true,
+  "standalone_check": true,
+  "exact_target_check": true,
+  "verification_status": "Complete: standalone and exact imported target accepted.",
+  "status": "Standalone and exact imported target accepted by Lean.",
+  "pinned_verification_note": "Repository tools/check.sh accepted the exact imported target with only the allowed axioms.",
+  "repository_checker_verified": true,
+  "upstream_statement_pr": null,
+  "upstream_status": "Statement ready for submission; no upstream acceptance claimed."
+}

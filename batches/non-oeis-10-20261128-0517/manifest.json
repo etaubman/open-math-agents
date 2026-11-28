@@ -1,0 +1,389 @@
+{
+  "batch": "non-oeis-10-20261128-0517",
+  "date": "2026-11-28",
+  "agents_launched": [
+    "solver_01",
+    "solver_02",
+    "solver_03",
+    "solver_04",
+    "solver_05",
+    "solver_06",
+    "solver_07",
+    "solver_08",
+    "solver_09",
+    "solver_10"
+  ],
+  "maximum_concurrent_subagents": 3,
+  "problem_count": 10,
+  "proof_count": 6,
+  "counterexample_count": 4,
+  "lean_version": "4.33.1",
+  "formal_conjectures_commit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "mathlib_commit": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "open_math_agents_checker_commit": "da942fcbcd485eb0c2abd945b618003f9eee41bb",
+  "axioms_allowed": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "verification": "All ten complete proofs accepted by the repository checker against their exact imported statements.",
+  "upstream_status": "5 statement translations submitted for human review; no merged proof or platform credit claimed.",
+  "originality": "Known results and source-comment solutions are explicitly attributed. No first resolution of an open research problem is claimed.",
+  "supplement": {
+    "problem": "mo-345716",
+    "file": "explanations/mo-345716-higher-dimension.md",
+    "verification": "Ordinary mathematical proof; not a kernel-verified additional theorem."
+  },
+  "results": [
+    {
+      "agent": "solver_01",
+      "problem": "mo-111771",
+      "title": "Subgroup-stabilizer index bound",
+      "result": "proof",
+      "source_url": "https://mathoverflow.net/questions/111771/automorphisms-of-a-finite-group-stabilizing-a-subgroup",
+      "verification": "verification/mo-111771.json",
+      "statement_pr": 20863,
+      "files": {
+        "standalone/mo-111771.lean": {
+          "sha256": "496bcf727c30e8317f2625866856244eb21218390b8872b2741f5da1fc14b48e",
+          "bytes": 2145
+        },
+        "statements/mo-111771.lean": {
+          "sha256": "3e4afffd50f3745c53c84a9ebd5a1d4506ff257795dfd9ce8461427943e43669",
+          "bytes": 1106
+        },
+        "proofs/mo-111771.lean": {
+          "sha256": "8b2a524576907b49b9e4ab8a073a1f0bcffbe54cf7773b8dbc807f384a8796e9",
+          "bytes": 1113
+        },
+        "verification/mo-111771.json": {
+          "sha256": "ebac4ccd2af2386abeedc173e79c9d23d5d6fcccf687aeae486902b123b66434",
+          "bytes": 426
+        },
+        "explanations/mo-111771.md": {
+          "sha256": "43e643b7cba382cd4fb5000cc2a4a4c2e1d38d35369456d477f46e389c7dedcb",
+          "bytes": 731
+        },
+        "audits/mo-111771.log": {
+          "sha256": "af941ee69dd7233461eab6de70b06fc5648471f014dc4ce4b1eb6f65ae9a5d5c",
+          "bytes": 74
+        }
+      }
+    },
+    {
+      "agent": "solver_02",
+      "problem": "mo-478522",
+      "title": "Matrix-weighted entropy convexity",
+      "result": "disproof",
+      "source_url": "https://mathoverflow.net/questions/478522/proving-this-function-is-convex",
+      "verification": "verification/mo-478522.json",
+      "statement_pr": 21092,
+      "files": {
+        "standalone/mo-478522.lean": {
+          "sha256": "5c3f76b016fc4aaffa7ff29abb74f6fdc73c3dd0b9493a5a33ad284526c6b8dd",
+          "bytes": 6428
+        },
+        "statements/mo-478522.lean": {
+          "sha256": "15e21ccea5def7b8ef9a1637b84b41f0d5b00925c75ea05f1be3b11de00d32f8",
+          "bytes": 1054
+        },
+        "proofs/mo-478522.lean": {
+          "sha256": "d52b37076c9e846cfd260ae0a841130b81e03a1c32818b2d9233f720cc9b2cc2",
+          "bytes": 5993
+        },
+        "verification/mo-478522.json": {
+          "sha256": "673fe929298fde329be07685c4a058c24d6b52c58c7ef41ba0ff9829d2f87867",
+          "bytes": 429
+        },
+        "explanations/mo-478522.md": {
+          "sha256": "9a47152da53b2a90d955d915c6fa1d1bb4090626e6b88c832d3b514a24a108d3",
+          "bytes": 734
+        },
+        "audits/mo-478522.log": {
+          "sha256": "03e17f5b9f3246b99d66d6a684d8c5c5f0c9445e71d0f7f6faa785e3378c7441",
+          "bytes": 86
+        }
+      }
+    },
+    {
+      "agent": "solver_03",
+      "problem": "mo-419363",
+      "title": "Noncommutative directly finite Banach algebra",
+      "result": "proof",
+      "source_url": "https://mathoverflow.net/questions/419363/banach-algebras-for-which-left-invertible-implies-invertible",
+      "verification": "verification/mo-419363.json",
+      "statement_pr": 20869,
+      "files": {
+        "standalone/mo-419363.lean": {
+          "sha256": "515ebf43bd6ec52b0977d9d3a7dd702020b7a909a0dbd4686621287261f6aedd",
+          "bytes": 1558
+        },
+        "statements/mo-419363.lean": {
+          "sha256": "d1d5ec17ce829371555291d77d26f6ce4d25b5f73b2355b2562b46560aac52af",
+          "bytes": 997
+        },
+        "proofs/mo-419363.lean": {
+          "sha256": "4e41de2c6a3f14fa8b3929935df982c924dd5448fc621f512b80a286b790fdc2",
+          "bytes": 468
+        },
+        "verification/mo-419363.json": {
+          "sha256": "061ed6c940e8e4a860a0319f55c118a6ef3020b1c77a9618f445c70c72a2fb56",
+          "bytes": 426
+        },
+        "explanations/mo-419363.md": {
+          "sha256": "6ecd7a552ff72ed61d08656e39f27dff81695a4e8554da1eceab5cffcf467f31",
+          "bytes": 1481
+        },
+        "audits/mo-419363.log": {
+          "sha256": "5ba845d3c70223924baaac5256e4a6a02063d64a55d1d2733839fc441600e5e5",
+          "bytes": 112
+        }
+      }
+    },
+    {
+      "agent": "solver_04",
+      "problem": "mo-483654",
+      "title": "Cubic nonnegative-matrix inequality",
+      "result": "proof",
+      "source_url": "https://mathoverflow.net/questions/483654",
+      "verification": "verification/mo-483654.json",
+      "statement_pr": 21162,
+      "files": {
+        "standalone/mo-483654.lean": {
+          "sha256": "899f98a0f74c7b24828d4e1b4dcbf9c6b59108ec8ab512f55239775799f4d825",
+          "bytes": 5508
+        },
+        "statements/mo-483654.lean": {
+          "sha256": "bdeea7e620a014d4786d9d37fc1f185495fa15b44bd3b2748b0fd650cd12f242",
+          "bytes": 681
+        },
+        "proofs/mo-483654.lean": {
+          "sha256": "9c323bd27351b70c5f113803a458e54cc6ccb92658f22906cb46db9ce09045a1",
+          "bytes": 5634
+        },
+        "verification/mo-483654.json": {
+          "sha256": "2b1dc42209eebcd5b30fb65e5e640121dd6d5432d86707fc35c1963ab696c07d",
+          "bytes": 426
+        },
+        "explanations/mo-483654.md": {
+          "sha256": "279fc9b564c1d07f5c7da1e94b143a906528a46319b98a7d4ee05da5efd520d4",
+          "bytes": 1402
+        },
+        "audits/mo-483654.log": {
+          "sha256": "500fb2f1ec9ba63132759a58f2edb5be78aa32eb0ec7531b556558c0fa86e4a2",
+          "bytes": 126
+        }
+      }
+    },
+    {
+      "agent": "solver_05",
+      "problem": "mo-444295",
+      "title": "Maximal minors of a tensor square",
+      "result": "disproof",
+      "source_url": "https://mathoverflow.net/questions/444295/maximal-minors-of-tensor-product",
+      "verification": "verification/mo-444295.json",
+      "statement_pr": 21166,
+      "files": {
+        "standalone/mo-444295.lean": {
+          "sha256": "05d098749b7ee23f2a9a0f2b916ba6aead25821bfbf774c0057a6e6aad282297",
+          "bytes": 11948
+        },
+        "statements/mo-444295.lean": {
+          "sha256": "86344ad29231147d87585fc64b41c4fa941255ef202610a91f997055e95a6f7f",
+          "bytes": 1326
+        },
+        "proofs/mo-444295.lean": {
+          "sha256": "6678885a4bdc37cb0d5c1c93ec1b836f297d123311cfd64993d7bc1318fd99fb",
+          "bytes": 10716
+        },
+        "verification/mo-444295.json": {
+          "sha256": "034e9779f455d8769f46079be2882c6b8425f2e95879e53902623d1c65312d23",
+          "bytes": 429
+        },
+        "explanations/mo-444295.md": {
+          "sha256": "473b241b5fcfc4ead68c57232f02b00b6643d08d2c2fa09bc49dc317686e6a00",
+          "bytes": 5511
+        },
+        "audits/mo-444295.log": {
+          "sha256": "d434de80edcbc69a5d9ba36b38a14036098be32191d9ff76e55486cbf36ea679",
+          "bytes": 115
+        }
+      }
+    },
+    {
+      "agent": "solver_06",
+      "problem": "mo-345716",
+      "title": "Finite-field quadratic zero loci",
+      "result": "proof",
+      "source_url": "https://mathoverflow.net/questions/345716/can-a-quadratic-polynomial-in-mathbbf-px-1-dots-x-d-divide-a-linea?r=31",
+      "verification": "verification/mo-345716.json",
+      "statement_pr": null,
+      "files": {
+        "standalone/mo-345716.lean": {
+          "sha256": "580fe475b0da6a25c44957c13abb15175abea7f1549ea17bf8d99b150ce9347e",
+          "bytes": 3247
+        },
+        "statements/mo-345716.lean": {
+          "sha256": "ea727e63e47100121cf9e265cfa36e24545b6449b16086d5b987513f75ef7d7e",
+          "bytes": 1933
+        },
+        "proofs/mo-345716.lean": {
+          "sha256": "679e266310857d4b04b1654a52da0cc50642a706c1503c150bf5e445ad218e1d",
+          "bytes": 1507
+        },
+        "verification/mo-345716.json": {
+          "sha256": "75216b8bdf12f1fcfd1d60e926e3513d9fa3a390217985572478cd6baa889bab",
+          "bytes": 948
+        },
+        "explanations/mo-345716.md": {
+          "sha256": "d2160e5a6f5978aed844b50e19629f8e3358c57c7f7a23f4fca2f630b31fa25a",
+          "bytes": 2974
+        },
+        "audits/mo-345716.log": {
+          "sha256": "a50604bb7ec7886e536a6bce821511a664a35e37b9281d0ea38d1bd01c98d9ba",
+          "bytes": 788
+        }
+      }
+    },
+    {
+      "agent": "solver_07",
+      "problem": "mo-95937",
+      "title": "Copositivity criterion",
+      "result": "proof",
+      "source_url": "https://mathoverflow.net/questions/95937/copositive-matrix",
+      "verification": "verification/mo-95937.json",
+      "statement_pr": null,
+      "files": {
+        "standalone/mo-95937.lean": {
+          "sha256": "362e807f8e40803eb3f889c87e7f31d22ad6a5eb7562f0da53b741e31e18c3d7",
+          "bytes": 2157
+        },
+        "statements/mo-95937.lean": {
+          "sha256": "e058238fef82a133aa61683f11ed7fcb106c75d91ff4da0a59f800c69cc948a5",
+          "bytes": 1019
+        },
+        "proofs/mo-95937.lean": {
+          "sha256": "ccc5d2c9c519da0a6875cc318d2ad5f489ebcaab2dffb283ca98762f1f21d0fe",
+          "bytes": 1355
+        },
+        "verification/mo-95937.json": {
+          "sha256": "3de97a20dc2617bcf88148e213666597b9463adcc3265058ed7dbfa73581bab5",
+          "bytes": 422
+        },
+        "explanations/mo-95937.md": {
+          "sha256": "41d26a274b5661aa6da538bdacd763061031bf7a7602a19ee9337ed22c990e93",
+          "bytes": 1966
+        },
+        "audits/mo-95937.log": {
+          "sha256": "66efc5ada9083eb7d59eee9eec00290b4f17369cea3a31489c7a9195d8d617cb",
+          "bytes": 208
+        }
+      }
+    },
+    {
+      "agent": "solver_08",
+      "problem": "mo-397958",
+      "title": "Arithmetic sets and endpoint progressions",
+      "result": "disproof",
+      "source_url": "https://mathoverflow.net/questions/397958/structure-of-certain-arithmetic-sets",
+      "verification": "verification/mo-397958.json",
+      "statement_pr": null,
+      "files": {
+        "standalone/mo-397958.lean": {
+          "sha256": "cc8f89706c9fa6941faf0713a640eb37c12857583491ff3deab04109c61d574d",
+          "bytes": 4489
+        },
+        "statements/mo-397958.lean": {
+          "sha256": "70aca1ffeb02aa6f3eadba3e09b9f458681b82577c0e4486a405243064cb0f05",
+          "bytes": 2147
+        },
+        "proofs/mo-397958.lean": {
+          "sha256": "3d2a9d9af9425c61524639ca6922928bb92591fcbf272c30cccbc694e298d3d7",
+          "bytes": 2518
+        },
+        "verification/mo-397958.json": {
+          "sha256": "91f596c97cd1cf0b728a87cfbd6d9afea7db81efab0218da655eef43aaf6e906",
+          "bytes": 429
+        },
+        "explanations/mo-397958.md": {
+          "sha256": "30c9fdf1919c5aa0165ccec90f95dcfe4f5d8c83e3db30a0c0391f0325b69629",
+          "bytes": 1247
+        },
+        "audits/mo-397958.log": {
+          "sha256": "331092385136d1935a4a6bfc98a64de37d17df3d60a35700a45b56e0e37c54bf",
+          "bytes": 127
+        }
+      }
+    },
+    {
+      "agent": "solver_09",
+      "problem": "mo-336099",
+      "title": "Entrywise Euclidean sums of correlation matrices",
+      "result": "disproof",
+      "source_url": "https://mathoverflow.net/questions/336099/hadamard-ell-p-sum-of-two-symmetric-positive-semidefinite-matrices-follow-up",
+      "verification": "verification/mo-336099.json",
+      "statement_pr": null,
+      "files": {
+        "standalone/mo-336099.lean": {
+          "sha256": "8ae58baad971d417c23497a7bfe6f18cb5141e6dd8d55ce38edec63c689387ec",
+          "bytes": 3292
+        },
+        "statements/mo-336099.lean": {
+          "sha256": "96a96c6ede20d4dbe32f0ffbd495f396f9a0fadc29769eac6eed2810d16c2132",
+          "bytes": 1309
+        },
+        "proofs/mo-336099.lean": {
+          "sha256": "d9eab79b37b4ec50a45d64aef7db0e7ef0a222b4687fe31880b26f15194609bb",
+          "bytes": 2240
+        },
+        "verification/mo-336099.json": {
+          "sha256": "636d8112e87ab4b14eb0dcb05c65a0bca368aa0a776ef3eb97df699a3320dd05",
+          "bytes": 793
+        },
+        "explanations/mo-336099.md": {
+          "sha256": "95cc7be40e7d15afac76049a0a43f1eaf00a210db551e980f8fe0943206203b1",
+          "bytes": 1789
+        },
+        "audits/mo-336099.log": {
+          "sha256": "8bc123ae80156f75da19cdb2d7422543655aa96067ee21407381e94aaa425f7c",
+          "bytes": 549
+        }
+      }
+    },
+    {
+      "agent": "solver_10",
+      "problem": "mo-254890",
+      "title": "Moore-Penrose inverse operator-norm bound",
+      "result": "proof",
+      "source_url": "https://mathoverflow.net/questions/254890/is-the-following-inequality-true-for-the-norm-of-moore-penrose-pseudoinverses",
+      "verification": "verification/mo-254890.json",
+      "statement_pr": null,
+      "files": {
+        "standalone/mo-254890.lean": {
+          "sha256": "ce4bbcf1a2e24efb142a51f7f55454b37cfceb0494de1d3b7fa1bc6a077a66f7",
+          "bytes": 2227
+        },
+        "statements/mo-254890.lean": {
+          "sha256": "725daac8df0d4682e3f419f475302160e83445687b25e22ff81e1121a22696d6",
+          "bytes": 1088
+        },
+        "proofs/mo-254890.lean": {
+          "sha256": "10f7cdc73e4b54f05a3584b1c327d2a20364c4dce65a177a9dec047b5e93c6c1",
+          "bytes": 1275
+        },
+        "verification/mo-254890.json": {
+          "sha256": "7bef3e9cbcf948cd225d7aa17530cf37e226f3b84b99bb056251b80060f80624",
+          "bytes": 426
+        },
+        "explanations/mo-254890.md": {
+          "sha256": "5091daaa81e77fbeee84b4a7ad3e437642529d06e67ae5dbcc3fb8ef32a3459f",
+          "bytes": 2015
+        },
+        "audits/mo-254890.log": {
+          "sha256": "86a1924974f23bd4fee5ac09d9597e55d25789f256f7f2c95f2ff396879c16e1",
+          "bytes": 214
+        }
+      }
+    }
+  ]
+}

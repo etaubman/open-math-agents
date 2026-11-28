@@ -1,0 +1,72 @@
+{
+  "id": "mo-254890",
+  "agent": "solver_10",
+  "title": "Moore–Penrose inverse bound near the identity",
+  "source_url": "https://mathoverflow.net/questions/254890/is-the-following-inequality-true-for-the-norm-of-moore-penrose-pseudoinverses",
+  "outcome": "proof",
+  "complete": true,
+  "standalone_verified": true,
+  "standalone_compile_exit": 0,
+  "pinned_verified": true,
+  "pinned_verification_note": "Repository tools/check.sh accepted the exact imported target with only the allowed axioms.",
+  "lean_version": "4.33.1",
+  "mathlib_commit": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "formal_conjectures_commit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "standalone_theorem": "OMA.S_mo_254890.main",
+  "pinned_theorem": "OMA.solution",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "summary": "For real PSD L with Euclidean operator norm ||I-L||<1, its Moore–Penrose inverse M satisfies ||M||≤1/(1-||I-L||). The norm condition already implies invertibility.",
+  "proof_method": "Neumann-series invertibility, right cancellation in LML=L, and ||M||≤1+||I-L||||M||.",
+  "mathematical_status": "Known mathematics from Fedor Petrov source comments; no discovery claim.",
+  "source_attribution": "Mathguest, 2016-11-17; complete answer explained by Fedor Petrov in source comments. CC BY-SA 3.0.",
+  "source_review": {
+    "source_url": "https://mathoverflow.net/questions/254890/is-the-following-inequality-true-for-the-norm-of-moore-penrose-pseudoinverses",
+    "web_reference": "turn767073517view0",
+    "full_question_read": true,
+    "comments_read": 6,
+    "hidden_comment_endpoint": "https://mathoverflow.net/posts/254890/comments?includeDeleted=false",
+    "hidden_comment_summary": "Author acknowledges Petrov is correct; suggests a possible future question for another norm. Present question unchanged.",
+    "source_attribution": "Mathguest, 2016-11-17; complete answer explained by Fedor Petrov in source comments. CC BY-SA 3.0.",
+    "statement_fidelity": "All dimensions, real PSD L, actual l2 operator norm, all four Penrose equations, exact strict <1 condition and requested bound."
+  },
+  "files": {
+    "standalone/mo-254890.lean": {
+      "sha256": "ce4bbcf1a2e24efb142a51f7f55454b37cfceb0494de1d3b7fa1bc6a077a66f7",
+      "bytes": 2227
+    },
+    "statements/mo-254890.lean": {
+      "sha256": "725daac8df0d4682e3f419f475302160e83445687b25e22ff81e1121a22696d6",
+      "bytes": 1088
+    },
+    "proofs/mo-254890.lean": {
+      "sha256": "10f7cdc73e4b54f05a3584b1c327d2a20364c4dce65a177a9dec047b5e93c6c1",
+      "bytes": 1275
+    },
+    "verification/mo-254890.json": {
+      "sha256": "7bef3e9cbcf948cd225d7aa17530cf37e226f3b84b99bb056251b80060f80624",
+      "bytes": 426
+    },
+    "explanations/mo-254890.md": {
+      "sha256": "5091daaa81e77fbeee84b4a7ad3e437642529d06e67ae5dbcc3fb8ef32a3459f",
+      "bytes": 2015
+    },
+    "audits/mo-254890.log": {
+      "sha256": "86a1924974f23bd4fee5ac09d9597e55d25789f256f7f2c95f2ff396879c16e1",
+      "bytes": 214
+    }
+  },
+  "problem_id": "mo-254890",
+  "solver": "solver_10",
+  "standalone_check": true,
+  "exact_target_check": true,
+  "verification_status": "Complete: standalone and exact imported target accepted.",
+  "status": "Standalone and exact imported target accepted by Lean.",
+  "verification_note": "Repository tools/check.sh accepted the exact imported target; only the allowed axioms occur.",
+  "repository_checker_verified": true,
+  "upstream_statement_pr": null,
+  "upstream_status": "Statement ready for submission; no upstream acceptance claimed."
+}

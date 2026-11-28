@@ -5,7 +5,7 @@
   "author": "River Li",
   "source_license": "CC BY-SA 4.0",
   "outcome": "proof",
-  "result": "n\u00b2 1\u1d40A\u1d40AA\u1d401 >= (1\u1d40A1)\u00b3 for every entrywise nonnegative real square matrix A.",
+  "result": "n² 1ᵀAᵀAAᵀ1 >= (1ᵀA1)³ for every entrywise nonnegative real square matrix A.",
   "theorem": "OMA.solution",
   "exact_target": "type_of% @OMA.S_mo_483654.main",
   "claim_scope": "Complete finite-matrix inequality posed by the question, including zero entries and arbitrary size.",
@@ -13,7 +13,7 @@
   "complete": true,
   "standalone_check": true,
   "exact_target_check": true,
-  "status": "Complete proof: standalone and exact imported target kernel-checked; repository statement and proof lint accepted.",
+  "status": "Standalone and exact imported target accepted by Lean.",
   "prior_work": [
     {
       "url": "https://mathoverflow.net/questions/189222/cauchy-schwarz-proof-of-sidorenko-for-3-edge-path-blakley-roy-inequality",
@@ -37,57 +37,42 @@
     "Classical.choice",
     "Quot.sound"
   ],
-  "proof_outline": "Set row sums r_i, column sums c_j, total S, and T=sum Aij*r_i*c_j. AM-GM gives 3t\u00b2<=r_i*c_j+t\u00b3/r_i+t\u00b3/c_j. Multiply by Aij and sum, treating zero entries separately; each sum of Aij divided by its row/column margin is <=n. Thus 3t\u00b2S<=T+2nt\u00b3. Set t=S/n if S>0, handle S=0 by nonnegativity, and expand the matrix product to obtain n\u00b2T>=S\u00b3.",
+  "proof_outline": "Set row sums r_i, column sums c_j, total S, and T=sum Aij*r_i*c_j. AM-GM gives 3t²<=r_i*c_j+t³/r_i+t³/c_j. Multiply by Aij and sum, treating zero entries separately; each sum of Aij divided by its row/column margin is <=n. Thus 3t²S<=T+2nt³. Set t=S/n if S>0, handle S=0 by nonnegativity, and expand the matrix product to obtain n²T>=S³.",
   "source_date": "2024-12-05",
   "files": {
-    "standalone.lean": {
-      "path": "/workspace/scratch/cd904a4bde0f/agents/04/standalone.lean",
-      "sha256": "899f98a0f74c7b24828d4e1b4dcbf9c6b59108ec8ab512f55239775799f4d825"
+    "standalone/mo-483654.lean": {
+      "sha256": "899f98a0f74c7b24828d4e1b4dcbf9c6b59108ec8ab512f55239775799f4d825",
+      "bytes": 5508
     },
-    "statement.lean": {
-      "path": "/workspace/scratch/cd904a4bde0f/agents/04/statement.lean",
-      "sha256": "bdeea7e620a014d4786d9d37fc1f185495fa15b44bd3b2748b0fd650cd12f242"
+    "statements/mo-483654.lean": {
+      "sha256": "bdeea7e620a014d4786d9d37fc1f185495fa15b44bd3b2748b0fd650cd12f242",
+      "bytes": 681
     },
-    "proof.lean": {
-      "path": "/workspace/scratch/cd904a4bde0f/agents/04/proof.lean",
-      "sha256": "9c323bd27351b70c5f113803a458e54cc6ccb92658f22906cb46db9ce09045a1"
+    "proofs/mo-483654.lean": {
+      "sha256": "9c323bd27351b70c5f113803a458e54cc6ccb92658f22906cb46db9ce09045a1",
+      "bytes": 5634
     },
-    "audit.log": {
-      "path": "/workspace/scratch/cd904a4bde0f/agents/04/audit.log",
-      "sha256": "500fb2f1ec9ba63132759a58f2edb5be78aa32eb0ec7531b556558c0fa86e4a2"
+    "verification/mo-483654.json": {
+      "sha256": "2b1dc42209eebcd5b30fb65e5e640121dd6d5432d86707fc35c1963ab696c07d",
+      "bytes": 426
     },
-    "exact_audit.log": {
-      "path": "/workspace/scratch/cd904a4bde0f/agents/04/exact_audit.log",
-      "sha256": "924fc5670c8c9330b0c43fe0fb6b3e065c05ad69a6c8481733e3756988252a75"
+    "explanations/mo-483654.md": {
+      "sha256": "279fc9b564c1d07f5c7da1e94b143a906528a46319b98a7d4ee05da5efd520d4",
+      "bytes": 1402
     },
-    "statement_lint.json": {
-      "path": "/workspace/scratch/cd904a4bde0f/agents/04/statement_lint.json",
-      "sha256": "f3f3a9e9473523fdf0df95da2877adfe9d33eb7a67062e63d79fa32687d5de59"
-    },
-    "proof_lint.json": {
-      "path": "/workspace/scratch/cd904a4bde0f/agents/04/proof_lint.json",
-      "sha256": "c94378dfe54a0ac2db86b74eef13c32f82eb2f2d7b2751fae474eb505d1352a3"
-    },
-    "explanation.txt": {
-      "path": "/workspace/scratch/cd904a4bde0f/agents/04/explanation.txt",
-      "sha256": "279fc9b564c1d07f5c7da1e94b143a906528a46319b98a7d4ee05da5efd520d4"
+    "audits/mo-483654.log": {
+      "sha256": "500fb2f1ec9ba63132759a58f2edb5be78aa32eb0ec7531b556558c0fa86e4a2",
+      "bytes": 126
     }
   },
   "statement_review_note": "The statement-only submission intentionally contains the single required sorry; both full proof files are sorry-free and their axiom audits do not contain sorryAx.",
+  "solver": "solver_04",
+  "standalone_verified": true,
+  "pinned_verified": true,
+  "verification_status": "Complete: standalone and exact imported target accepted.",
+  "verification_note": "Repository tools/check.sh accepted the exact imported target; only the allowed axioms occur.",
+  "pinned_verification_note": "Repository tools/check.sh accepted the exact imported target with only the allowed axioms.",
   "repository_checker_verified": true,
-  "repository_verdict": {
-    "file": "proofs/mo-483654.lean",
-    "type": "proof",
-    "problem": "mo-483654",
-    "ok": true,
-    "kind": "open",
-    "polarity": "proof",
-    "theorem": "OMA.solution",
-    "imports": "OMAStatements.S_mo_483654",
-    "errors": [],
-    "decl": "OMA.S_mo_483654.main",
-    "verdict": "accepted",
-    "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
-    "log": "'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]"
-  }
+  "upstream_statement_pr": 21162,
+  "upstream_status": "Human translation review pending; no upstream proof acceptance or credit claimed."
 }

@@ -1,0 +1,3 @@
+Lean compilation started at 05:50:10 UTC
+'OMA.S_mo_254890.main' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_mo_254890.inverse_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

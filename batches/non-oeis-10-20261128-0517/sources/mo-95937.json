@@ -1,0 +1,88 @@
+{
+  "agent": "solver_07",
+  "problem_id": "mo-95937",
+  "title": "Copositive matrix?",
+  "source_url": "https://mathoverflow.net/questions/95937/copositive-matrix",
+  "source_reference": "turn967609320view0",
+  "status": "Standalone and exact imported target accepted by Lean.",
+  "outcome": "proved",
+  "result": "For every real positive semidefinite Q, alpha J-Q is copositive iff every diagonal entry of Q is at most alpha.",
+  "novelty": "Known classification due to alex o. in source comments, here formally verified by an entrywise proof.",
+  "exact_scope": "All finite n, all real alpha, all real PSD matrices Q; main retains source assumption Q entrywise nonnegative.",
+  "standalone_verified": true,
+  "pinned_verified": true,
+  "statement_lint": {
+    "file": "statements/mo-95937.lean",
+    "type": "statement",
+    "problem": "mo-95937",
+    "module": "OMAStatements.S_mo_95937",
+    "ok": true,
+    "kind": "statement",
+    "polarity": "proof",
+    "theorem": "OMA.S_mo_95937.main",
+    "imports": "Mathlib",
+    "errors": []
+  },
+  "proof_lint": {
+    "file": "proofs/mo-95937.lean",
+    "type": "proof",
+    "problem": "mo-95937",
+    "ok": true,
+    "kind": "open",
+    "polarity": "proof",
+    "theorem": "OMA.solution",
+    "imports": "OMAStatements.S_mo_95937",
+    "errors": [],
+    "decl": "OMA.S_mo_95937.main"
+  },
+  "lean_version": "4.33.1",
+  "formal_conjectures_commit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "mathlib_commit": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "expected_allowed_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "files": {
+    "standalone/mo-95937.lean": {
+      "sha256": "362e807f8e40803eb3f889c87e7f31d22ad6a5eb7562f0da53b741e31e18c3d7",
+      "bytes": 2157
+    },
+    "statements/mo-95937.lean": {
+      "sha256": "e058238fef82a133aa61683f11ed7fcb106c75d91ff4da0a59f800c69cc948a5",
+      "bytes": 1019
+    },
+    "proofs/mo-95937.lean": {
+      "sha256": "ccc5d2c9c519da0a6875cc318d2ad5f489ebcaab2dffb283ca98762f1f21d0fe",
+      "bytes": 1355
+    },
+    "verification/mo-95937.json": {
+      "sha256": "3de97a20dc2617bcf88148e213666597b9463adcc3265058ed7dbfa73581bab5",
+      "bytes": 422
+    },
+    "explanations/mo-95937.md": {
+      "sha256": "41d26a274b5661aa6da538bdacd763061031bf7a7602a19ee9337ed22c990e93",
+      "bytes": 1966
+    },
+    "audits/mo-95937.log": {
+      "sha256": "66efc5ada9083eb7d59eee9eec00290b4f17369cea3a31489c7a9195d8d617cb",
+      "bytes": 208
+    }
+  },
+  "compiler_exit_code": 0,
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "solver": "solver_07",
+  "complete": true,
+  "standalone_check": true,
+  "exact_target_check": true,
+  "verification_status": "Complete: standalone and exact imported target accepted.",
+  "verification_note": "Repository tools/check.sh accepted the exact imported target; only the allowed axioms occur.",
+  "pinned_verification_note": "Repository tools/check.sh accepted the exact imported target with only the allowed axioms.",
+  "repository_checker_verified": true,
+  "upstream_statement_pr": null,
+  "upstream_status": "Statement ready for submission; no upstream acceptance claimed."
+}

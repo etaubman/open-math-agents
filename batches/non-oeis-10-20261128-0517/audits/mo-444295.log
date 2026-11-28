@@ -1,0 +1,2 @@
+Lean compilation started at 05:43:37 UTC
+'OMA.disproof' depends on axioms: [propext, Classical.choice, Quot.sound]

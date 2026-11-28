@@ -28,29 +28,42 @@
   "statement_namespace": "OMA.S_mo_419363",
   "statement_theorem": "OMA.S_mo_419363.main",
   "files": {
-    "standalone.lean": {
-      "path": "/workspace/scratch/cd904a4bde0f/agents/03/standalone.lean",
-      "sha256": "515ebf43bd6ec52b0977d9d3a7dd702020b7a909a0dbd4686621287261f6aedd"
+    "standalone/mo-419363.lean": {
+      "sha256": "515ebf43bd6ec52b0977d9d3a7dd702020b7a909a0dbd4686621287261f6aedd",
+      "bytes": 1558
     },
-    "statement.lean": {
-      "path": "/workspace/scratch/cd904a4bde0f/agents/03/statement.lean",
-      "sha256": "d1d5ec17ce829371555291d77d26f6ce4d25b5f73b2355b2562b46560aac52af"
+    "statements/mo-419363.lean": {
+      "sha256": "d1d5ec17ce829371555291d77d26f6ce4d25b5f73b2355b2562b46560aac52af",
+      "bytes": 997
     },
-    "proof.lean": {
-      "path": "/workspace/scratch/cd904a4bde0f/agents/03/proof.lean",
-      "sha256": "4e41de2c6a3f14fa8b3929935df982c924dd5448fc621f512b80a286b790fdc2"
+    "proofs/mo-419363.lean": {
+      "sha256": "4e41de2c6a3f14fa8b3929935df982c924dd5448fc621f512b80a286b790fdc2",
+      "bytes": 468
     },
-    "audit.log": {
-      "path": "/workspace/scratch/cd904a4bde0f/agents/03/audit.log",
-      "sha256": "5ba845d3c70223924baaac5256e4a6a02063d64a55d1d2733839fc441600e5e5"
+    "verification/mo-419363.json": {
+      "sha256": "061ed6c940e8e4a860a0319f55c118a6ef3020b1c77a9618f445c70c72a2fb56",
+      "bytes": 426
     },
-    "exact_audit.log": {
-      "path": "/workspace/scratch/cd904a4bde0f/agents/03/exact_audit.log",
-      "sha256": "af941ee69dd7233461eab6de70b06fc5648471f014dc4ce4b1eb6f65ae9a5d5c"
+    "explanations/mo-419363.md": {
+      "sha256": "6ecd7a552ff72ed61d08656e39f27dff81695a4e8554da1eceab5cffcf467f31",
+      "bytes": 1481
+    },
+    "audits/mo-419363.log": {
+      "sha256": "5ba845d3c70223924baaac5256e4a6a02063d64a55d1d2733839fc441600e5e5",
+      "bytes": 112
     }
   },
-  "external_submission": "Root handles pending statement review and proof publication. No submission created by solver.",
   "rejected_candidate": "mo-290383 was independently proved but excluded because another user already published a complete Lean proof; retained only under supplemental, not counted.",
-  "agent": 3,
-  "source_date": null
+  "complete": true,
+  "standalone_verified": true,
+  "pinned_verified": true,
+  "standalone_check": true,
+  "exact_target_check": true,
+  "verification_status": "Complete: standalone and exact imported target accepted.",
+  "status": "Standalone and exact imported target accepted by Lean.",
+  "verification_note": "Repository tools/check.sh accepted the exact imported target; only the allowed axioms occur.",
+  "pinned_verification_note": "Repository tools/check.sh accepted the exact imported target with only the allowed axioms.",
+  "repository_checker_verified": true,
+  "upstream_statement_pr": 20869,
+  "upstream_status": "Human translation review pending; no upstream proof acceptance or credit claimed."
 }

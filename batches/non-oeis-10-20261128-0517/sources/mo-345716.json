@@ -1,0 +1,68 @@
+{
+  "problem_id": "mo-345716",
+  "title": "Can a quadratic polynomial in F_p[x_1,...,x_d] divide a linear one?",
+  "source_url": "https://mathoverflow.net/questions/345716/can-a-quadratic-polynomial-in-mathbbf-px-1-dots-x-d-divide-a-linea?r=31",
+  "source_ref": "turn274438574view0",
+  "author": "Wenbo Sun",
+  "source_date": "2019-11-10",
+  "source_license": "CC BY-SA 4.0",
+  "outcome": "positive existential construction",
+  "result": "For every prime p congruent to 3 modulo 4, d=2, c=0, M=X_1^2+X_2^2 and L=X_1 give nonzero polynomials with Z(M)={(0,0)} contained in Z(L). Such examples exist with p greater than any prescribed bound.",
+  "theorem": "OMA.solution",
+  "exact_target": "type_of% @OMA.S_mo_345716.main",
+  "claim_scope": "Positive answer to possibility question; actual multivariate polynomial definitions and pointwise finite-field vanishing. Main states arbitrarily large p with fixed d=2. Helper covers all primes p congruent to 3 modulo 4. No classification for d>=3 or arbitrary prescribed c.",
+  "source_fidelity": "Complete question and sole comment read. No c!=0 assumption is stated. Source d<<p has no numeric bound; fixed d=2 and arbitrarily large p explicitly realizes this regime. The only comment overlooks the anisotropic zero-sphere case in dimension two.",
+  "proof_outline": "A nonzero solution of x^2+y^2=0 would make -1 a square in F_p, impossible for p congruent to 3 modulo 4. Therefore x=y=0 and L vanishes there. Evaluation at (1,0) proves polynomial nontriviality. Mathlib Dirichlet theorem yields unbounded primes in the class 3 modulo 4.",
+  "novelty": "Elementary mathematical construction and formalization; no claim of first discovery.",
+  "lean_version": "4.33.1",
+  "complete": true,
+  "standalone_check": true,
+  "exact_target_check": true,
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "verification_status": "Complete: standalone and exact imported target accepted.",
+  "files": {
+    "standalone/mo-345716.lean": {
+      "sha256": "580fe475b0da6a25c44957c13abb15175abea7f1549ea17bf8d99b150ce9347e",
+      "bytes": 3247
+    },
+    "statements/mo-345716.lean": {
+      "sha256": "ea727e63e47100121cf9e265cfa36e24545b6449b16086d5b987513f75ef7d7e",
+      "bytes": 1933
+    },
+    "proofs/mo-345716.lean": {
+      "sha256": "679e266310857d4b04b1654a52da0cc50642a706c1503c150bf5e445ad218e1d",
+      "bytes": 1507
+    },
+    "verification/mo-345716.json": {
+      "sha256": "75216b8bdf12f1fcfd1d60e926e3513d9fa3a390217985572478cd6baa889bab",
+      "bytes": 948
+    },
+    "explanations/mo-345716.md": {
+      "sha256": "d2160e5a6f5978aed844b50e19629f8e3358c57c7f7a23f4fca2f630b31fa25a",
+      "bytes": 2974
+    },
+    "audits/mo-345716.log": {
+      "sha256": "a50604bb7ec7886e536a6bce821511a664a35e37b9281d0ea38d1bd01c98d9ba",
+      "bytes": 788
+    }
+  },
+  "limitations": "The main theorem answers the existence question with fixed d=2, c=0 and unbounded primes congruent to3 modulo4; it is not a classification for arbitrary prescribed parameters. Upstream statement translation awaits human review.",
+  "solver": "solver_06",
+  "standalone_verified": true,
+  "pinned_verified": true,
+  "status": "Standalone and exact imported target accepted by Lean.",
+  "verification_note": "Repository tools/check.sh accepted the exact imported target; only the allowed axioms occur.",
+  "pinned_verification_note": "Repository tools/check.sh accepted the exact imported target with only the allowed axioms.",
+  "repository_checker_verified": true,
+  "upstream_statement_pr": null,
+  "upstream_status": "Statement ready for submission; no upstream acceptance claimed.",
+  "higher_dimension_supplement": {
+    "file": "explanations/mo-345716-higher-dimension.md",
+    "status": "Complete ordinary mathematical proof; not included in the kernel-verified theorem count.",
+    "scope": "For every odd prime p, d>=3 and c, an affine linear polynomial vanishing on the entire quadratic sphere is zero."
+  }
+}

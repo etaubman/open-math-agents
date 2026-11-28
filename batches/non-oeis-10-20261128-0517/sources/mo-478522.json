@@ -53,21 +53,29 @@
   "standalone_verified": true,
   "pinned_verified": true,
   "files": {
-    "standalone.lean": {
-      "path": "standalone.lean",
-      "sha256": "5c3f76b016fc4aaffa7ff29abb74f6fdc73c3dd0b9493a5a33ad284526c6b8dd"
+    "standalone/mo-478522.lean": {
+      "sha256": "5c3f76b016fc4aaffa7ff29abb74f6fdc73c3dd0b9493a5a33ad284526c6b8dd",
+      "bytes": 6428
     },
-    "statement.lean": {
-      "path": "statement.lean",
-      "sha256": "15e21ccea5def7b8ef9a1637b84b41f0d5b00925c75ea05f1be3b11de00d32f8"
+    "statements/mo-478522.lean": {
+      "sha256": "15e21ccea5def7b8ef9a1637b84b41f0d5b00925c75ea05f1be3b11de00d32f8",
+      "bytes": 1054
     },
-    "proof.lean": {
-      "path": "proof.lean",
-      "sha256": "d52b37076c9e846cfd260ae0a841130b81e03a1c32818b2d9233f720cc9b2cc2"
+    "proofs/mo-478522.lean": {
+      "sha256": "d52b37076c9e846cfd260ae0a841130b81e03a1c32818b2d9233f720cc9b2cc2",
+      "bytes": 5993
     },
-    "audit.log": {
-      "path": "audit.log",
-      "sha256": "03e17f5b9f3246b99d66d6a684d8c5c5f0c9445e71d0f7f6faa785e3378c7441"
+    "verification/mo-478522.json": {
+      "sha256": "673fe929298fde329be07685c4a058c24d6b52c58c7ef41ba0ff9829d2f87867",
+      "bytes": 429
+    },
+    "explanations/mo-478522.md": {
+      "sha256": "9a47152da53b2a90d955d915c6fa1d1bb4090626e6b88c832d3b514a24a108d3",
+      "bytes": 734
+    },
+    "audits/mo-478522.log": {
+      "sha256": "03e17f5b9f3246b99d66d6a684d8c5c5f0c9445e71d0f7f6faa785e3378c7441",
+      "bytes": 86
     }
   },
   "limitations": [
@@ -75,5 +83,15 @@
     "The separate statement file intentionally contains one sorry for the upstream human translation-review workflow; the standalone proof contains none.",
     "Upstream acceptance/merge has not been obtained by this agent."
   ],
-  "pinned_verification_note": "Repository tools/check.sh accepted the exact imported target at pinned dependencies; only propext, Classical.choice, Quot.sound."
+  "pinned_verification_note": "Repository tools/check.sh accepted the exact imported target with only the allowed axioms.",
+  "problem_id": "mo-478522",
+  "solver": "solver_02",
+  "standalone_check": true,
+  "exact_target_check": true,
+  "verification_status": "Complete: standalone and exact imported target accepted.",
+  "status": "Standalone and exact imported target accepted by Lean.",
+  "verification_note": "Repository tools/check.sh accepted the exact imported target; only the allowed axioms occur.",
+  "repository_checker_verified": true,
+  "upstream_statement_pr": 21092,
+  "upstream_status": "Human translation review pending; no upstream proof acceptance or credit claimed."
 }

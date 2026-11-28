@@ -1,0 +1,3 @@
+Lean compilation started at 05:47:28 UTC
+'OMA.S_mo_95937.main' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_mo_95937.criterion' depends on axioms: [propext, Classical.choice, Quot.sound]

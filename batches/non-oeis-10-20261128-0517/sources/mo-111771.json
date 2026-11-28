@@ -11,7 +11,7 @@
   "exact_target": "type_of% @OMA.S_mo_111771.main",
   "claim_scope": "Existence of a universal numerical bound for every finite group and proper subgroup, supplied constructively as B(k,l)=binomial(k*l,k). Underlying helper proves bound for all subgroups.",
   "proof_outline": "Automorphisms act on the set underlying H. Orbit-stabilizer identifies the index with the orbit size. Every orbit member has cardinality |H|, so the orbit injects into the collection of |H|-element subsets of G, of cardinality binomial(|G|,|H|).",
-  "novelty": "Elementary counting proof/formalization; no claim of first mathematical discovery.",
+  "novelty": "Formalizes Will Sawin's elementary binomial bound already in the source comments; not optimal and weaker than a later generator bound in that discussion.",
   "lean_version": "4.33.1",
   "complete": true,
   "standalone_check": true,
@@ -22,29 +22,41 @@
     "Quot.sound"
   ],
   "files": {
-    "standalone.lean": {
-      "path": "/workspace/scratch/cd904a4bde0f/agents/01/standalone.lean",
-      "sha256": "43489bb1eadc1edd346175d8fe2fc4e590ce35b107cb3bbad6b530671f4ba314"
+    "standalone/mo-111771.lean": {
+      "sha256": "496bcf727c30e8317f2625866856244eb21218390b8872b2741f5da1fc14b48e",
+      "bytes": 2145
     },
-    "statement.lean": {
-      "path": "/workspace/scratch/cd904a4bde0f/agents/01/statement.lean",
-      "sha256": "393837a5f94d3f33ca49003cfd53c8906d88e45225399e811ba83653f2a45168"
+    "statements/mo-111771.lean": {
+      "sha256": "3e4afffd50f3745c53c84a9ebd5a1d4506ff257795dfd9ce8461427943e43669",
+      "bytes": 1106
     },
-    "proof.lean": {
-      "path": "/workspace/scratch/cd904a4bde0f/agents/01/proof.lean",
-      "sha256": "8b2a524576907b49b9e4ab8a073a1f0bcffbe54cf7773b8dbc807f384a8796e9"
+    "proofs/mo-111771.lean": {
+      "sha256": "8b2a524576907b49b9e4ab8a073a1f0bcffbe54cf7773b8dbc807f384a8796e9",
+      "bytes": 1113
     },
-    "audit.log": {
-      "path": "/workspace/scratch/cd904a4bde0f/agents/01/audit.log",
-      "sha256": "af941ee69dd7233461eab6de70b06fc5648471f014dc4ce4b1eb6f65ae9a5d5c"
+    "verification/mo-111771.json": {
+      "sha256": "ebac4ccd2af2386abeedc173e79c9d23d5d6fcccf687aeae486902b123b66434",
+      "bytes": 426
     },
-    "exact_audit.log": {
-      "path": "/workspace/scratch/cd904a4bde0f/agents/01/exact_audit.log",
-      "sha256": "af941ee69dd7233461eab6de70b06fc5648471f014dc4ce4b1eb6f65ae9a5d5c"
+    "explanations/mo-111771.md": {
+      "sha256": "43e643b7cba382cd4fb5000cc2a4a4c2e1d38d35369456d477f46e389c7dedcb",
+      "bytes": 731
+    },
+    "audits/mo-111771.log": {
+      "sha256": "af941ee69dd7233461eab6de70b06fc5648471f014dc4ce4b1eb6f65ae9a5d5c",
+      "bytes": 74
     }
   },
   "excluded_supplemental": "mo-247291 was solved locally but is not counted because project desk reports proof_pending.",
   "limitations": "Upstream statement requires human translation review before the proof can be merged by the project. Exact bound need not be optimal.",
-  "agent": 1,
-  "attribution": "Igor Rivin question; Will Sawin source comment already proposes the binomial bound. Formalization only, not an optimal-bound result."
+  "solver": "solver_01",
+  "standalone_verified": true,
+  "pinned_verified": true,
+  "verification_status": "Complete: standalone and exact imported target accepted.",
+  "status": "Standalone and exact imported target accepted by Lean.",
+  "verification_note": "Repository tools/check.sh accepted the exact imported target; only the allowed axioms occur.",
+  "pinned_verification_note": "Repository tools/check.sh accepted the exact imported target with only the allowed axioms.",
+  "repository_checker_verified": true,
+  "upstream_statement_pr": 20863,
+  "upstream_status": "Human translation review pending; no upstream proof acceptance or credit claimed."
 }

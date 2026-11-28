@@ -1,0 +1,124 @@
+{
+  "problem_id": "mo-336099",
+  "solver": "solver_09",
+  "title": "Hadamard l2 sum of correlation matrices need not be positive semidefinite",
+  "source_url": "https://mathoverflow.net/questions/336099/hadamard-ell-p-sum-of-two-symmetric-positive-semidefinite-matrices-follow-up",
+  "source_author": "D_809",
+  "source_date": "2019-07-14",
+  "source_license": "CC BY-SA 4.0",
+  "attribution": "Complete formalization of fedja’s source comment of 2019-07-15. No novelty claim.",
+  "outcome": "disproof",
+  "summary": "Two nonnegative 4x4 correlation matrices have an entrywise Euclidean combination with negative quadratic form 4 sqrt(2)-8 at (1,-1,-1,1).",
+  "source_fidelity": "Full universal assertion with n>=2, actual Matrix.PosSemidef, all entries nonnegative, all diagonal entries 1, and exact Real.sqrt(Aij^2+Bij^2).",
+  "complete": true,
+  "standalone_verified": true,
+  "pinned_verified": true,
+  "verification_note": "Repository tools/check.sh accepted the exact imported target; only the allowed axioms occur.",
+  "lean_version": "4.33.1",
+  "standalone_theorem": "OMA.S_mo_336099.disproof",
+  "pinned_theorem": "OMA.disproof",
+  "files": {
+    "standalone/mo-336099.lean": {
+      "sha256": "8ae58baad971d417c23497a7bfe6f18cb5141e6dd8d55ce38edec63c689387ec",
+      "bytes": 3292
+    },
+    "statements/mo-336099.lean": {
+      "sha256": "96a96c6ede20d4dbe32f0ffbd495f396f9a0fadc29769eac6eed2810d16c2132",
+      "bytes": 1309
+    },
+    "proofs/mo-336099.lean": {
+      "sha256": "d9eab79b37b4ec50a45d64aef7db0e7ef0a222b4687fe31880b26f15194609bb",
+      "bytes": 2240
+    },
+    "verification/mo-336099.json": {
+      "sha256": "636d8112e87ab4b14eb0dcb05c65a0bca368aa0a776ef3eb97df699a3320dd05",
+      "bytes": 793
+    },
+    "explanations/mo-336099.md": {
+      "sha256": "95cc7be40e7d15afac76049a0a43f1eaf00a210db551e980f8fe0943206203b1",
+      "bytes": 1789
+    },
+    "audits/mo-336099.log": {
+      "sha256": "8bc123ae80156f75da19cdb2d7422543655aa96067ee21407381e94aaa425f7c",
+      "bytes": 549
+    }
+  },
+  "prior_candidate_excluded": {
+    "id": "mo-269499",
+    "reason": "Pending existing statement PR18463; desk returns proof_pending. Not counted."
+  },
+  "standalone_compile_exit": 0,
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "matrix_A": [
+    [
+      1,
+      1,
+      0,
+      0
+    ],
+    [
+      1,
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      1,
+      1
+    ],
+    [
+      0,
+      0,
+      1,
+      1
+    ]
+  ],
+  "matrix_B": [
+    [
+      1,
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      1,
+      0,
+      1
+    ],
+    [
+      1,
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      1,
+      0,
+      1
+    ]
+  ],
+  "test_vector": [
+    1,
+    -1,
+    -1,
+    1
+  ],
+  "quadratic_form": "4 sqrt(2) - 8 < 0",
+  "lease": "64b32e6a-be5a-44e5-ade9-9cd761e8961f",
+  "standalone_check": true,
+  "exact_target_check": true,
+  "verification_status": "Complete: standalone and exact imported target accepted.",
+  "status": "Standalone and exact imported target accepted by Lean.",
+  "pinned_verification_note": "Repository tools/check.sh accepted the exact imported target with only the allowed axioms.",
+  "repository_checker_verified": true,
+  "upstream_statement_pr": null,
+  "upstream_status": "Statement ready for submission; no upstream acceptance claimed."
+}

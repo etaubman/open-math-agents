@@ -6,7 +6,7 @@
   "source_license": "CC BY-SA 4.0",
   "outcome": "disproof",
   "complete": true,
-  "verification_status": "Standalone and exact imported-target Lean audits passed; both report only standard axioms. Statement and proof static lint passed.",
+  "verification_status": "Complete: standalone and exact imported target accepted.",
   "counterexample": {
     "r": 3,
     "n": 6,
@@ -67,7 +67,7 @@
   "lean_version": "4.33.1",
   "standalone_theorem": "OMA.disproof",
   "exact_theorem": "OMA.disproof",
-  "exact_target": "\u00ac (type_of% @OMA.S_mo_444295.main)",
+  "exact_target": "¬ (type_of% @OMA.S_mo_444295.main)",
   "statement_namespace": "OMA.S_mo_444295",
   "statement_theorem": "OMA.S_mo_444295.main",
   "axioms": [
@@ -80,75 +80,40 @@
   "exact_target_compile_exit": 0,
   "statement_static_lint": true,
   "proof_static_lint": true,
-  "external_submission": "Parent handles statement review, publication, lease management, and durable saving. No external submission created by solver.",
   "files": {
-    "standalone.lean": {
-      "path": "/workspace/scratch/cd904a4bde0f/agents/05/standalone.lean",
-      "sha256": "05d098749b7ee23f2a9a0f2b916ba6aead25821bfbf774c0057a6e6aad282297"
+    "standalone/mo-444295.lean": {
+      "sha256": "05d098749b7ee23f2a9a0f2b916ba6aead25821bfbf774c0057a6e6aad282297",
+      "bytes": 11948
     },
-    "statement.lean": {
-      "path": "/workspace/scratch/cd904a4bde0f/agents/05/statement.lean",
-      "sha256": "86344ad29231147d87585fc64b41c4fa941255ef202610a91f997055e95a6f7f"
+    "statements/mo-444295.lean": {
+      "sha256": "86344ad29231147d87585fc64b41c4fa941255ef202610a91f997055e95a6f7f",
+      "bytes": 1326
     },
-    "proof.lean": {
-      "path": "/workspace/scratch/cd904a4bde0f/agents/05/proof.lean",
-      "sha256": "6678885a4bdc37cb0d5c1c93ec1b836f297d123311cfd64993d7bc1318fd99fb"
+    "proofs/mo-444295.lean": {
+      "sha256": "6678885a4bdc37cb0d5c1c93ec1b836f297d123311cfd64993d7bc1318fd99fb",
+      "bytes": 10716
     },
-    "StandaloneAudit.lean": {
-      "path": "/workspace/scratch/cd904a4bde0f/agents/05/StandaloneAudit.lean",
-      "sha256": "aea12613f6800f2df28311cc10496f243b8e451d84aff994e9e144241dcd9752"
+    "verification/mo-444295.json": {
+      "sha256": "034e9779f455d8769f46079be2882c6b8425f2e95879e53902623d1c65312d23",
+      "bytes": 429
     },
-    "Audit.lean": {
-      "path": "/workspace/scratch/cd904a4bde0f/agents/05/Audit.lean",
-      "sha256": "38dedb4180e1a5018361de9318e3195c2190031ce08f1d629efcb728163b8c4a"
+    "explanations/mo-444295.md": {
+      "sha256": "473b241b5fcfc4ead68c57232f02b00b6643d08d2c2fa09bc49dc317686e6a00",
+      "bytes": 5511
     },
-    "audit.log": {
-      "path": "/workspace/scratch/cd904a4bde0f/agents/05/audit.log",
-      "sha256": "d434de80edcbc69a5d9ba36b38a14036098be32191d9ff76e55486cbf36ea679"
-    },
-    "exact_audit.log": {
-      "path": "/workspace/scratch/cd904a4bde0f/agents/05/exact_audit.log",
-      "sha256": "fadebe87f7e32ea2f96da941a3b2baf26cbbd24a8c81aa64bf138b06e4aea9fc"
-    },
-    "statement_compile.log": {
-      "path": "/workspace/scratch/cd904a4bde0f/agents/05/statement_compile.log",
-      "sha256": "9fcbf7eeaba24e816eaa4b20e99ebd61cfbf896c629f5ea9d7e674d917caa8da"
-    },
-    "Explanation.md": {
-      "path": "/workspace/scratch/cd904a4bde0f/agents/05/Explanation.md",
-      "sha256": "473b241b5fcfc4ead68c57232f02b00b6643d08d2c2fa09bc49dc317686e6a00"
-    },
-    "independent_checks.json": {
-      "path": "/workspace/scratch/cd904a4bde0f/agents/05/independent_checks.json",
-      "sha256": "8da920ca4038639e82e6cfca33368c32dc5e316f85db26dd29df1793025aa601"
-    },
-    "444295_question.json": {
-      "path": "/workspace/scratch/cd904a4bde0f/agents/05/444295_question.json",
-      "sha256": "eee52912deab0ab03d85bdaef941a739ee405852bd4f226627bd6dd9ac630c2b"
-    },
-    "444295_comments.json": {
-      "path": "/workspace/scratch/cd904a4bde0f/agents/05/444295_comments.json",
-      "sha256": "51ef77499e20fcaee9bfff11ce3c4021c542c519e92bb934358eff7ac2fdb9f9"
-    },
-    "444295_answers.json": {
-      "path": "/workspace/scratch/cd904a4bde0f/agents/05/444295_answers.json",
-      "sha256": "89bbb641481d61fa1433b73c6983499af3ec615e71d1dc4a2c0e01d2d260eed7"
+    "audits/mo-444295.log": {
+      "sha256": "d434de80edcbc69a5d9ba36b38a14036098be32191d9ff76e55486cbf36ea679",
+      "bytes": 115
     }
   },
+  "standalone_verified": true,
+  "pinned_verified": true,
+  "standalone_check": true,
+  "exact_target_check": true,
+  "status": "Standalone and exact imported target accepted by Lean.",
+  "verification_note": "Repository tools/check.sh accepted the exact imported target; only the allowed axioms occur.",
+  "pinned_verification_note": "Repository tools/check.sh accepted the exact imported target with only the allowed axioms.",
   "repository_checker_verified": true,
-  "repository_verdict": {
-    "file": "proofs/mo-444295.lean",
-    "type": "proof",
-    "problem": "mo-444295",
-    "ok": true,
-    "kind": "open",
-    "polarity": "disproof",
-    "theorem": "OMA.disproof",
-    "imports": "OMAStatements.S_mo_444295",
-    "errors": [],
-    "decl": "OMA.S_mo_444295.main",
-    "verdict": "accepted",
-    "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
-    "log": "'OMA.disproof' depends on axioms: [propext, Classical.choice, Quot.sound]"
-  }
+  "upstream_statement_pr": 21166,
+  "upstream_status": "Human translation review pending; no upstream proof acceptance or credit claimed."
 }
