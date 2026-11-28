@@ -1,0 +1,10 @@
+--- Mathlib/LinearAlgebra/Orientation.lean
++++ Mathlib/LinearAlgebra/Orientation.lean
+@@ -342,6 +342,7 @@
+   let := Classical.decEq ι
+   rcases e.orientation_eq_or_eq_neg x₁ with (h₁ | h₁) <;>
+     rcases e.orientation_eq_or_eq_neg x₂ with (h₂ | h₂) <;> simp [h₁, h₂]
++  exact Or.inr (neg_neg e.orientation).symm
+ 
+ /-- If the index type has cardinality equal to the finite dimension, an orientation equals the
+ negation of another orientation if and only if they are not equal. -/

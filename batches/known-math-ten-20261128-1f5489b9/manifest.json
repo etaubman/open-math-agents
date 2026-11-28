@@ -1,0 +1,181 @@
+{
+  "batch": "known-math-ten-20261128-1f5489b9",
+  "interpretation": "Established mathematics, no OEIS, no unresolved conjectures",
+  "formal_conjectures_commit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "lean": "4.33.1",
+  "problems": [
+    {
+      "solver": "01",
+      "id": "mo-218348",
+      "title": "Finite-field polynomial coefficients",
+      "result": "counterexample",
+      "source": "https://mathoverflow.net/questions/218348",
+      "verified": true,
+      "audit_exit_code": 0,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "result_summary": "False: in F_67, nineteen distinct elements of exact order 33 have a product of linear factors whose coefficient of X^13 is zero.",
+      "sha256": {
+        "Audit.log": "34a8af3a9464fb474dfff910575b0107a3028511e29600302bd2074faf88152c",
+        "ExactCheck.lean": "1ef652b790f162357dcce03fa4deb9025fdf691f68d28e2b402b1fb76dc8c43f",
+        "Proof.lean": "00a73a38cc2093047335b8d90fda6518eba6d83346fa4af39a09f38314593cda",
+        "README.md": "72e94c282931afaf2178d1b2f0fa6fe45a07f2feafab8c4edaa8597e43f06faf",
+        "Solution.lean": "15293663c409471a2000077fad2e5e7995bf69a109b815e8e8c12dda1da4ba33",
+        "Solver-notes.md": "42b98ac0d0660eb115c62ee1cd571cc61d4fd6e83e73a48e1c73db26d0f3dc22",
+        "Statement.lean": "f13e128a86e9a2f9975cabc6414ea4c41b2f90cff342eeac4c132a3bb3c6d46d"
+      }
+    },
+    {
+      "solver": "02",
+      "id": "mo-365623",
+      "title": "Signed binomial coefficients",
+      "result": "counterexample and positive example",
+      "source": "https://mathoverflow.net/questions/365623",
+      "verified": true,
+      "audit_exit_code": 0,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "result_summary": "False for every prime row, already row 3. The explicit successful binary selection in row 35 is also verified.",
+      "sha256": {
+        "Audit.log": "8c740b35b6790b32a62406162bf021f67bae034342dff0a4e54ba13ee8f52c6e",
+        "ExactCheck.lean": "c3c57ff9c209b083e637bb1067e35d251960a9af94abd5fc91a4bd6ca710c37b",
+        "Proof.lean": "384c189b3f3d0ab443624b2d9b755fcfdcf47999133672b57b02aacad418f3bd",
+        "README.md": "b6a512d41db039b6154f7cdb918cf94f7ef1a718c8c0e04a2bca3d8693135c02",
+        "Solution.lean": "ea008125321bc1ea760ddaf5bee45bbf37c85a18e54485dd8367779b5110ec74",
+        "Solver-notes.md": "1d5688f8b9652962e380fb0c66775042b3220bebb16617457a7311928732ad72",
+        "Statement.lean": "4416f18b61550d2a1370356a7d5e12c9ff2a6f8c1e921efdaebc672b3aac524c"
+      }
+    },
+    {
+      "solver": "03",
+      "id": "mo-69411",
+      "title": "Real parts of polynomial roots",
+      "result": "bound",
+      "source": "https://mathoverflow.net/questions/69411",
+      "verified": true,
+      "audit_exit_code": 0,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "result_summary": "Every root z of a nonzero real polynomial satisfies Re(z) ≤ 1 + max_(i<n) |a_i| / |a_n|, by the Cauchy bound.",
+      "sha256": {
+        "Audit.log": "ebec2a3a0aabefa294ac4b488d5791c056a929d5d9c0fbf3a50f2a1f2540fc0b",
+        "ExactCheck.lean": "77f171ff7ea5cd29b31c330c1f1e5821ded3583be7a761a73ab19fe6a25d6351",
+        "Proof.lean": "ec3c46a61c977d9f10c91a2001d4f483ea9ffcb7eb72c33d88fd281b3a5136af",
+        "README.md": "e7c5b934d02da9182e9550f8a5069583d677b1753f812af0154d91c2523e62bc",
+        "Solution.lean": "f6b5cb6b0fe79698deac885122614c35e3e2569df0461fad04fe43e227e1a407",
+        "Solver-notes.md": "1b4b006aa9ef0731184331ebfefa5ec264ec1de453738882a458b40f0b9d5e7b",
+        "Statement.lean": "e4275ae22698d3fd71c638266737c97f0eac365bbee7e032f29ce47aa5d83315"
+      }
+    },
+    {
+      "solver": "04",
+      "id": "mo-244114",
+      "title": "Radical ideals and coordinate sections",
+      "result": "counterexample",
+      "source": "https://mathoverflow.net/questions/244114",
+      "verified": true,
+      "audit_exit_code": 0,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "result_summary": "False: the kernel of K[x,y] → K[ε]/(ε²), x,y ↦ ε is nonradical, but every coordinate section is radical.",
+      "sha256": {
+        "Audit.log": "8450808757b867171a2747192d7e39680ad78f20c58b2587208d283b851a1830",
+        "ExactCheck.lean": "07fccaa06bf9b3caf0437bb012a71cc7d710c9e033238f5820e5cfa5acb46612",
+        "Proof.lean": "280968409cb3203e173136d7c07a2c3c5669efd67ba2b774f6ee3ba6e815d583",
+        "README.md": "1e0ae12f74b53b673ba641b77943086f05486bb7b4a205b4f4eb2253de085507",
+        "Solution.lean": "0adcdcd2e8741f0ebdd0bd242e4fc30d6f556ffac0efb42e3326ee8cfc30f353",
+        "Solver-notes.md": "5b1075363417f4699126bdc0a5a67c9522b68fe1a12a608a4ff88acf97ba2907",
+        "Statement.lean": "1381a255d0b0f5c88efd0a9eedfcfef0c6add6ef4dbc0cdc2047720054718639"
+      }
+    },
+    {
+      "solver": "05",
+      "id": "mo-185536",
+      "title": "Exponential on self-adjoint elements",
+      "result": "injectivity",
+      "source": "https://mathoverflow.net/questions/185536",
+      "verified": true,
+      "audit_exit_code": 0,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "result_summary": "True: the continuous-functional-calculus logarithm is a left inverse of the exponential on self-adjoint elements. A nonunital extension is included.",
+      "sha256": {
+        "Audit.log": "74515082555721f3c9376c34f71c224575d47da568862fbec738df27d5754184",
+        "ExactCheck.lean": "6c6ee98d42314b372a78942fd78d32c3b216dbfd6d42c3299f8cc86757c92960",
+        "Proof.lean": "4f35b4401cb70dda01e9971e5a36b20bbcb787f27d00006d90584b13073c5557",
+        "README.md": "e46c204d0d7156f5d3cf47861b70d6a611f8c4d60a7ef99b52ca1516e1c69f72",
+        "Solution.lean": "4aa8ea6bccbba94293fd1fc73db0ba7227ddbb7a7694561802652b7ab18132a5",
+        "Solver-notes.md": "3db0d817f120851e5d3afbca9c0b1a015322757c2db3f0510bfd555004ec20f1",
+        "Statement.lean": "d3798b133a878e86a515d3dba361b8583a973a121edf21b477a66642d0aabd71",
+        "orientation-compatibility.json": "b563c45405ba09897a093043ec708b3db279f6fbda83d0017fb5b8e2d3bc80e1",
+        "orientation-compatibility.patch": "81378c68789aac83215aff31855fd6d87804400312732d5b4e9c7f2eb8d273ed"
+      }
+    },
+    {
+      "solver": "06",
+      "id": "mo-308189",
+      "title": "Polynomial rotation inequality",
+      "result": "counterexample",
+      "source": "https://mathoverflow.net/questions/308189",
+      "verified": true,
+      "audit_exit_code": 0,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "result_summary": "False: P(z)=z+2, α=1, z=−1 gives 8/3 on the left and 2 on the right; the actual unit-circle maximum is 3.",
+      "sha256": {
+        "Audit.log": "17602f32a40f7baa6c30989f1be30b6ba8d640e35c2dae78473e1524f9f161c7",
+        "ExactCheck.lean": "6ed2761abe4b19b9a958101830402ad7a4be079d4439faf00b093f905a0e33c5",
+        "Proof.lean": "dfc8e4642081e5a6be9b266c144e3c18475085e535a5dd3d61b51ec0f7f44461",
+        "README.md": "b9cb668dd3162dbe26c3b8eec7bc6818ce5a7879a7c8ed8aea60bcce794a710e",
+        "Solution.lean": "bf8639185c88cd4c338fa5eb728a1a797cf1f8c29c0edd15accd89b7be9f39db",
+        "Solver-notes.md": "6fe0f1f31880795294f2f55f3fb6f10cd167fd0c1f939260b2c4d9d039ec97c8",
+        "Statement.lean": "5e11d0d66f23cccde5a05ac67b65f009c074a3adbe94597d541211c8574c963b"
+      }
+    },
+    {
+      "solver": "08",
+      "id": "mo-72143",
+      "title": "Shifted matrix inverse information",
+      "result": "counterexample",
+      "source": "https://mathoverflow.net/questions/72143",
+      "verified": true,
+      "audit_exit_code": 0,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "result_summary": "False: two explicit invertible 2×2 complex matrices have the same A⁻¹v but different (A+I)⁻¹v; all four inverses are certified.",
+      "sha256": {
+        "Audit.log": "91f07a53add1748cab898b1671dbd0ea577394df79f2c2fbf5faf76bd787d5f4",
+        "ExactCheck.lean": "72f25b778573772622414babe868b6752096cac6805a7fd832de820062b8b8c6",
+        "Proof.lean": "e1b99b239257a29355b94d11ac4fa745f7dae28cf252e2bb34264a1ec9cb1c79",
+        "README.md": "f2906666c9a93b6d864da16482d0e25c194b5c5c1290b210536a1d459ac0288a",
+        "Solution.lean": "e03accdd19a162fc60f4ea1ec24e66150de1204f1cae696f55f06598c7058f31",
+        "Solver-notes.md": "ddc1f48153e88aeb6996a8a8c67a6e10e3c1c7afb3988b173c31647b852413e7",
+        "Statement.lean": "cd50b2967aa79cf2700987fa9e4873bd6ab8c7e660f22b2149d9621c93d28355"
+      }
+    }
+  ],
+  "verified_count": 7,
+  "mathlib_commit": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "publication_status": "Independent verified solutions; no new upstream acceptance or credit claimed"
+}

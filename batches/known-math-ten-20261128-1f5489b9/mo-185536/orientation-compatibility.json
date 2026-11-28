@@ -1,0 +1,9 @@
+{
+  "module": "Mathlib.LinearAlgebra.Orientation",
+  "before_sha256": "a21ace7cf39c7f6c8084e72d6036fdbcd79ede00408777126fdf5f841407cea8",
+  "after_sha256": "229dbe533f01ee59f43e0c449c1a58dc4f0bf0b8cdd0eec1685dc21c8b3471ca",
+  "change": "Add explicit final proof of remaining disjunction using Or.inr and neg_neg in Orientation.eq_or_eq_neg. No theorem statements, definitions, or assumptions changed.",
+  "reason": "Pinned cache/source combination left a double-negation disjunction unsolved in the original proof.",
+  "scope": "Private overlay only; source checkout unchanged.",
+  "authorized_by": "Parent /root"
+}

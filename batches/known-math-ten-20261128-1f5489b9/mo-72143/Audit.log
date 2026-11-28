@@ -1,0 +1,5 @@
+/workspace/scratch/1f5489b91966/agents/08/ExactCheck.lean:28:8: warning: declaration uses `sorry`
+/workspace/scratch/1f5489b91966/agents/08/ExactCheck.lean:105:2: warning: Unused tactic linter: `change ¬OMA.S_mo_72143.claim` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'OMA.disproof' depends on axioms: [propext, Classical.choice, Quot.sound]

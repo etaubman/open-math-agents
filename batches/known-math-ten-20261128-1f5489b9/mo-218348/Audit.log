@@ -1,0 +1,5 @@
+/workspace/scratch/1f5489b91966/agents/01/ExactCheck.lean:28:8: warning: declaration uses `sorry`
+/workspace/scratch/1f5489b91966/agents/01/ExactCheck.lean:63:32: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'OMA.disproof' depends on axioms: [propext, Classical.choice, Quot.sound]
