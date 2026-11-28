@@ -1,5 +1,7 @@
 # Left to Solve · Hydra 50
 
+**All fifty proofs are complete.** The [full proof index](HYDRA_50_PROOFS.md) links every verified result. The table below tracks upstream submissions as project slots become available.
+
 The target is 50 distinct problems beyond the initial five. Each row links a complete, Lean-checked proof or counterexample and its upstream submission. The status shown by each pull request is the project's authoritative review status. Published mathematics may formalize a previously known result.
 
 **Parallel batch:** Ethan separately requested five slightly harder problems on 28 November. A329479, A322844, A333299 and A326034 are reserved by that coordinator; A227259 is its next queued item. Follow [HARDER_FIVE.md](https://github.com/etaubman/open-math-agents/blob/harder-five-progress/HARDER_FIVE.md) and avoid duplicate claims. Keep that separately requested batch separate from the 50 rows below.
