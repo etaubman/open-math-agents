@@ -1,0 +1,183 @@
+{
+  "title": "Ten solved problems in known mathematics",
+  "created_at": "2026-11-28T05:47:48.816698+00:00",
+  "proof_file": "KnownMath.lean",
+  "proof_sha256": "ad81748dd3ee16053e60ba9629f49869d2d3ca8ac39777cff7eb7e870735c524",
+  "status": "all_ten_verified",
+  "distinct_problem_agents": 10,
+  "execution": "Ten distinct agents, in waves subject to the three-worker concurrency limit.",
+  "scope": {
+    "oeis_problems": false,
+    "open_research_conjectures": false,
+    "novelty_claim": false,
+    "upstream_acceptance_claim": false
+  },
+  "environment": {
+    "lean_version": "4.33.1",
+    "mathlib_commit": "0df444a360eaa60ab8c11dca51a86af692955474"
+  },
+  "verification": {
+    "compiler_exit_code": 0,
+    "audited_declarations": 29,
+    "options": {
+      "autoImplicit": false,
+      "relaxedAutoImplicit": false
+    },
+    "allowed_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "source_scan_passed": true,
+    "evidence": "verification/result.json",
+    "compiler_output": "verification/axioms.log"
+  },
+  "independent_mathematical_reviews": [
+    {
+      "problem": 2,
+      "reviewer": "/root/problem_03",
+      "result": "pass: subset sums, threshold, parity, maximality, exact source scope"
+    },
+    {
+      "problem": 7,
+      "reviewer": "/root/problem_01",
+      "result": "pass: general semiring assumptions, exponent bound and zero-witness edge case"
+    },
+    {
+      "problem": 8,
+      "reviewer": "/root/problem_01",
+      "result": "pass: identity, all orderings, substitution and positive denominator"
+    }
+  ],
+  "problems": [
+    {
+      "number": 1,
+      "title": "Nilpotent sum and nonnilpotent product",
+      "source": "https://math.stackexchange.com/questions/5061367",
+      "declarations": [
+        "NilpotentSumProduct.solution"
+      ],
+      "body_sha256": "b315b0e808fff7b9cc8febde580796ce44ec22d19d725142d0cd7d93563b3765",
+      "agent": "/root/problem_01",
+      "verified": true
+    },
+    {
+      "number": 2,
+      "title": "Consecutive bases with exponents one or two",
+      "source": "https://mathoverflow.net/questions/471586",
+      "declarations": [
+        "ConsecutivePowers.representation",
+        "ConsecutivePowers.solution"
+      ],
+      "body_sha256": "17b8e4dc9ae54515cfb2283e26406c119e3efefca7795e009e5ad5f1ed7d9198",
+      "agent": "/root/problem_02",
+      "verified": true
+    },
+    {
+      "number": 3,
+      "title": "A bipartite graph with no hypercube embedding",
+      "source": "https://math.stackexchange.com/questions/4653200",
+      "declarations": [
+        "OMA.S_mse_4653200.k23_bipartite",
+        "OMA.S_mse_4653200.k23_no_embedding",
+        "OMA.S_mse_4653200.finite_refutation",
+        "OMA.S_mse_4653200.main"
+      ],
+      "body_sha256": "a2ddbb9592270c4cc718b28d905b45b6554ba130b9a350942355087089a26d4e",
+      "agent": "/root/problem_03",
+      "verified": true
+    },
+    {
+      "number": 4,
+      "title": "A continuous bijection that is neither open nor closed",
+      "source": "https://math.stackexchange.com/questions/457918",
+      "declarations": [
+        "OMA.S_mse_457918.counterexample",
+        "OMA.S_mse_457918.main"
+      ],
+      "body_sha256": "0a8dd9ede0b90da1060bbd039ece8d511de07221d0f77808b2c97b43651bbd3b",
+      "agent": "/root/problem_04",
+      "verified": true
+    },
+    {
+      "number": 5,
+      "title": "Eventually prime-valued integer polynomials",
+      "source": "https://math.stackexchange.com/questions/3886252",
+      "declarations": [
+        "PrimePolynomial.solution",
+        "PrimePolynomial.characterization"
+      ],
+      "body_sha256": "44d58d00d4c5484bba37e4d577e64a3cef8bd3bf05828f995713f83b432ae15d",
+      "agent": "/root/problem_05",
+      "verified": true
+    },
+    {
+      "number": 6,
+      "title": "Irrationality of the sum of two radicals",
+      "source": "https://math.stackexchange.com/questions/2475634",
+      "declarations": [
+        "IrrationalRadicalSum.conjugate_product",
+        "IrrationalRadicalSum.inverse_identity",
+        "IrrationalRadicalSum.solution"
+      ],
+      "body_sha256": "ba33eddaa3d511922c2314af5663d5c8ed2c181aa2b53f35e8e22b08a715def4",
+      "agent": "/root/problem_06",
+      "verified": true
+    },
+    {
+      "number": 7,
+      "title": "An exponent bound for commuting nilpotents",
+      "source": "https://math.stackexchange.com/questions/4698370",
+      "declarations": [
+        "CommutingNilpotents.power_bound",
+        "CommutingNilpotents.sum_nilpotent",
+        "CommutingNilpotents.solution",
+        "CommutingNilpotents.matrix_power_bound"
+      ],
+      "body_sha256": "e30f4afe51277be725eb8ada49de1445b679d5082a5959effecda404a6e31a2d",
+      "agent": "/root/problem_07",
+      "verified": true
+    },
+    {
+      "number": 8,
+      "title": "IMO 2000 Problem 2",
+      "source": "https://www.imo-official.org/assets/documents/problems/2000/2000_eng.pdf",
+      "declarations": [
+        "IMO2000P2.triangle_product_bound",
+        "IMO2000P2.solution"
+      ],
+      "body_sha256": "1c941d2738f598cc2f673a844af303ad516bfdf6cffd963681575a0211c28e37",
+      "agent": "/root/problem_08",
+      "verified": true
+    },
+    {
+      "number": 9,
+      "title": "Cyclic quotients by the center are trivial",
+      "source": "https://math.stackexchange.com/questions/4200015",
+      "declarations": [
+        "CyclicCenterQuotient.commutative",
+        "CyclicCenterQuotient.center_eq_top",
+        "CyclicCenterQuotient.quotient_subsingleton",
+        "CyclicCenterQuotient.solution",
+        "CyclicCenterQuotient.not_prime_card"
+      ],
+      "body_sha256": "aeaf9f882da5702c29cf9560ac7ac129024f09e1a8d19bae7c06cbc342ecf485",
+      "agent": "/root/problem_09",
+      "verified": true
+    },
+    {
+      "number": 10,
+      "title": "Finite unions of proper subspaces",
+      "source": "https://mathoverflow.net/questions/26",
+      "declarations": [
+        "FiniteUnionSubspaces.affine_parameters_subsingleton",
+        "FiniteUnionSubspaces.finite_family",
+        "FiniteUnionSubspaces.solution",
+        "FiniteUnionSubspaces.not_cover"
+      ],
+      "body_sha256": "77a9079aef29362106a99f196ccfb0473eb2db063813b1d015f11d3b23b9868e",
+      "agent": "/root/problem_10",
+      "verified": true
+    }
+  ]
+}

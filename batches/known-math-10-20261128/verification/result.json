@@ -1,0 +1,270 @@
+{
+  "verified": true,
+  "exit_code": 0,
+  "proof_file": "KnownMath.lean",
+  "proof_sha256": "ad81748dd3ee16053e60ba9629f49869d2d3ca8ac39777cff7eb7e870735c524",
+  "strict_auto_implicit": true,
+  "source_scan_passed": true,
+  "audits": [
+    {
+      "declaration": "NilpotentSumProduct.solution",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verified": true
+    },
+    {
+      "declaration": "ConsecutivePowers.representation",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verified": true
+    },
+    {
+      "declaration": "ConsecutivePowers.solution",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verified": true
+    },
+    {
+      "declaration": "OMA.S_mse_4653200.k23_bipartite",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "verified": true
+    },
+    {
+      "declaration": "OMA.S_mse_4653200.k23_no_embedding",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verified": true
+    },
+    {
+      "declaration": "OMA.S_mse_4653200.finite_refutation",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verified": true
+    },
+    {
+      "declaration": "OMA.S_mse_4653200.main",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verified": true
+    },
+    {
+      "declaration": "OMA.S_mse_457918.counterexample",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verified": true
+    },
+    {
+      "declaration": "OMA.S_mse_457918.main",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verified": true
+    },
+    {
+      "declaration": "PrimePolynomial.solution",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verified": true
+    },
+    {
+      "declaration": "PrimePolynomial.characterization",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verified": true
+    },
+    {
+      "declaration": "IrrationalRadicalSum.conjugate_product",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verified": true
+    },
+    {
+      "declaration": "IrrationalRadicalSum.inverse_identity",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verified": true
+    },
+    {
+      "declaration": "IrrationalRadicalSum.solution",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verified": true
+    },
+    {
+      "declaration": "CommutingNilpotents.power_bound",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verified": true
+    },
+    {
+      "declaration": "CommutingNilpotents.sum_nilpotent",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verified": true
+    },
+    {
+      "declaration": "CommutingNilpotents.solution",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verified": true
+    },
+    {
+      "declaration": "CommutingNilpotents.matrix_power_bound",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verified": true
+    },
+    {
+      "declaration": "IMO2000P2.triangle_product_bound",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verified": true
+    },
+    {
+      "declaration": "IMO2000P2.solution",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verified": true
+    },
+    {
+      "declaration": "CyclicCenterQuotient.commutative",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verified": true
+    },
+    {
+      "declaration": "CyclicCenterQuotient.center_eq_top",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verified": true
+    },
+    {
+      "declaration": "CyclicCenterQuotient.quotient_subsingleton",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verified": true
+    },
+    {
+      "declaration": "CyclicCenterQuotient.solution",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verified": true
+    },
+    {
+      "declaration": "CyclicCenterQuotient.not_prime_card",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verified": true
+    },
+    {
+      "declaration": "FiniteUnionSubspaces.affine_parameters_subsingleton",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verified": true
+    },
+    {
+      "declaration": "FiniteUnionSubspaces.finite_family",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verified": true
+    },
+    {
+      "declaration": "FiniteUnionSubspaces.solution",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verified": true
+    },
+    {
+      "declaration": "FiniteUnionSubspaces.not_cover",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verified": true
+    }
+  ]
+}
