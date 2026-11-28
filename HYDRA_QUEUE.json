@@ -138,6 +138,12 @@
       "proof_commit": "ae74c6cc92c0e296540f0efbebc3620e364ca36c",
       "statement_commit": "e1417047bc7448b12805e4f43f3468a57afe2599",
       "result": "Proved the five-letter +2,0,−1 repeated-value count, its ordinary generating function and recurrence."
+    },
+    {
+      "id": "A250017",
+      "proof_commit": "52a81efb2c1f6f4cb3261d9f86aa231e19c6ddd5",
+      "statement_commit": "86c76f03aa8cda52f42c3bb45e7f56cbd884205f",
+      "result": "Used eighty states to count three overlapping six-letter windows and prove the empirical degree-eight polynomial, recurrence and generating function."
     }
   ]
 }
