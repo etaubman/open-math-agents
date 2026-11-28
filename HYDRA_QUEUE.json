@@ -192,6 +192,12 @@
       "proof_commit": "4718686774515606fa6586bd0cc1621c92d10a39",
       "statement_commit": "248dce5f5b8f9678244f9fa882c4cbadbc807ffa",
       "result": "Proved Barker’s proposed generating function. At n=4 the literal count is 48 and the proposed recurrence gives 56. Proved the corrected recurrence for all n≥5. Earlier n=4 counterexample: https://www.trureturing.org/research/oeis-a181278-barker-binary-gram-recurrence-refutation/."
+    },
+    {
+      "id": "A288665",
+      "proof_commit": "90aa25e1b1ac20a3e00d9e9745b22533cecff42e",
+      "statement_commit": "87ea76c4c9281e67a51f4f42676c8a527711734b",
+      "result": "Proved the lengths of the literal 00→0110 and 10→000 substitution follow A288668. The initial lengths 2, 4, 5 are consistent with its term table, generating function and Mathematica code; its prose misindexes the latter two. See https://oeis.org/A288668."
     }
   ]
 }
