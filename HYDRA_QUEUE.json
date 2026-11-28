@@ -198,6 +198,18 @@
       "proof_commit": "90aa25e1b1ac20a3e00d9e9745b22533cecff42e",
       "statement_commit": "87ea76c4c9281e67a51f4f42676c8a527711734b",
       "result": "Proved the lengths of the literal 00→0110 and 10→000 substitution follow A288668. The initial lengths 2, 4, 5 are consistent with its term table, generating function and Mathematica code; its prose misindexes the latter two. See https://oeis.org/A288668."
+    },
+    {
+      "id": "A396844",
+      "proof_commit": "ddb00eac09bd7d0176cddb1983b7ade8cf9d1419",
+      "statement_commit": "6158b3f762fe6effc34850b68bc633d6c9c31749",
+      "result": "Proved the normalized series exists and its coefficients force a(17)=113101684573952804, congruent to 4 mod 16. This refutes the divisibility clause and independently checks the witness previously published by TrureTuring."
+    },
+    {
+      "id": "A226617",
+      "proof_commit": "a687bdf792e41b6c31548b86bf9864b7ef25d8f2",
+      "statement_commit": "579d1bb6689c17999552acee7c4cf24fa47d5955",
+      "result": "For every positive n, constructed an odd parameter k for which the 3x+k iteration has a primitive cycle through 1 with exactly n odd terms. The parameter varies with n."
     }
   ]
 }
