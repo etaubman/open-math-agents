@@ -96,6 +96,12 @@
       "proof_commit": "847ee63f09058bad24c4264f2ccfcfb2fabc2b5b",
       "statement_commit": "a0b970ba3e9804150ef54e87a38598ab097a9860",
       "result": "Proved the count and the proposed recurrence and generating function for the cyclic neighbor rule on four entries, including the exceptional two-letter case."
+    },
+    {
+      "id": "A253130",
+      "proof_commit": "60871d5d49b21f3c596399061c82f78b003368b2",
+      "statement_commit": "87454978ee262f5735624ca1e47e84a76e1197eb",
+      "result": "Counted equal adjacent triple medians in four-letter words by order patterns, proving the quartic, recurrence and generating function."
     }
   ]
 }
