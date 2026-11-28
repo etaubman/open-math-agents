@@ -1,0 +1,16 @@
+{
+  "problem_id": "mo-442547",
+  "lean": "4.33.1",
+  "statement_body_unchanged": true,
+  "ok": true,
+  "stage": "proof-audit",
+  "theorem": "OMA.disproof",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "returncode": 0,
+  "proof_sha256": "8eb3031255da74a23f7cd15a59c7c4aa729d3306d137629e5c3f83081db847da",
+  "statement_sha256": "78b02b2fe03581d9b04f78fa318b082fc3fe887b75455dc1d58c18bfe27f3797"
+}

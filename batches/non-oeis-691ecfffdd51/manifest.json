@@ -1,0 +1,173 @@
+{
+  "batch": "non-oeis-691ecfffdd51",
+  "date": "2026-11-28",
+  "owner": "etaubman",
+  "requested_problems": 10,
+  "agents_started": 9,
+  "kernel_verified_count": 6,
+  "lean": "4.33.1",
+  "mathlib_commit": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "formal_conjectures_commit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "source_repository_base": "da942fcbcd485eb0c2abd945b618003f9eee41bb",
+  "problems": [
+    {
+      "id": "mo-466940",
+      "agent": "solver01",
+      "title": "Two proposed concentration bounds",
+      "outcome": "disproof",
+      "source": "https://mathoverflow.net/questions/466940/a-concentration-inequality-derived-from-freedman-s-inequality",
+      "result": "Both fail for 32 variables identically -1 on a one-point probability space.",
+      "kernel_verified": true,
+      "verification": {
+        "problem_id": "mo-466940",
+        "lean": "4.33.1",
+        "statement_body_unchanged": true,
+        "ok": true,
+        "stage": "proof-audit",
+        "theorem": "OMA.disproof",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "returncode": 0,
+        "proof_sha256": "a2edb65d7d3d2fa8c985d236bc1ea3f67f04efc891b9a10f474d9bb97e98fa1a",
+        "statement_sha256": "34954aeea985b855024a6a87e5fd59d2c3750be33e4668876b0b8fd1052b26a1"
+      },
+      "upstream_status": "statement review not yet submitted"
+    },
+    {
+      "id": "mo-256897",
+      "agent": "solver02",
+      "title": "Matrix versus tensor best approximation",
+      "outcome": "disproof",
+      "source": "https://mathoverflow.net/questions/256897/doubt-on-the-best-low-rank-approximation-of-a-symmetric-tensor",
+      "result": "A global quadratic minimizer has larger cubic error than an explicit competitor.",
+      "kernel_verified": true,
+      "verification": {
+        "problem_id": "mo-256897",
+        "lean": "4.33.1",
+        "statement_body_unchanged": true,
+        "ok": true,
+        "stage": "proof-audit",
+        "theorem": "OMA.disproof",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "returncode": 0,
+        "proof_sha256": "a3d1d128882f45ce7b780184d8865485779184342adbe7a1c17a63b95f316791",
+        "statement_sha256": "44d5e8b2b5f7b9c57c32ad157887402666171ffd12a2ad08ed9b207823e5b597"
+      },
+      "upstream_status": "statement review not yet submitted"
+    },
+    {
+      "id": "mo-48770",
+      "agent": "solver03",
+      "title": "Lipschitz norm under moving-domain limits",
+      "outcome": "proof",
+      "source": "https://mathoverflow.net/questions/48770/controlling-the-lipschitz-norm-of-the-limit-of-a-sequence-of-functions",
+      "result": "A uniform Lipschitz and supremum bound passes to the Hausdorff limit under the stated convergence.",
+      "kernel_verified": true,
+      "verification": {
+        "problem_id": "mo-48770",
+        "lean": "4.33.1",
+        "statement_body_unchanged": true,
+        "ok": true,
+        "stage": "proof-audit",
+        "theorem": "OMA.solution",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "returncode": 0,
+        "proof_sha256": "020d4d8d44fbf51c8dade20abfd5f66be75f1a29c18a635ebd2c1c0386693df9",
+        "statement_sha256": "4e1e11f4cb3aaa5e01ac40f47f1fed89b1e11a8ef1980534bc285b30bf1ca2a7"
+      },
+      "upstream_status": "statement review not yet submitted"
+    },
+    {
+      "id": "mo-442547",
+      "agent": "solver04",
+      "title": "A proposed integral inequality",
+      "outcome": "disproof",
+      "source": "https://mathoverflow.net/questions/442547/question-on-an-integral-inequality",
+      "result": "A uniform two-point space satisfies the strict L1 hypothesis but gives 9/2 > 3.",
+      "kernel_verified": true,
+      "verification": {
+        "problem_id": "mo-442547",
+        "lean": "4.33.1",
+        "statement_body_unchanged": true,
+        "ok": true,
+        "stage": "proof-audit",
+        "theorem": "OMA.disproof",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "returncode": 0,
+        "proof_sha256": "8eb3031255da74a23f7cd15a59c7c4aa729d3306d137629e5c3f83081db847da",
+        "statement_sha256": "78b02b2fe03581d9b04f78fa318b082fc3fe887b75455dc1d58c18bfe27f3797"
+      },
+      "upstream_status": "statement review not yet submitted"
+    },
+    {
+      "id": "mo-311259",
+      "agent": "solver05",
+      "title": "Defective eigenvalues in a block matrix",
+      "outcome": "disproof",
+      "source": "https://mathoverflow.net/questions/311259/eigenvalues-of-a-square-block-matrix",
+      "result": "The displayed tridiagonal family has a length-two Jordan chain at eigenvalue -1 for d=2,a=2.",
+      "kernel_verified": true,
+      "verification": {
+        "problem_id": "mo-311259",
+        "lean": "4.33.1",
+        "statement_body_unchanged": true,
+        "ok": true,
+        "stage": "proof-audit",
+        "theorem": "OMA.disproof",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "returncode": 0,
+        "proof_sha256": "cb45e77fddc5dd98056e9ea28c7b5da864fd31619dcf8abda4fd4c8aafeb6e98",
+        "statement_sha256": "44ae62f01553ec0858ff8af8f968263e5b20fea2ee8091b9e38dff16f0111e1a"
+      },
+      "upstream_status": "statement review not yet submitted"
+    },
+    {
+      "id": "mo-471006",
+      "agent": "solver06",
+      "title": "Finiteness of a root-constrained polynomial family",
+      "outcome": "disproof",
+      "source": "https://mathoverflow.net/questions/471006/are-there-only-finitely-many-totally-positive-algebraic-integers-of-bounded-heig",
+      "result": "Every nonempty polynomial family in the literal formulation is infinite by taking positive powers.",
+      "kernel_verified": true,
+      "verification": {
+        "problem_id": "mo-471006",
+        "lean": "4.33.1",
+        "ok": true,
+        "stage": "proof-audit",
+        "theorem": "OMA.disproof",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "returncode": 0,
+        "statement_body_unchanged": true,
+        "verified_by": "solver06",
+        "parent_checked_byte_identity": true,
+        "proof_sha256": "167347614075cb74f21c21f8f0c359da3a30a114b46f76a52ddd3e7de1400ef1",
+        "statement_sha256": "5800ee7311a374f16565dafdd9f3ae5f6c3bc436d22090f0375cbd2eb7e9bf29"
+      },
+      "upstream_status": "statement review not yet submitted"
+    }
+  ],
+  "novelty_note": "This batch records mathematical resolutions and checked formalizations; it makes no claim of ten new research discoveries or upstream acceptance."
+}
