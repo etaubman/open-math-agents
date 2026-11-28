@@ -60,6 +60,12 @@
       "proof_commit": "5fc4374dc4b114e0dec79292f73cc7111b23fb67",
       "statement_commit": "b73a6ae7fc597cd8edd04a8b3e860462b597fb87",
       "result": "Proved count from the first adjacent repeat, generating function, and fifth-order recurrence for four entries."
+    },
+    {
+      "id": "A269584",
+      "proof_commit": "ad6b950d03597b3784186d73fb647ababe431b61",
+      "statement_commit": "f27ba1d853cb1ebf9e8e922162f47d7251c8487b",
+      "result": "Derived the quartic count, generating function and recurrence by recursively scanning adjacent repeats of four letters."
     }
   ]
 }
