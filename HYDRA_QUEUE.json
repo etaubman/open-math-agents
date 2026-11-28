@@ -102,6 +102,18 @@
       "proof_commit": "60871d5d49b21f3c596399061c82f78b003368b2",
       "statement_commit": "87454978ee262f5735624ca1e47e84a76e1197eb",
       "result": "Counted equal adjacent triple medians in four-letter words by order patterns, proving the quartic, recurrence and generating function."
+    },
+    {
+      "id": "A288473",
+      "proof_commit": "2f3e5ed21442ef063ae7be6042985a9a17e101d4",
+      "statement_commit": "e5ce46097a894a34274aa480a23eb6214e8935f0",
+      "result": "Proved the proposed iterate lengths from the literal binary replacement, using three blocks and an exact third-order recurrence."
+    },
+    {
+      "id": "A269437",
+      "proof_commit": "ec700f5c772c55bd70a0b8f5e8e6d174c484d52f",
+      "statement_commit": "129298a7f8c4cb9aecdad6a9a304b8ecc50fa2bd",
+      "result": "Proved the quintic count, generating function and recurrence for five-letter words whose successive repeated values weakly decrease."
     }
   ]
 }
