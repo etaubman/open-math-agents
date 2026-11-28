@@ -1,0 +1,359 @@
+{
+  "date": "2026-11-28",
+  "requested_count": 10,
+  "completed_solver_count": 10,
+  "lean_version": "4.33.1",
+  "lean_commit": "819816b2e0a3bf405af45ae5c7af2491d8f5bee6",
+  "mathlib_commit": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "formal_conjectures_commit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "allowed_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "scope": "Ten distinct full non-OEIS target statements, excluding earlier user batches; no novelty or upstream acceptance claim.",
+  "results": [
+    {
+      "problem_id": "mo-322037",
+      "agent": "non_oeis_01",
+      "title": "Uniform minimizer of a cyclic quadratic form",
+      "outcome": "disproved",
+      "summary": "The vector (1/2,1/2,0,0,0) has cyclic quadratic value 3/4, below the uniform vector's 4/5.",
+      "source_url": "https://mathoverflow.net/questions/322037/a-nice-but-non-definite-quadratic-programme",
+      "exact_theorem": "OMA.disproof",
+      "standalone_theorem": "NonOeis322037.disproof",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "novelty": "Formalization of counterexample supplied by Ron P in source comments; no novelty claim",
+      "original_statement_unchanged": true,
+      "upstream_submission_created_by_this_batch": false,
+      "sha256": {
+        "standalone/mo-322037.lean": "007cc1010a9928c5ad0ea87c138376c1357694daf3f16c87385cc5f491b4e0e1",
+        "proofs/mo-322037.lean": "56beb755e1967364193f5ff7f83a7843a3dcbc86e09ce496820eab6c179e7153",
+        "statements/mo-322037.lean": "fbb331c103a896c921a8f92d7a0202feef2b4edf6af37163e1ee877755ffad3b",
+        "explanations/mo-322037.md": "e9b58a8d17bb6ce25673601b53feac8addebe04e8d9490908c9ec9fcbe1c13d6"
+      },
+      "standalone_file": "standalone/mo-322037.lean",
+      "submission_file": "proofs/mo-322037.lean",
+      "original_statement_file": "statements/mo-322037.lean",
+      "explanation_file": "explanations/mo-322037.md",
+      "verification": {
+        "solver_standalone": "passed",
+        "solver_exact_target": "passed",
+        "coordinator_exact_target": "passed",
+        "coordinator_submission_linter": "passed"
+      }
+    },
+    {
+      "problem_id": "mo-270743",
+      "agent": "non_oeis_02",
+      "title": "Sparse matrix approximation using only a few dense rows",
+      "outcome": "proved",
+      "summary": "Retaining the s rows with largest squared norms minimizes the squared Frobenius residual.",
+      "source_url": "https://mathoverflow.net/questions/270743",
+      "exact_theorem": "OMA.solution",
+      "standalone_theorem": "OMA.S_mo_270743.solution",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "novelty": "Independent formalization of known mathematics. Largest-norm rule appears in answers by Federico Poloni (2017-08-27) and Rodrigo de Azevedo (2017-05-27).",
+      "original_statement_unchanged": true,
+      "upstream_submission_created_by_this_batch": false,
+      "sha256": {
+        "standalone/mo-270743.lean": "c3c217ead6202059713c8a88163a930ea31e36627ab0d9832ecdf868c3dc109d",
+        "proofs/mo-270743.lean": "39e5bf7dfb42f7202d3e40ec82699d335db7444cc23a6bd76263625e10aed907",
+        "statements/mo-270743.lean": "a33650834893c05665f8b28a08812d678bebe9e08286f692e3a8b638bfb1d4de",
+        "explanations/mo-270743.md": "717919348dfcec95ffbac03b3bf3c3a7b227ad638c9637a1022c6af4c8d6daca"
+      },
+      "standalone_file": "standalone/mo-270743.lean",
+      "submission_file": "proofs/mo-270743.lean",
+      "original_statement_file": "statements/mo-270743.lean",
+      "explanation_file": "explanations/mo-270743.md",
+      "verification": {
+        "solver_standalone": "passed",
+        "solver_exact_target": "passed",
+        "coordinator_exact_target": "passed",
+        "coordinator_submission_linter": "passed"
+      }
+    },
+    {
+      "problem_id": "mo-171478",
+      "agent": "non_oeis_03",
+      "title": "Coercivity cannot be dropped from Minty’s theorem",
+      "outcome": "proved",
+      "summary": "The clipped map x ↦ max(0,min(1,x)) is bounded, continuous and monotone, but noncoercive and not onto.",
+      "source_url": "https://mathoverflow.net/questions/171478",
+      "exact_theorem": "OMA.solution",
+      "standalone_theorem": "NonOEIS171478.solution",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "novelty": "Independent formalization of an elementary known type of counterexample; no first-solution claim.",
+      "original_statement_unchanged": true,
+      "upstream_submission_created_by_this_batch": false,
+      "sha256": {
+        "standalone/mo-171478.lean": "8af52fc25f82fd6024de9d6b670d2675aef74d544d9850d642bf1de8ec6f434e",
+        "proofs/mo-171478.lean": "348aa8e14fbf7ad523899bb2975cfc00daeb2fe76b02339a8c77e0386a7a7756",
+        "statements/mo-171478.lean": "e6662d28528887d5b2aac22804484f79141e7405c15d4314b2f9ed289431d124",
+        "explanations/mo-171478.md": "c225d15b38a70fc1c9c503d20997ef7ff149e6d1315bfe16f7a50fdbc940b08d"
+      },
+      "standalone_file": "standalone/mo-171478.lean",
+      "submission_file": "proofs/mo-171478.lean",
+      "original_statement_file": "statements/mo-171478.lean",
+      "explanation_file": "explanations/mo-171478.md",
+      "verification": {
+        "solver_standalone": "passed",
+        "solver_exact_target": "passed",
+        "coordinator_exact_target": "passed",
+        "coordinator_submission_linter": "passed"
+      }
+    },
+    {
+      "problem_id": "mo-236533",
+      "agent": "non_oeis_04",
+      "title": "Uniform stochastic right factor",
+      "outcome": "proved",
+      "summary": "Choosing every entry of X as 1/n makes both X and AX row stochastic and every entry of AX equal.",
+      "source_url": "https://mathoverflow.net/questions/236533",
+      "exact_theorem": "OMA.solution",
+      "standalone_theorem": "StochasticUniform236533.solution",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "novelty": "Formalization of the uniform construction in an existing source comment; no novelty claim.",
+      "original_statement_unchanged": true,
+      "upstream_submission_created_by_this_batch": false,
+      "sha256": {
+        "standalone/mo-236533.lean": "0571bf885a1c1bf7a486ced895932a448a780150eceefd5be2bd6bb44dba290c",
+        "proofs/mo-236533.lean": "bd3ac8174f6bee5c13e1a40379d68fc713c489b8ffaa87a248d10afc00fbe8e7",
+        "statements/mo-236533.lean": "9038937e514b438541ec6dd8d2498a61c986ce0d4fa7633878149f262180aea8",
+        "explanations/mo-236533.md": "4aa8e0d46d2ca7c8f34d740442fe6983bc06091e7178340c9e254b5164de64fa"
+      },
+      "standalone_file": "standalone/mo-236533.lean",
+      "submission_file": "proofs/mo-236533.lean",
+      "original_statement_file": "statements/mo-236533.lean",
+      "explanation_file": "explanations/mo-236533.md",
+      "verification": {
+        "solver_standalone": "passed",
+        "solver_exact_target": "passed",
+        "coordinator_exact_target": "passed",
+        "coordinator_submission_linter": "passed"
+      }
+    },
+    {
+      "problem_id": "mo-219776",
+      "agent": "non_oeis_05",
+      "title": "Nonlinear solutions of a Cauchy-like functional equation",
+      "outcome": "disproved",
+      "summary": "The nonlinear function f(x)=x²+2x solves the functional equation with h(y)=1+y and g(y)=(1+y)².",
+      "source_url": "https://mathoverflow.net/questions/219776/cauchy-like-functional-equation-fhyxy-gyfxfy",
+      "exact_theorem": "OMA.disproof",
+      "standalone_theorem": "NonOeis219776.disproof",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "novelty": "Independent Lean formalization of mike’s October 8, 2015 counterexample; no novelty or upstream acceptance claim",
+      "original_statement_unchanged": true,
+      "upstream_submission_created_by_this_batch": false,
+      "sha256": {
+        "standalone/mo-219776.lean": "f57b0c76f070a6f624998ee66d2a9661f539cbfa64eecf3bde2c8ee380d99db3",
+        "proofs/mo-219776.lean": "f509ecc77b37b10eff55492772bb61d478fbb9ffa842cf012a6dbd1685342793",
+        "statements/mo-219776.lean": "24473e981110ffe1bff90558598b9c3692c87a1f99030ed2e1db78167c65a8c4",
+        "explanations/mo-219776.md": "942eaf7230e16baea51d5829b2eec2e7c7895e3baf50276987fff00737ff2b01"
+      },
+      "standalone_file": "standalone/mo-219776.lean",
+      "submission_file": "proofs/mo-219776.lean",
+      "original_statement_file": "statements/mo-219776.lean",
+      "explanation_file": "explanations/mo-219776.md",
+      "verification": {
+        "solver_standalone": "passed",
+        "solver_exact_target": "passed",
+        "coordinator_exact_target": "passed",
+        "coordinator_submission_linter": "passed"
+      }
+    },
+    {
+      "problem_id": "mo-315628",
+      "agent": "non_oeis_06",
+      "title": "Bounded exchangeable Bernoulli variables need not be negatively correlated",
+      "outcome": "disproved",
+      "summary": "An exchangeable three-bit distribution with at most two successes has positive pairwise covariance 1/18.",
+      "source_url": "https://mathoverflow.net/questions/315628",
+      "exact_theorem": "OMA.disproof",
+      "standalone_theorem": "Exchangeable315628.disproof",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "novelty": "Independent formalization of a negative answer already known in source comments; no first-solution claim",
+      "original_statement_unchanged": true,
+      "upstream_submission_created_by_this_batch": false,
+      "sha256": {
+        "standalone/mo-315628.lean": "b72826aa2a82c9d44e2ca7ccea2478bce9c8715566b46a62a0a130df62cd1c3c",
+        "proofs/mo-315628.lean": "a42556849c5201adcdde0fd12e473ab565564a8cd938c95dd917d5fb79f74bb2",
+        "statements/mo-315628.lean": "b8de8e2d6bdcbc08d2cbbb432f723102543f4425ba85bd09c4e9b0061fe15764",
+        "explanations/mo-315628.md": "7affcab10e3a81eef2f51ec8fbb8d6e8bc69d8bf472e3f0ef62f76bbe25a01bd"
+      },
+      "standalone_file": "standalone/mo-315628.lean",
+      "submission_file": "proofs/mo-315628.lean",
+      "original_statement_file": "statements/mo-315628.lean",
+      "explanation_file": "explanations/mo-315628.md",
+      "verification": {
+        "solver_standalone": "passed",
+        "solver_exact_target": "passed",
+        "coordinator_exact_target": "passed",
+        "coordinator_submission_linter": "passed"
+      }
+    },
+    {
+      "problem_id": "mo-128018",
+      "agent": "non_oeis_07",
+      "title": "Integer-valued polynomial evaluations need not pass to the gcd",
+      "outcome": "disproved",
+      "summary": "At x=1/2, P=2X and Q=2X²+X both evaluate to 1, but their primitive gcd X evaluates to a noninteger.",
+      "source_url": "https://mathoverflow.net/questions/128018",
+      "exact_theorem": "OMA.disproof",
+      "standalone_theorem": "NonOeis128018.disproof",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "novelty": "Formalization of known source-comment counterexample; no novelty or upstream credit claim",
+      "original_statement_unchanged": true,
+      "upstream_submission_created_by_this_batch": false,
+      "sha256": {
+        "standalone/mo-128018.lean": "f759ff6e108af20eaa9cf3df6ae89e81d7af15e7a54b279fd6e940ba272c5198",
+        "proofs/mo-128018.lean": "9b341040a99cfd9576255bf2cf5479039cc135606eb0f9420710d4bea69dbab1",
+        "statements/mo-128018.lean": "ebb307e501c7dd82e8da93cc01a4210963d1d2b050bf428a6357b5d1006b3c23",
+        "explanations/mo-128018.md": "186fcd4893b6f753581b96ee88da789fa08bb901d134aeef227dfe67cd6dbe70"
+      },
+      "standalone_file": "standalone/mo-128018.lean",
+      "submission_file": "proofs/mo-128018.lean",
+      "original_statement_file": "statements/mo-128018.lean",
+      "explanation_file": "explanations/mo-128018.md",
+      "verification": {
+        "solver_standalone": "passed",
+        "solver_exact_target": "passed",
+        "coordinator_exact_target": "passed",
+        "coordinator_submission_linter": "passed"
+      }
+    },
+    {
+      "problem_id": "mo-473367",
+      "agent": "non_oeis_08",
+      "title": "Nonnegative signed cuts do not force a positive-semidefinite Laplacian",
+      "outcome": "disproved",
+      "summary": "A triangle with one negative edge has nonnegative cut weights but a signed Laplacian quadratic value of -2.",
+      "source_url": "https://mathoverflow.net/questions/473367/positive-semidefiniteness-of-laplacian-of-signed-graph",
+      "exact_theorem": "OMA.disproof",
+      "standalone_theorem": "NonOeis473367.disproof",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "novelty": "Formalization of triangle idea in David Roberson answer 474514; no first-solution claim.",
+      "original_statement_unchanged": true,
+      "upstream_submission_created_by_this_batch": false,
+      "sha256": {
+        "standalone/mo-473367.lean": "494004f559144160e75442d121753851f937a26c61a0a8ae9b1705990ce9b601",
+        "proofs/mo-473367.lean": "990a4c43ae951b810b60c4ec8e71090f5ec8ca146e87c21af5eb3f9139bc3adb",
+        "statements/mo-473367.lean": "271b4b2f167ebb9d5baa22e13683639a479d818607b502d81d34db323d151202",
+        "explanations/mo-473367.md": "1ec5f6b10b942689155f4c27e5658c0d86a81dcba8f2355085abe968dd40f7d1"
+      },
+      "standalone_file": "standalone/mo-473367.lean",
+      "submission_file": "proofs/mo-473367.lean",
+      "original_statement_file": "statements/mo-473367.lean",
+      "explanation_file": "explanations/mo-473367.md",
+      "verification": {
+        "solver_standalone": "passed",
+        "solver_exact_target": "passed",
+        "coordinator_exact_target": "passed",
+        "coordinator_submission_linter": "passed"
+      }
+    },
+    {
+      "problem_id": "mo-171753",
+      "agent": "non_oeis_09",
+      "title": "Union-closed families are models of co-Horn CNF",
+      "outcome": "proved",
+      "summary": "Every union-closed family on a finite ground set is exactly the model family of a finite co-Horn CNF.",
+      "source_url": "https://mathoverflow.net/questions/171753/is-every-union-closed-family-of-set-the-set-of-solutions-of-some-co-hornsat-form",
+      "exact_theorem": "OMA.solution",
+      "standalone_theorem": "OMA.S_mo_171753.solution",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "novelty": "Independent formalization of known mathematics; the source comments give the positive answer. No first-solution or upstream-credit claim.",
+      "original_statement_unchanged": true,
+      "upstream_submission_created_by_this_batch": false,
+      "sha256": {
+        "standalone/mo-171753.lean": "fdabfbd999d46f494ecaa33ae567131371711c537d9bdeae93250a08b8fb4dc5",
+        "proofs/mo-171753.lean": "f7ace0f4265db0f600e3d067394e6f98a842caee557947f289c3226d255ce7ce",
+        "statements/mo-171753.lean": "e0d280028bf9067e231def5427855d14ff5908bf59d2d3e23aa653129a3ebfe7",
+        "explanations/mo-171753.md": "f26afe1899b50d01d33a416ab41770a4fd4d2a5f743b01aa71edde2814fd97f8"
+      },
+      "standalone_file": "standalone/mo-171753.lean",
+      "submission_file": "proofs/mo-171753.lean",
+      "original_statement_file": "statements/mo-171753.lean",
+      "explanation_file": "explanations/mo-171753.md",
+      "verification": {
+        "solver_standalone": "passed",
+        "solver_exact_target": "passed",
+        "coordinator_exact_target": "passed",
+        "coordinator_submission_linter": "passed"
+      }
+    },
+    {
+      "problem_id": "mo-211562",
+      "agent": "non_oeis_10",
+      "title": "Parameter-free definable subgroups are characteristic and normal",
+      "outcome": "proved",
+      "summary": "Every parameter-free first-order definable subgroup is characteristic, and therefore normal.",
+      "source_url": "https://mathoverflow.net/questions/211562/proving-that-a-subgroup-is-normal",
+      "exact_theorem": "OMA.solution",
+      "standalone_theorem": "NonOeis211562.solution",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "novelty": "Independent formalization of the known automorphism-invariance argument in the original source comments; no novelty or upstream-credit claim.",
+      "original_statement_unchanged": true,
+      "upstream_submission_created_by_this_batch": false,
+      "sha256": {
+        "standalone/mo-211562.lean": "fb0a8732adc600f2c0490bbf92284625767c4d6afd30e15ecb29d2a99dabb7b5",
+        "proofs/mo-211562.lean": "2209f264f7ebedaa1f984d4a277cd47bea6054184b9e5ee581782a53a066e1ca",
+        "statements/mo-211562.lean": "05ff4d5eb9f4a7d212634aa7dad93f26c762381fe52b4debfa4e5ca399a08909",
+        "explanations/mo-211562.md": "fd1a02df89eb0ce5a5c594ef69c08553eddcd47dddb57a30049829962ba832fd"
+      },
+      "standalone_file": "standalone/mo-211562.lean",
+      "submission_file": "proofs/mo-211562.lean",
+      "original_statement_file": "statements/mo-211562.lean",
+      "explanation_file": "explanations/mo-211562.md",
+      "verification": {
+        "solver_standalone": "passed",
+        "solver_exact_target": "passed",
+        "coordinator_exact_target": "passed",
+        "coordinator_submission_linter": "passed"
+      }
+    }
+  ],
+  "verified_count": 10,
+  "coordinator_exact_verified_count": 10,
+  "submission_linter_pass_count": 10
+}

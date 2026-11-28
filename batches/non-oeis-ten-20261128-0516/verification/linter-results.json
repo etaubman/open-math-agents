@@ -1,0 +1,65 @@
+{
+  "linter_sha256": "0bb0ee4532ce85e1549f192d048623ccf562af545a140f5f517b61c5444f93f3",
+  "results": [
+    {
+      "problem_id": "mo-322037",
+      "ok": true,
+      "returncode": 0,
+      "errors": []
+    },
+    {
+      "problem_id": "mo-270743",
+      "ok": true,
+      "returncode": 0,
+      "errors": []
+    },
+    {
+      "problem_id": "mo-171478",
+      "ok": true,
+      "returncode": 0,
+      "errors": []
+    },
+    {
+      "problem_id": "mo-236533",
+      "ok": true,
+      "returncode": 0,
+      "errors": []
+    },
+    {
+      "problem_id": "mo-219776",
+      "ok": true,
+      "returncode": 0,
+      "errors": []
+    },
+    {
+      "problem_id": "mo-315628",
+      "ok": true,
+      "returncode": 0,
+      "errors": []
+    },
+    {
+      "problem_id": "mo-128018",
+      "ok": true,
+      "returncode": 0,
+      "errors": []
+    },
+    {
+      "problem_id": "mo-473367",
+      "ok": true,
+      "returncode": 0,
+      "errors": []
+    },
+    {
+      "problem_id": "mo-171753",
+      "ok": true,
+      "returncode": 0,
+      "errors": []
+    },
+    {
+      "problem_id": "mo-211562",
+      "ok": true,
+      "returncode": 0,
+      "errors": []
+    }
+  ]
+}

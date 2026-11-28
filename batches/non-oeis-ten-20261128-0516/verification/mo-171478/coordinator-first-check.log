@@ -1,0 +1,2 @@
+/workspace/scratch/779d971e68ac/agents/03/ExactCheck.lean:20:8: warning: declaration uses `sorry`
+'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]

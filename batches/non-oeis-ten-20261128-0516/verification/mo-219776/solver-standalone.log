@@ -1,0 +1,2 @@
+'NonOeis219776.disproof' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NonOeis219776.f_strictMono' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'NonOEIS171478.solution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NonOEIS171478.clipped_nonconstant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NonOEIS171478.clipped_globally_bounded' depends on axioms: [propext, Classical.choice, Quot.sound]

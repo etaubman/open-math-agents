@@ -1,0 +1,200 @@
+[
+  {
+    "problem_id": "mo-322037",
+    "ok": true,
+    "check_mode": "independent coordinator exact-target compilation",
+    "exact_returncode": 0,
+    "exact_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "solver_standalone_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "original_statement_body_unchanged": true,
+    "delivered_proof_body_unchanged": true,
+    "checked_fixture_sha256": "22fc9403b0aad38dcf6bc843c86e45b9e5b9f89f4d9611176ac408ce6cbda912",
+    "submission_linter_ok": true
+  },
+  {
+    "problem_id": "mo-270743",
+    "ok": true,
+    "check_mode": "independent coordinator exact-target compilation",
+    "exact_returncode": 0,
+    "exact_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "solver_standalone_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "original_statement_body_unchanged": true,
+    "delivered_proof_body_unchanged": true,
+    "checked_fixture_sha256": "1e11e85f7307a68a16eb83963561b239454075d5b0a54cb820356c1490d94b68",
+    "submission_linter_ok": true
+  },
+  {
+    "problem_id": "mo-171478",
+    "ok": true,
+    "check_mode": "independent coordinator exact-target compilation",
+    "exact_returncode": 0,
+    "exact_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "solver_standalone_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "original_statement_body_unchanged": true,
+    "delivered_proof_body_unchanged": true,
+    "checked_fixture_sha256": "683abb2e22eb4475819fb91afdaae822796ae3222fb2e613e6b7c8ad22edd523",
+    "submission_linter_ok": true
+  },
+  {
+    "problem_id": "mo-236533",
+    "ok": true,
+    "check_mode": "independent coordinator exact-target compilation",
+    "exact_returncode": 0,
+    "exact_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "solver_standalone_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "original_statement_body_unchanged": true,
+    "delivered_proof_body_unchanged": true,
+    "checked_fixture_sha256": "7afb7e4838a4e22d903d54307a1deada8ba934ea852e050bc7e1b95bf6aae598",
+    "submission_linter_ok": true
+  },
+  {
+    "problem_id": "mo-219776",
+    "ok": true,
+    "check_mode": "independent coordinator exact-target compilation",
+    "exact_returncode": 0,
+    "exact_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "solver_standalone_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "original_statement_body_unchanged": true,
+    "delivered_proof_body_unchanged": true,
+    "checked_fixture_sha256": "e378eae30fc39183aa6ac877363effef9ffbf6175bc9d9351883dbc19b69e3e2",
+    "submission_linter_ok": true
+  },
+  {
+    "problem_id": "mo-315628",
+    "ok": true,
+    "check_mode": "independent coordinator exact-target compilation",
+    "exact_returncode": 0,
+    "exact_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "solver_standalone_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "original_statement_body_unchanged": true,
+    "delivered_proof_body_unchanged": true,
+    "checked_fixture_sha256": "9265253594e1f7aa52af8d006034ed0ef9281621afe09c28559efbe97fedd40a",
+    "submission_linter_ok": true
+  },
+  {
+    "problem_id": "mo-128018",
+    "ok": true,
+    "check_mode": "independent coordinator exact-target compilation",
+    "exact_returncode": 0,
+    "exact_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "solver_standalone_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "original_statement_body_unchanged": true,
+    "delivered_proof_body_unchanged": true,
+    "checked_fixture_sha256": "1b300db98ed74512734dc096c9f52c79b8569c576f00c63321591d46068e705d",
+    "submission_linter_ok": true
+  },
+  {
+    "problem_id": "mo-473367",
+    "ok": true,
+    "check_mode": "independent coordinator exact-target compilation",
+    "exact_returncode": 0,
+    "exact_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "solver_standalone_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "original_statement_body_unchanged": true,
+    "delivered_proof_body_unchanged": true,
+    "checked_fixture_sha256": "eb6195dde768c1ee92ba8540fdf0c2aa6e00d4d2f9ee2f01029ee58d762785b1",
+    "submission_linter_ok": true
+  },
+  {
+    "problem_id": "mo-171753",
+    "ok": true,
+    "check_mode": "independent coordinator exact-target compilation",
+    "exact_returncode": 0,
+    "exact_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "solver_standalone_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "original_statement_body_unchanged": true,
+    "delivered_proof_body_unchanged": true,
+    "checked_fixture_sha256": "b014be6bbb2765e51561a1442ad07109b28fd64bcc224cfa9b0ca7d194d4aba0",
+    "submission_linter_ok": true
+  },
+  {
+    "problem_id": "mo-211562",
+    "ok": true,
+    "check_mode": "independent coordinator exact-target compilation",
+    "exact_returncode": 0,
+    "exact_axioms": [
+      "propext",
+      "Quot.sound"
+    ],
+    "solver_standalone_axioms": [
+      "propext",
+      "Quot.sound"
+    ],
+    "original_statement_body_unchanged": true,
+    "delivered_proof_body_unchanged": true,
+    "checked_fixture_sha256": "92ce9f39d1c769a037e8980b8ecd6845794d6420f3370735f3aeb2441089a487",
+    "submission_linter_ok": true
+  }
+]
