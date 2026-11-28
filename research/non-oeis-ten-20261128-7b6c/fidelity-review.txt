@@ -1,0 +1,195 @@
+SEMANTIC FIDELITY REVIEW — NON-OEIS BATCH
+Reviewer: agent 04, 28 November 2026
+
+Scope and method
+I read the original MathOverflow / Math Stack Exchange questions, the actual
+canonical Lean files, and the explanatory notes where useful. This review
+checks whether the proved propositions answer the source questions; it does
+not replace the root agent's compilation and axiom audit. I did not modify
+any proof. The review of item 04 is a self-review, because I drafted that
+proof before the root agent repaired its Lean API details.
+
+Overall result
+No blocking mathematical-fidelity defect was found in any of the ten
+proofs, provided the scope statements below
+accompany the results. These are nontrivial mathematical statements, not
+vacuous substitutes for the questions. They should be described as checked
+formalizations or explicit solutions to the specified questions, not as
+new research breakthroughs. In particular, items 01, 06, 07 and 10 formalize
+answers already present in the original source discussion.
+
+01 — mo-295656: positive solutions of n + tau(n) = 2 phi(n)
+Canonical file: agents/01/Proof.lean
+Source: https://mathoverflow.net/questions/295656/find-all-positive-integers-n-such-that-n-taun-2-varphin
+Assessment: FULL MATCH.
+The main theorem identifies the entire set of positive natural-number
+solutions as {1,9}. It uses Mathlib's positive-divisor count and Euler
+totient, with the positivity hypothesis included. This is exactly the
+classification requested. The proof establishes the exclusion of all
+other positive integers, rather than just checking the two examples.
+Attribute the known argument to Alexander Kalmynin's source answer;
+formal verification is the contribution here.
+
+02 — mse-4439933: generalized freshman derivative equation
+Canonical file: agents/02/mse-4439933.lean
+Source: https://math.stackexchange.com/questions/4439933/is-there-a-generalized-solution-to-the-freshmans-dream-of-derivatives-equatio
+Assessment: VALID CONSTRUCTION WITH EXPLICIT REGULARITY/SINGULARITY SCOPE.
+With supplied factors g_i, G = product g_i, D = product g_i', and S = G',
+the proof first gives the exact pointwise criterion f'(D-G)=fS. It then
+proves that F(x)=C exp(integral from x0 to x of S/(D-G)) supplies the
+remaining factor, with F(x0)=C, on an open real interval where the supplied
+factors are C1 and D-G never vanishes. The number n in the code counts
+supplied factors, so the resulting product has n+1 factors. This answers
+the source's request for an analogous construction formula. The initial
+value is arbitrary, so the result does not merely choose the zero solution.
+The pointwise criterion remains valid at singular points, but the integral
+construction does not classify all global solutions or their continuation
+through zeros of D-G. Do not describe it as such a classification.
+
+03 — mse-3117996: minimum-spread perfect matching
+Canonical file: agents/03/mse-3117996.lean
+Source: https://math.stackexchange.com/questions/3117996/balanced-weight-perfect-matching
+Assessment: FULL FINITE REDUCTION, WITH ALGORITHMIC SCOPE CLEAR.
+For a finite nonempty simple undirected graph with real edge weights,
+the proof equates the existence of a perfect matching of spread at most
+b with the existence of two original edge weights defining an interval
+of width at most b whose retained-edge graph has a perfect matching.
+It proves there are |E|^2 candidate pairs, that an optimal matching is
+attained when any perfect matching exists, and that the least matching
+spread equals the least feasible interval width. These results supply
+the requested reduction to ordinary perfect matching. The formalization
+does not implement a matching algorithm or prove its machine-time bound.
+The nonempty-vertex restriction avoids an undefined ordinary maximum
+and minimum for the empty perfect matching; it is not hiding a difficult
+case. The SimpleGraph formulation does not claim a multigraph extension.
+
+04 — mse-4522800: uniform-ball open mapping theorem
+Canonical file: agents/04/mse-4522800.lean
+Source: https://math.stackexchange.com/questions/4522800/another-generalization-of-open-mapping-theorem
+Assessment: FULL MATCH, WITH STRONGER SCALAR GENERALITY.
+The final theorem proves surjectivity equivalent both to one uniform
+positive radius factor working at every center and every positive ball
+radius, and to the corresponding closure inclusion. All quantifiers
+match the requested corollary. Both spaces are complete normed spaces
+and T is continuous linear. The arbitrary nontrivially normed scalar
+field includes the real and complex cases. The reverse implication from
+closure is proved using successively smaller errors and a convergent
+series of approximate preimages. The result is a standard consequence
+of the open mapping theorem, not a new theorem of functional analysis.
+
+05 — mse-2397343: monotone two-in-three SAT and Gaussian elimination
+Canonical file: agents/05/mse-2397343.lean
+Source: https://math.stackexchange.com/questions/2397343/2-in-3-sat-vs-gaussian-elimination
+Assessment: FULL EXPLANATION OF THE PROPOSED REDUCTION'S FAILURE.
+The formalization proves the clause encoding is correct when each
+variable remains Boolean, then exhibits five genuine monotone clauses
+on six variables, with three distinct variables per clause, whose
+modulo-3 equations are satisfiable but whose Boolean clauses are not.
+The explicit field witness is (0,0,0,1,2,2). Arithmetic on Fin 3 is tied
+explicitly to reduction modulo 3 by residue_equation_iff. Thus this is
+not an unrelated linear system or a repeated-variable loophole. It
+isolates exactly the missing Boolean-domain restriction. It does not
+assert P differs from NP or rule out every possible elimination-based
+SAT algorithm; those are not needed to answer the original question.
+
+06 — mo-254323: divisor-count divisibility for Mersenne numbers
+Canonical file: agents/06/MO254323.lean
+Source: https://mathoverflow.net/questions/254323/any-counter-example-for-this-phi2n-1-bmod-tau2n-1-0-for-every-inte
+Assessment: FULL COUNTEREXAMPLE TO THE REQUESTED UNIVERSAL CLAIM.
+For n=253 the proof certifies the prime factorization of 2^n-1, computes
+its divisor count as 192 and its totient, and proves the totient has
+remainder 128 modulo 192. It concludes that the asserted divisibility
+fails and hence the universal conjecture is false. Primality claims are
+supported by kernel-checkable certificates rather than unproved inputs.
+The source already reports n=253 in a comment by user41593, so credit
+that known counterexample. Although the source calls it the smallest,
+this file does not prove minimality; do not claim verified minimality.
+
+07 — mo-298012: moment-dependent universal majorizer
+Canonical file: agents/07/mo-298012.lean
+Source: https://mathoverflow.net/questions/298012/an-upper-bound-for-a-vector-with-given-norm-1-and-norm-2
+Assessment: MATCHES THE ORIGINAL QUESTION, WITH AN ADDITIONAL OBSTRUCTION
+TO THE LATER STRENGTHENED REQUIREMENT.
+For n>=2, the constructed vector is the capped vector with coordinate
+cap a=1+sqrt((m-n)(1-1/n)). The theorem proves nonnegativity, decreasing
+order, total sum n, the exact prefix sums min(k*a,n), every required
+subset-sum bound, and attainment of the coordinate cap by a vector with
+the specified first and second moments. Consequently it really gives
+majorization, without assuming that x was already sorted. The formula
+matches Iosif Pinelis's source construction. The n=1 case is trivial
+and is not included in the nontrivial-dimension theorem.
+MATERIAL SCOPE NOTE: the constructed majorizer need not itself have
+second moment m, and it is not asserted to be the least majorizer.
+The OP later asks for the same second moment in a comment, beyond the
+original question. The added theorem same_moment_obstruction now addresses
+that strengthened request: x=(2,1,0) and z=(15/7,4/7,2/7) are decreasing,
+nonnegative, and both have sum 3 and squared norm 5, but there is no
+decreasing common majorizer with those same moments. Its local definition
+of majorization is precisely equality of totals and the two proper prefix
+inequalities for decreasing three-dimensional representatives. This is a
+genuine obstruction, rather than merely observing that the constructed
+capped vector has the wrong norm. Majorizing x requires y_0+y_1>=3. Together with the two moment
+identities this forces y_0<=2, whereas majorizing z requires y_0>=15/7.
+It refutes the extra requirement in general. It does not classify all
+dimensions and moment values for which a same-moment majorizer exists.
+
+08 — mse-4636083: proper self-isomorphic subgroups of GL and SL
+Canonical file: agents/08/mse-4636083.lean
+Source: https://math.stackexchange.com/questions/4636083/is-there-a-subgroup-of-the-general-linear-group-isomorphic-to-the-general-linear
+Assessment: VALID AFFIRMATIVE FAMILY OF EXAMPLES; NOT A FIELD CLASSIFICATION.
+The field Q(t) has characteristic zero. Substitution t -> t^2 yields an
+injective field endomorphism whose image misses t. Applied entrywise,
+it gives proper copies of GL_n and SL_n for every n>=2; scalar and
+transvection witnesses establish the two strict properness claims.
+The additional theorem both_groups covers both groups asked about in
+the source. main matches the existing existential GL-only target.
+This supplies examples refuting the source's suggested universal
+negative intuition. It does not decide the question for every arbitrary
+prescribed characteristic-zero field. Do not omit the explicit Q(t)
+scope when reporting the GL/SL result.
+
+09 — mse-3578846: uniform probability on continuous functions
+Canonical file: agents/09/mse-3578846.lean (current version reviewed)
+Source: https://math.stackexchange.com/questions/3578846/is-there-a-well-defined-uniform-distribution-on-c0-1
+Assessment: VALID NATURAL INTERPRETATION AND EXPLICIT SAMPLING ALTERNATIVE.
+On the Borel space C([0,1],R), the theorem rules out a probability measure
+invariant under addition of every continuous path. Evaluation at zero
+would push it to an impossible translation-invariant probability on R.
+This matches the interpretation of uniform proposed in Nate Eldredge's
+source comment. It does not claim that every conceivable meaning of
+uniformity is impossible. The second part constructs and proves a
+probability law by drawing independent U,V uniformly from [0,1] and
+forming t -> U+V*t, which answers the original request for an easily
+sampled constrained alternative. Its support consists of affine paths;
+it is not Wiener measure, has no claim to full support, and is not a
+uniform law on all of C([0,1]). Numerical random-bit implementation is
+not formalized, but the product-and-pushforward law is explicit.
+
+10 — mo-253088: the two-envelope switching question
+Canonical file: agents/10/mo-253088.lean
+Source: https://mathoverflow.net/questions/253088/expectation-of-changing-the-gift-choice
+Assessment: FAITHFUL RESOLUTION VIA AN EXPLICIT FINITE PROBABILITY MODEL.
+The proof models a finite prior over positive lower amounts and an
+independent fair choice of envelope, with joint mass w_i/2. It verifies
+nonnegativity and total probability one, then proves the two envelopes
+have equal expected values before observation. Conditional quantities
+are actual normalized sums over the event that the opened value is v;
+they are not unrelated algebraic variables called probabilities. For
+positive-probability observations, the posterior q lies in [0,1] and
+the conditional switching gain is v(3q-1)/2, with switching favored
+exactly when q>1/3. Named lemmas also cover equality and the opposite
+inequality. Two normalized point-mass priors yield opposite decisions
+after the same observation v=2: envelopes (2,4) yield posterior 1 and
+other value 4, while (1,2) yield posterior 0 and other value 1. Both
+observation events have probability 1/2.
+This formalizes usul's source explanation: ex-ante symmetry does not
+justify an equal posterior after an observed amount, and an unspecified
+prior does not determine the decision. Arbitrary finite priors suffice
+to prove this underdetermination. The theorem does not formalize all
+continuous priors, conditioning on null events, or nonlinear utility.
+The limitation to finite priors should remain visible in the report.
+
+Publication wording recommendation
+Say that these questions now have checked Lean solutions in the stated
+scope. Distinguish proof completion, submission, and upstream acceptance.
+Do not substitute any broader claim for the exact conclusions above.

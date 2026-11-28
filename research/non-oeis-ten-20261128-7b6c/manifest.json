@@ -1,0 +1,279 @@
+{
+  "date": "2026-11-28",
+  "lean": "4.33.1",
+  "mathlib_commit": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "formal_conjectures_commit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "checker_commit": "da942fcbcd485eb0c2abd945b618003f9eee41bb",
+  "problems": [
+    {
+      "id": "mo-295656",
+      "agent": "non_oeis_01",
+      "complete": true,
+      "local_project_verdict": "accepted",
+      "polarity": "proof",
+      "audited_theorem": "OMA.solution",
+      "axiom_whitelist": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "files": {
+        "standalone": {
+          "path": "standalone/mo-295656.lean",
+          "sha256": "f9a1ff1539fbba3d6195c11e22ecea15a527740b8513b545015b225cc59213c8"
+        },
+        "proofs": {
+          "path": "proofs/mo-295656.lean",
+          "sha256": "9782d676b6499fbfe4a672188debe4d618d0fa1fa295dd8ee607f1d0332795e9"
+        },
+        "statements": {
+          "path": "statements/mo-295656.lean",
+          "sha256": "39150b8759efcab5ecd89736ef7e3d33b2fce95af118d2aaf6f4c63e18831b50"
+        }
+      }
+    },
+    {
+      "id": "mse-4439933",
+      "agent": "non_oeis_02",
+      "complete": true,
+      "local_project_verdict": "accepted",
+      "polarity": "proof",
+      "audited_theorem": "OMA.solution",
+      "axiom_whitelist": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "files": {
+        "standalone": {
+          "path": "standalone/mse-4439933.lean",
+          "sha256": "d766de04292668258aa2bd49676aa0921b8c51d0eccd254749c670ee6c45c292"
+        },
+        "proofs": {
+          "path": "proofs/mse-4439933.lean",
+          "sha256": "a33ec93b9d4169f5f05c9d0f71756f9d746a6f48312c62c2dde8b4b6302f76e2"
+        },
+        "statements": {
+          "path": "statements/mse-4439933.lean",
+          "sha256": "0b100374eb21b99542a18f35111ccdaae91509dacc4c69894b293e8067747bb8"
+        }
+      }
+    },
+    {
+      "id": "mse-3117996",
+      "agent": "non_oeis_03",
+      "complete": true,
+      "local_project_verdict": "accepted",
+      "polarity": "proof",
+      "audited_theorem": "OMA.solution",
+      "axiom_whitelist": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "files": {
+        "standalone": {
+          "path": "standalone/mse-3117996.lean",
+          "sha256": "0649b153b30a22213819322090cce03a37da2f501b70c9208c4816b43344a944"
+        },
+        "proofs": {
+          "path": "proofs/mse-3117996.lean",
+          "sha256": "e1dee230be62502b663d43d204553967aa87b6f73c9168f88b3e93650228cbaa"
+        },
+        "statements": {
+          "path": "statements/mse-3117996.lean",
+          "sha256": "86d42131a8bcfc286c23b880cf6b6a021194229533afe1b072ed62dcd9166487"
+        }
+      }
+    },
+    {
+      "id": "mse-4522800",
+      "agent": "non_oeis_04",
+      "complete": true,
+      "local_project_verdict": "accepted",
+      "polarity": "proof",
+      "audited_theorem": "OMA.solution",
+      "axiom_whitelist": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "files": {
+        "standalone": {
+          "path": "standalone/mse-4522800.lean",
+          "sha256": "935b6178d48697e2c73fca2fd49540aa8f946bd1608f627c7ff54bc194d1f54e"
+        },
+        "proofs": {
+          "path": "proofs/mse-4522800.lean",
+          "sha256": "53cbf31bf4d178343ceed028eb7b37fb35d2f6fc1573d64bfc58aca122d6f347"
+        },
+        "statements": {
+          "path": "statements/mse-4522800.lean",
+          "sha256": "3f34ee11c2f7ad529de0d0df097ac31b04b8ccdc72ea3cc75d553a81b5bff534"
+        }
+      }
+    },
+    {
+      "id": "mse-2397343",
+      "agent": "non_oeis_05",
+      "complete": true,
+      "local_project_verdict": "accepted",
+      "polarity": "disproof",
+      "audited_theorem": "OMA.disproof",
+      "axiom_whitelist": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "files": {
+        "standalone": {
+          "path": "standalone/mse-2397343.lean",
+          "sha256": "2651f640a01a0298faba9eeb757a5ddb22ddb19d4967fe85b6ea03b9e89f9d32"
+        },
+        "proofs": {
+          "path": "proofs/mse-2397343.lean",
+          "sha256": "37b95fbdbb552fc17ae85715b3b91633dd8cdbfb84b126fb6e2350355ff83d3b"
+        },
+        "statements": {
+          "path": "statements/mse-2397343.lean",
+          "sha256": "f8b42e34152d8d5f926c6af2c4e754c30b030212682fee4801a57dc6613f91bb"
+        }
+      }
+    },
+    {
+      "id": "mo-254323",
+      "agent": "non_oeis_06",
+      "complete": true,
+      "local_project_verdict": "accepted",
+      "polarity": "disproof",
+      "audited_theorem": "OMA.disproof",
+      "axiom_whitelist": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "files": {
+        "standalone": {
+          "path": "standalone/mo-254323.lean",
+          "sha256": "d063d7a29ee6ea96437176aaf69d6cceaa38a89fb0a38d006d888be6de874d9c"
+        },
+        "proofs": {
+          "path": "proofs/mo-254323.lean",
+          "sha256": "a7dd8313cab3d502ef5f5e02936e3b708884cf41b3b12be4d49ed132e3d2b25e"
+        },
+        "statements": {
+          "path": "statements/mo-254323.lean",
+          "sha256": "24cd5737a1cd8e34d845f0dd9198ab44bee22a7c72e5123ea4529da3f5a5f4a3"
+        }
+      }
+    },
+    {
+      "id": "mo-298012",
+      "agent": "non_oeis_07",
+      "complete": true,
+      "local_project_verdict": "accepted",
+      "polarity": "proof",
+      "audited_theorem": "OMA.solution",
+      "axiom_whitelist": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "files": {
+        "standalone": {
+          "path": "standalone/mo-298012.lean",
+          "sha256": "d9e41e563eed80e1cb0fd657f9519cfebdb78e2e9960ca2ca3815053db70aaa1"
+        },
+        "proofs": {
+          "path": "proofs/mo-298012.lean",
+          "sha256": "775610baab40198c28d39d629eda298c1b397a03aa8a354386f7245066bee0e0"
+        },
+        "statements": {
+          "path": "statements/mo-298012.lean",
+          "sha256": "a58763de3eb4777203673e67763580b7a9a92675edf236bacc53f6561d01cc7f"
+        }
+      }
+    },
+    {
+      "id": "mse-4636083",
+      "agent": "non_oeis_08",
+      "complete": true,
+      "local_project_verdict": "accepted",
+      "polarity": "proof",
+      "audited_theorem": "OMA.solution",
+      "axiom_whitelist": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "files": {
+        "standalone": {
+          "path": "standalone/mse-4636083.lean",
+          "sha256": "6789bb9aee208f5c92d1dd55e1813c7ea644ca6b20f9e1c32031eb4be5ac96eb"
+        },
+        "proofs": {
+          "path": "proofs/mse-4636083.lean",
+          "sha256": "b4b7bc6960edacc83cf16e52720008a2953d4df6e86b0c6558b5a948190a5ca4"
+        },
+        "statements": {
+          "path": "statements/mse-4636083.lean",
+          "sha256": "9c188dd729b9091754ac0a2bbae77249f766f10e13291ce690d0983fefa024d1"
+        }
+      }
+    },
+    {
+      "id": "mse-3578846",
+      "agent": "non_oeis_09",
+      "complete": true,
+      "local_project_verdict": "accepted",
+      "polarity": "proof",
+      "audited_theorem": "OMA.solution",
+      "axiom_whitelist": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "files": {
+        "standalone": {
+          "path": "standalone/mse-3578846.lean",
+          "sha256": "e68559be5b8d559e0832cca03a0cce21b49b88feea93c0bf0ec4e97e321c33e0"
+        },
+        "proofs": {
+          "path": "proofs/mse-3578846.lean",
+          "sha256": "849a1e8b582dc8986b8bf5bb84ca834d11b0441027e2e1d54a73403b586d89ad"
+        },
+        "statements": {
+          "path": "statements/mse-3578846.lean",
+          "sha256": "2191c260ad38f4f0b51cde3eabcb4d032c17d28a4dba500a291370faf455b5eb"
+        }
+      }
+    },
+    {
+      "id": "mo-253088",
+      "agent": "non_oeis_10",
+      "complete": true,
+      "local_project_verdict": "accepted",
+      "polarity": "proof",
+      "audited_theorem": "OMA.solution",
+      "axiom_whitelist": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "files": {
+        "standalone": {
+          "path": "standalone/mo-253088.lean",
+          "sha256": "73af89d8e80486275e5d57a1a883c6c13eac0d5186b470e6ea00bfb4b87b4335"
+        },
+        "proofs": {
+          "path": "proofs/mo-253088.lean",
+          "sha256": "f80c9339bb40c21aa25d4000eb282baafe3e95ad700f7309d9c84b17ad77917e"
+        },
+        "statements": {
+          "path": "statements/mo-253088.lean",
+          "sha256": "b924991f4f34da24fb3e57b63e01428298b2edf3f8d0ca989879c6c3dbc81919"
+        }
+      }
+    }
+  ]
+}
