@@ -78,6 +78,12 @@
       "proof_commit": "6590b9a605164b69799fac6d49ab265cc986f617",
       "statement_commit": "e38f34411a4218d916ea1b325b9f59574d2dc170",
       "result": "Proved the integers meeting the divisor–totient condition are powers of two, since a totient cannot be an odd prime."
+    },
+    {
+      "id": "A268262",
+      "proof_commit": "75f193e1955f82b759f3cf5e94617368fa7413ae",
+      "statement_commit": "25362bdd146082e16c0cf22c837b9dc2a8a4c7b8",
+      "result": "Proved the four-letter count, recurrence and generating function from the scan of adjacent repeats."
     }
   ]
 }
