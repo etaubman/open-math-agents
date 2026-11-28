@@ -1,0 +1,56 @@
+{
+  "problem_id": "mo-419363",
+  "solver": "solver_03",
+  "title": "Banach algebras for which left invertible implies invertible",
+  "source_url": "https://mathoverflow.net/questions/419363/banach-algebras-for-which-left-invertible-implies-invertible",
+  "lefttosolve_url": "https://lefttosolve.com/p/mo-419363",
+  "outcome": "Proved existence",
+  "summary": "The complex 2 by 2 matrix algebra with the induced infinity operator norm is a complete noncommutative normed algebra, and every left inverse is a right inverse.",
+  "mathematical_status": "Known mathematics already identified in original source comments. Independent Lean formalization; no original discovery claim.",
+  "source_attribution": "Original question by Andre, 31 March 2022. Tomasz Kania suggested matrix algebras in a comment; Benjamin Steinberg supplied the names Dedekind finite and von Neumann finite.",
+  "statement_fidelity": "The complete existential mathematical question is formalized: a type with a normed ring structure, a complex normed algebra structure, completeness, an explicit noncommuting pair, and the directly finite identity. Complex Banach algebras give the requested existence witness; the original question does not restrict to infinite dimension.",
+  "proof_outline": [
+    "Take A = Matrix (Fin 2) (Fin 2) Complex with Mathlib operator norm instances.",
+    "Finite dimensionality over the complete field Complex supplies completeness.",
+    "Matrix units E01 and E10 have products with different (0,0) entries, proving noncommutativity.",
+    "Mathlib direct finiteness of square matrices over a field turns b*a=1 into a*b=1."
+  ],
+  "lean_version": "4.33.1",
+  "standalone_theorem": "NoncommutativeDirectlyFiniteBanachAlgebra.solution",
+  "exact_theorem": "OMA.solution",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "standalone_compile_exit": 0,
+  "exact_target_compile_exit": 0,
+  "statement_namespace": "OMA.S_mo_419363",
+  "statement_theorem": "OMA.S_mo_419363.main",
+  "files": {
+    "standalone.lean": {
+      "path": "/workspace/scratch/cd904a4bde0f/agents/03/standalone.lean",
+      "sha256": "515ebf43bd6ec52b0977d9d3a7dd702020b7a909a0dbd4686621287261f6aedd"
+    },
+    "statement.lean": {
+      "path": "/workspace/scratch/cd904a4bde0f/agents/03/statement.lean",
+      "sha256": "d1d5ec17ce829371555291d77d26f6ce4d25b5f73b2355b2562b46560aac52af"
+    },
+    "proof.lean": {
+      "path": "/workspace/scratch/cd904a4bde0f/agents/03/proof.lean",
+      "sha256": "4e41de2c6a3f14fa8b3929935df982c924dd5448fc621f512b80a286b790fdc2"
+    },
+    "audit.log": {
+      "path": "/workspace/scratch/cd904a4bde0f/agents/03/audit.log",
+      "sha256": "5ba845d3c70223924baaac5256e4a6a02063d64a55d1d2733839fc441600e5e5"
+    },
+    "exact_audit.log": {
+      "path": "/workspace/scratch/cd904a4bde0f/agents/03/exact_audit.log",
+      "sha256": "af941ee69dd7233461eab6de70b06fc5648471f014dc4ce4b1eb6f65ae9a5d5c"
+    }
+  },
+  "external_submission": "Root handles pending statement review and proof publication. No submission created by solver.",
+  "rejected_candidate": "mo-290383 was independently proved but excluded because another user already published a complete Lean proof; retained only under supplemental, not counted.",
+  "agent": 3,
+  "source_date": null
+}

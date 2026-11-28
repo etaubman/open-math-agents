@@ -1,0 +1,50 @@
+{
+  "problem_id": "mo-111771",
+  "title": "Automorphisms of a finite group stabilizing a subgroup",
+  "source_url": "https://mathoverflow.net/questions/111771/automorphisms-of-a-finite-group-stabilizing-a-subgroup",
+  "author": "Igor Rivin",
+  "source_date": "2012-11-08",
+  "source_license": "CC BY-SA 3.0",
+  "outcome": "proof",
+  "result": "[Aut(G):A_H] <= binomial(k*l,k), where |H|=k and |G|=k*l.",
+  "theorem": "OMA.solution",
+  "exact_target": "type_of% @OMA.S_mo_111771.main",
+  "claim_scope": "Existence of a universal numerical bound for every finite group and proper subgroup, supplied constructively as B(k,l)=binomial(k*l,k). Underlying helper proves bound for all subgroups.",
+  "proof_outline": "Automorphisms act on the set underlying H. Orbit-stabilizer identifies the index with the orbit size. Every orbit member has cardinality |H|, so the orbit injects into the collection of |H|-element subsets of G, of cardinality binomial(|G|,|H|).",
+  "novelty": "Elementary counting proof/formalization; no claim of first mathematical discovery.",
+  "lean_version": "4.33.1",
+  "complete": true,
+  "standalone_check": true,
+  "exact_target_check": true,
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "files": {
+    "standalone.lean": {
+      "path": "/workspace/scratch/cd904a4bde0f/agents/01/standalone.lean",
+      "sha256": "43489bb1eadc1edd346175d8fe2fc4e590ce35b107cb3bbad6b530671f4ba314"
+    },
+    "statement.lean": {
+      "path": "/workspace/scratch/cd904a4bde0f/agents/01/statement.lean",
+      "sha256": "393837a5f94d3f33ca49003cfd53c8906d88e45225399e811ba83653f2a45168"
+    },
+    "proof.lean": {
+      "path": "/workspace/scratch/cd904a4bde0f/agents/01/proof.lean",
+      "sha256": "8b2a524576907b49b9e4ab8a073a1f0bcffbe54cf7773b8dbc807f384a8796e9"
+    },
+    "audit.log": {
+      "path": "/workspace/scratch/cd904a4bde0f/agents/01/audit.log",
+      "sha256": "af941ee69dd7233461eab6de70b06fc5648471f014dc4ce4b1eb6f65ae9a5d5c"
+    },
+    "exact_audit.log": {
+      "path": "/workspace/scratch/cd904a4bde0f/agents/01/exact_audit.log",
+      "sha256": "af941ee69dd7233461eab6de70b06fc5648471f014dc4ce4b1eb6f65ae9a5d5c"
+    }
+  },
+  "excluded_supplemental": "mo-247291 was solved locally but is not counted because project desk reports proof_pending.",
+  "limitations": "Upstream statement requires human translation review before the proof can be merged by the project. Exact bound need not be optimal.",
+  "agent": 1,
+  "attribution": "Igor Rivin question; Will Sawin source comment already proposes the binomial bound. Formalization only, not an optimal-bound result."
+}
