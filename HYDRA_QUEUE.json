@@ -186,6 +186,12 @@
       "proof_commit": "8fddb0380bafe39d5b150d840e4ba684df6ce496",
       "statement_commit": "3a09bcedbfe3192302d04102eb249e1cc5dc22d4",
       "result": "Proved that the independently defined A288380 counts the lengths of the literal replacement iterates in A288377 via six substitution states. Sources include https://oeis.org/A288377."
+    },
+    {
+      "id": "A181278",
+      "proof_commit": "4718686774515606fa6586bd0cc1621c92d10a39",
+      "statement_commit": "248dce5f5b8f9678244f9fa882c4cbadbc807ffa",
+      "result": "Proved Barker’s proposed generating function. At n=4 the literal count is 48 and the proposed recurrence gives 56. Proved the corrected recurrence for all n≥5. Earlier n=4 counterexample: https://www.trureturing.org/research/oeis-a181278-barker-binary-gram-recurrence-refutation/."
     }
   ]
 }
