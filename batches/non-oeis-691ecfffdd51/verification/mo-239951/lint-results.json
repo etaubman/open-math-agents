@@ -1,0 +1,12 @@
+[
+  {
+    "kind": "statements",
+    "exit": 0,
+    "output": "{\"file\": \"statements/mo-239951.lean\", \"type\": \"statement\", \"problem\": \"mo-239951\", \"module\": \"OMAStatements.S_mo_239951\", \"ok\": true, \"kind\": \"statement\", \"polarity\": \"proof\", \"theorem\": \"OMA.S_mo_239951.main\", \"imports\": \"Mathlib\", \"errors\": []}\n"
+  },
+  {
+    "kind": "proofs",
+    "exit": 0,
+    "output": "{\"file\": \"proofs/mo-239951.lean\", \"type\": \"proof\", \"problem\": \"mo-239951\", \"ok\": true, \"kind\": \"open\", \"polarity\": \"disproof\", \"theorem\": \"OMA.disproof\", \"imports\": \"OMAStatements.S_mo_239951\", \"errors\": [], \"decl\": \"OMA.S_mo_239951.main\"}\n"
+  }
+]

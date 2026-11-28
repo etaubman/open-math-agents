@@ -1,0 +1,34 @@
+[
+  {
+    "kind": "statements",
+    "exit": 0,
+    "result": {
+      "file": "statements/mo-476014.lean",
+      "type": "statement",
+      "problem": "mo-476014",
+      "module": "OMAStatements.S_mo_476014",
+      "ok": true,
+      "kind": "statement",
+      "polarity": "proof",
+      "theorem": "OMA.S_mo_476014.main",
+      "imports": "Mathlib",
+      "errors": []
+    }
+  },
+  {
+    "kind": "proofs",
+    "exit": 0,
+    "result": {
+      "file": "proofs/mo-476014.lean",
+      "type": "proof",
+      "problem": "mo-476014",
+      "ok": true,
+      "kind": "open",
+      "polarity": "disproof",
+      "theorem": "OMA.disproof",
+      "imports": "OMAStatements.S_mo_476014",
+      "errors": [],
+      "decl": "OMA.S_mo_476014.main"
+    }
+  }
+]

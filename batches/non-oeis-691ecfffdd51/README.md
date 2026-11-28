@@ -1,6 +1,6 @@
 # Ten non-OEIS problems — proof batch
 
-Work requested by etaubman on 28 November 2026. This checkpoint contains **six completed, kernel-verified resolutions**; four further assignments are in progress. The final requested total is ten distinct problems handled by ten distinct subagents, run in waves of at most three.
+Work requested by etaubman on 28 November 2026. This checkpoint contains **nine completed, kernel-verified resolutions**; the final eligible assignment is in progress. The final requested total is ten distinct problems handled by ten distinct subagents, run in waves of at most three.
 
 | Problem | Resolution | Verification |
 |---|---|---|
@@ -10,6 +10,10 @@ Work requested by etaubman on 28 November 2026. This checkpoint contains **six c
 | [mo-442547](https://mathoverflow.net/questions/442547/question-on-an-integral-inequality) — A proposed integral inequality | A uniform two-point space satisfies the strict L1 hypothesis but gives 9/2 > 3. | Lean kernel passed; [audit](verification/mo-442547/proof.log) |
 | [mo-311259](https://mathoverflow.net/questions/311259/eigenvalues-of-a-square-block-matrix) — Defective eigenvalues in a block matrix | The displayed tridiagonal family has a length-two Jordan chain at eigenvalue -1 for d=2,a=2. | Lean kernel passed; [audit](verification/mo-311259/proof.log) |
 | [mo-471006](https://mathoverflow.net/questions/471006/are-there-only-finitely-many-totally-positive-algebraic-integers-of-bounded-heig) — Finiteness of a root-constrained polynomial family | Every nonempty polynomial family in the literal formulation is infinite by taking positive powers. | Lean kernel passed; [audit](verification/mo-471006/proof.log) |
+| [mo-440654](https://mathoverflow.net/questions/440654/whether-d-xt-p-tx-x-h-is-increasing-in-t-where-p-th-to-h-is-t) — Monotonicity of proximal displacement | For proper convex extended-real functions, squared displacement of supplied proximal minimizers is nondecreasing. | Lean kernel passed; [audit](verification/mo-440654/proof.log) |
+| [mo-476014](https://mathoverflow.net/questions/476014/an-s-convex-function-lying-between-two-convex-functions) — s-convexity between multiples of a convex function | The function x+1+sqrt(x) is 1/2-convex and lies between x+1 and 2(x+1), but fails ordinary convexity. | Lean kernel passed; [audit](verification/mo-476014/proof.log) |
+| [mo-239951](https://mathoverflow.net/questions/239951/lower-bound-for-smallest-eigenvalue-of-symmetric-doubly-stochastic-metropolis-ha) — A proposed graph transition eigenvalue bound | The degree-defined transition matrix of K4,4 has eigenvalue -3/5, below the proposed -1/2 bound. | Lean kernel passed; [audit](verification/mo-239951/proof.log) |
+
 
 ## What is verified
 
@@ -31,7 +35,8 @@ Use Lean 4.33.1 and a `formal-conjectures` checkout at `9097e2f90e66d2f6244209cb
 python3 batches/non-oeis-691ecfffdd51/verify.py \
   --runtime /path/to/formal-conjectures \
   --lean /path/to/lean-4.33.1/bin/lean \
-  mo-466940 mo-256897 mo-48770 mo-442547 mo-311259 mo-471006
+  mo-466940 mo-256897 mo-48770 mo-442547 mo-311259 mo-471006 \
+  mo-440654 mo-476014 mo-239951
 ```
 
 The runner uses the repository's unmodified static lint, compiles the statement into an isolated import overlay, compiles the exact-target proof with `autoImplicit=false` and `warningAsError=true`, and checks its printed axiom dependencies. These are local lint and kernel checks, not a claim that an upstream CI review has passed.

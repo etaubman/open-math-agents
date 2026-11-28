@@ -1,0 +1,2 @@
+'OMA.disproof' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_mo_476014.badF_half_convex' depends on axioms: [propext, Classical.choice, Quot.sound]

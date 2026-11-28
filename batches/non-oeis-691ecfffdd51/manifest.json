@@ -3,8 +3,8 @@
   "date": "2026-11-28",
   "owner": "etaubman",
   "requested_problems": 10,
-  "agents_started": 9,
-  "kernel_verified_count": 6,
+  "agents_started": 10,
+  "kernel_verified_count": 9,
   "lean": "4.33.1",
   "mathlib_commit": "0df444a360eaa60ab8c11dca51a86af692955474",
   "formal_conjectures_commit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
@@ -34,7 +34,17 @@
         "proof_sha256": "a2edb65d7d3d2fa8c985d236bc1ea3f67f04efc891b9a10f474d9bb97e98fa1a",
         "statement_sha256": "34954aeea985b855024a6a87e5fd59d2c3750be33e4668876b0b8fd1052b26a1"
       },
-      "upstream_status": "statement review not yet submitted"
+      "upstream_status": "statement PR open; human review pending",
+      "statement_pr": {
+        "id": "mo-466940",
+        "branch": "formalize-mo-466940-691ecfffdd51",
+        "commit": "0782d92a5e13d907602aab2ee004ed04c10161d4",
+        "url": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/21123",
+        "number": 21123,
+        "state": "open",
+        "merged": false,
+        "changed_files": 1
+      }
     },
     {
       "id": "mo-256897",
@@ -60,7 +70,17 @@
         "proof_sha256": "a3d1d128882f45ce7b780184d8865485779184342adbe7a1c17a63b95f316791",
         "statement_sha256": "44d5e8b2b5f7b9c57c32ad157887402666171ffd12a2ad08ed9b207823e5b597"
       },
-      "upstream_status": "statement review not yet submitted"
+      "upstream_status": "statement PR open; human review pending",
+      "statement_pr": {
+        "id": "mo-256897",
+        "branch": "formalize-mo-256897-691ecfffdd51",
+        "commit": "37e1e8fcb906679163653255bb70dfbc8f612b04",
+        "url": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/21127",
+        "number": 21127,
+        "state": "open",
+        "merged": false,
+        "changed_files": 1
+      }
     },
     {
       "id": "mo-48770",
@@ -86,7 +106,17 @@
         "proof_sha256": "020d4d8d44fbf51c8dade20abfd5f66be75f1a29c18a635ebd2c1c0386693df9",
         "statement_sha256": "4e1e11f4cb3aaa5e01ac40f47f1fed89b1e11a8ef1980534bc285b30bf1ca2a7"
       },
-      "upstream_status": "statement review not yet submitted"
+      "upstream_status": "statement PR open; human review pending",
+      "statement_pr": {
+        "id": "mo-48770",
+        "branch": "formalize-mo-48770-691ecfffdd51",
+        "commit": "a96534cdc8e74da442b2954a8e4e6aa97fb1eaa4",
+        "url": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/21136",
+        "number": 21136,
+        "state": "open",
+        "merged": false,
+        "changed_files": 1
+      }
     },
     {
       "id": "mo-442547",
@@ -112,7 +142,17 @@
         "proof_sha256": "8eb3031255da74a23f7cd15a59c7c4aa729d3306d137629e5c3f83081db847da",
         "statement_sha256": "78b02b2fe03581d9b04f78fa318b082fc3fe887b75455dc1d58c18bfe27f3797"
       },
-      "upstream_status": "statement review not yet submitted"
+      "upstream_status": "statement PR open; human review pending",
+      "statement_pr": {
+        "id": "mo-442547",
+        "branch": "formalize-mo-442547-691ecfffdd51",
+        "commit": "0b9ffaa8675d1100b88689665623e58b6809569c",
+        "url": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/21161",
+        "number": 21161,
+        "state": "open",
+        "merged": false,
+        "changed_files": 1
+      }
     },
     {
       "id": "mo-311259",
@@ -138,7 +178,17 @@
         "proof_sha256": "cb45e77fddc5dd98056e9ea28c7b5da864fd31619dcf8abda4fd4c8aafeb6e98",
         "statement_sha256": "44ae62f01553ec0858ff8af8f968263e5b20fea2ee8091b9e38dff16f0111e1a"
       },
-      "upstream_status": "statement review not yet submitted"
+      "upstream_status": "statement PR open; human review pending",
+      "statement_pr": {
+        "id": "mo-311259",
+        "branch": "formalize-mo-311259-691ecfffdd51",
+        "commit": "6fc695c224730772a6d19721bf7bfcb60e04c566",
+        "url": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/21170",
+        "number": 21170,
+        "state": "open",
+        "merged": false,
+        "changed_files": 1
+      }
     },
     {
       "id": "mo-471006",
@@ -165,6 +215,100 @@
         "parent_checked_byte_identity": true,
         "proof_sha256": "167347614075cb74f21c21f8f0c359da3a30a114b46f76a52ddd3e7de1400ef1",
         "statement_sha256": "5800ee7311a374f16565dafdd9f3ae5f6c3bc436d22090f0375cbd2eb7e9bf29"
+      },
+      "upstream_status": "statement PR open; human review pending",
+      "statement_pr": {
+        "id": "mo-471006",
+        "branch": "formalize-mo-471006-691ecfffdd51",
+        "commit": "dbf4f0f86d7dd3c5874f7caf109a47c44f8a13da",
+        "url": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/21176",
+        "number": 21176,
+        "state": "open",
+        "merged": false,
+        "changed_files": 1
+      }
+    },
+    {
+      "id": "mo-440654",
+      "agent": "solver07",
+      "title": "Monotonicity of proximal displacement",
+      "outcome": "proof",
+      "source": "https://mathoverflow.net/questions/440654/whether-d-xt-p-tx-x-h-is-increasing-in-t-where-p-th-to-h-is-t",
+      "result": "For proper convex extended-real functions, squared displacement of supplied proximal minimizers is nondecreasing.",
+      "kernel_verified": true,
+      "verification": {
+        "problem_id": "mo-440654",
+        "lean": "4.33.1",
+        "ok": true,
+        "stage": "proof-audit",
+        "theorem": "OMA.solution",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "returncode": 0,
+        "statement_body_unchanged": true,
+        "verified_by": "solver07",
+        "parent_checked_byte_identity": true,
+        "proof_sha256": "6434fccbf77870a5bd1e90d5291cb614c4684c0a97fb72bf58220c07339a0202",
+        "statement_sha256": "5d2837bcb9a005a3ce7496d9d5b1645e2535124b92a070e633348a9c2fd79bcb"
+      },
+      "upstream_status": "statement review not yet submitted"
+    },
+    {
+      "id": "mo-476014",
+      "agent": "solver08",
+      "title": "s-convexity between multiples of a convex function",
+      "outcome": "disproof",
+      "source": "https://mathoverflow.net/questions/476014/an-s-convex-function-lying-between-two-convex-functions",
+      "result": "The function x+1+sqrt(x) is 1/2-convex and lies between x+1 and 2(x+1), but fails ordinary convexity.",
+      "kernel_verified": true,
+      "verification": {
+        "problem_id": "mo-476014",
+        "lean": "4.33.1",
+        "ok": true,
+        "stage": "proof-audit",
+        "theorem": "OMA.disproof",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "returncode": 0,
+        "statement_body_unchanged": true,
+        "verified_by": "solver08",
+        "parent_checked_byte_identity": true,
+        "proof_sha256": "72686685c368c3fa8b93bd773ff1f993fc764dac7ce0897bef2c83b56e2d7295",
+        "statement_sha256": "2804159e4c1d38e5e2b8fa7f0651472267e9080e9502c4bf756c73548d228a61"
+      },
+      "upstream_status": "statement review not yet submitted"
+    },
+    {
+      "id": "mo-239951",
+      "agent": "solver09",
+      "title": "A proposed graph transition eigenvalue bound",
+      "outcome": "disproof",
+      "source": "https://mathoverflow.net/questions/239951/lower-bound-for-smallest-eigenvalue-of-symmetric-doubly-stochastic-metropolis-ha",
+      "result": "The degree-defined transition matrix of K4,4 has eigenvalue -3/5, below the proposed -1/2 bound.",
+      "kernel_verified": true,
+      "verification": {
+        "problem_id": "mo-239951",
+        "lean": "4.33.1",
+        "ok": true,
+        "stage": "proof-audit",
+        "theorem": "OMA.disproof",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "returncode": 0,
+        "statement_body_unchanged": true,
+        "verified_by": "solver09",
+        "parent_checked_byte_identity": true,
+        "proof_sha256": "e8e9793d7463be09e1da00ec1548600b96636504db1fc0c50babf6190df0fa72",
+        "statement_sha256": "7b19f67223d69144e3cfe3f26b88d9f6e8a81074ef5ece6e36c544c10f51508a"
       },
       "upstream_status": "statement review not yet submitted"
     }
