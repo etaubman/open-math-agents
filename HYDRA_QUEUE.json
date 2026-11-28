@@ -162,6 +162,18 @@
       "proof_commit": "bec32d450acd1cc06d1e317fb2c81ec3251aa88d",
       "statement_commit": "0b640865aa512fdbbfab4aecd9be237a7c0c8632",
       "result": "Proved Mathar’s recurrence for the binomial transform of floor(n/2)! by proving a stronger shift identity. A previous formal proof is credited at https://www.trureturing.org/research/mathar-2012-a081124-recurrence/."
+    },
+    {
+      "id": "A362534",
+      "proof_commit": "d97e78b7bb676644bea77ccc4e5ae02203932cbd",
+      "statement_commit": "4b244d6d95097ece68ae402b6897559b1bd59d64",
+      "result": "Refuted the proposed rational numerator/denominator identity at n=19, independently checking the counterexample previously documented by TrureTuring."
+    },
+    {
+      "id": "A319927",
+      "proof_commit": "4e761cf9adc92eebf64cf065293eb7895492eede",
+      "statement_commit": "e46704991ccedb568c8bab5c4d4b0cfc4b563a7b",
+      "result": "Refuted the conjectured divisibility at 9216 and first powers from its nonunitary divisors. The counterexample was previously documented by TrureTuring."
     }
   ]
 }
