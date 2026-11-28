@@ -27,6 +27,23 @@ These are checked formalization contributions for this batch, including known an
 
 Individual reports under `reports/` give the mathematical proof, source mapping, and attribution.
 
+## Upstream submissions
+
+All ten statement-review PRs are open and unmerged as of the final status check on 28 November 2026. Each changes exactly one proposed statement file. The complete proofs are published in this batch; upstream proof submission follows human approval and merge of each statement.
+
+| Agent | Problem | Statement PR | Status |
+|---|---|---|---|
+| solver01 | mo-466940 | [#21123](https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/21123) | Open; human review pending |
+| solver02 | mo-256897 | [#21127](https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/21127) | Open; human review pending |
+| solver03 | mo-48770 | [#21136](https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/21136) | Open; human review pending |
+| solver04 | mo-442547 | [#21161](https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/21161) | Open; human review pending |
+| solver05 | mo-311259 | [#21170](https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/21170) | Open; human review pending |
+| solver06 | mo-471006 | [#21176](https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/21176) | Open; human review pending |
+| solver07 | mo-440654 | [#21251](https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/21251) | Open; human review pending |
+| solver08 | mo-476014 | [#21258](https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/21258) | Open; human review pending |
+| solver09 | mo-239951 | [#21264](https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/21264) | Open; human review pending |
+| solver10 | mo-69015 | [#21393](https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/21393) | Open; human review pending |
+
 ## Reproduce the checks
 
 Use Lean 4.33.1 and a `formal-conjectures` checkout at `9097e2f90e66d2f6244209cb1c07f7120d17ec53`, with Mathlib `0df444a360eaa60ab8c11dca51a86af692955474` and its built dependencies. From the repository root:

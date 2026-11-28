@@ -369,7 +369,17 @@
         "proof_sha256": "db5714b952495518cf1139a46c5c04e32ecb974b0c18a9f634f5802e1d428210",
         "statement_sha256": "d2ced173472bba8f8abf916549b5d81ab3b1cb032ef1a4d2919fdaa96cb61fe6"
       },
-      "upstream_status": "statement review not yet submitted"
+      "upstream_status": "statement PR open; human review pending",
+      "statement_pr": {
+        "id": "mo-69015",
+        "branch": "formalize-mo-69015-691ecfffdd51",
+        "commit": "e151d81bfec906948bf082211604a5b673f3812f",
+        "url": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/21393",
+        "number": 21393,
+        "state": "open",
+        "merged": false,
+        "changed_files": 1
+      }
     }
   ],
   "novelty_note": "This batch records mathematical resolutions and checked formalizations; it makes no claim of ten new research discoveries or upstream acceptance.",
@@ -387,5 +397,7 @@
     "affirmative_proofs": 2,
     "counterexamples": 8
   },
-  "status": "all ten mathematical resolutions kernel verified; statement reviews pending"
+  "status": "ten kernel-verified resolutions published; ten statement-review PRs open",
+  "statement_pr_count": 10,
+  "upstream_merged_count": 0
 }
