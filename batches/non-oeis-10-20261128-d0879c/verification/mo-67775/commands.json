@@ -1,0 +1,53 @@
+[
+  {
+    "command": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+      "tools/lint.py",
+      "statements/mo-67775.lean",
+      "data/catalog.json"
+    ],
+    "exit_code": 0,
+    "output": "{\"file\": \"statements/mo-67775.lean\", \"type\": \"statement\", \"problem\": \"mo-67775\", \"module\": \"OMAStatements.S_mo_67775\", \"ok\": true, \"kind\": \"statement\", \"polarity\": \"proof\", \"theorem\": \"OMA.S_mo_67775.main\", \"imports\": \"Mathlib\", \"errors\": []}\n"
+  },
+  {
+    "command": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+      "tools/lint.py",
+      "proofs/mo-67775.lean",
+      "data/catalog.json"
+    ],
+    "exit_code": 0,
+    "output": "{\"file\": \"proofs/mo-67775.lean\", \"type\": \"proof\", \"problem\": \"mo-67775\", \"ok\": true, \"kind\": \"open\", \"polarity\": \"disproof\", \"theorem\": \"OMA.disproof\", \"imports\": \"OMAStatements.S_mo_67775\", \"errors\": [], \"decl\": \"OMA.S_mo_67775.main\"}\n"
+  },
+  {
+    "command": [
+      "/workspace/scratch/3409b31dac3b/lean_env/lean-4.33.1-linux/bin/lean",
+      "-j1",
+      "/workspace/scratch/d0879c712b86/agents/06/solution.lean"
+    ],
+    "exit_code": 0,
+    "output": "/workspace/scratch/d0879c712b86/agents/06/solution.lean:38:38: warning: This simp argument is unused:\n  Matrix.cons_val_succ\n\nHint: Omit it from the simp argument list.\n  [apply] simp [moment, Matrix.cons_val_zero]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\n/workspace/scratch/d0879c712b86/agents/06/solution.lean:62:74: warning: This simp argument is unused:\n  Matrix.cons_val_succ\n\nHint: Omit it from the simp argument list.\n  [apply] simp [quadraticMatrix, quadratic, points, moment, Matrix.cons_val_zero, Matrix.cons_val_fin_one]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\n/workspace/scratch/d0879c712b86/agents/06/solution.lean:62:96: warning: This simp argument is unused:\n  Matrix.cons_val_fin_one\n\nHint: Omit it from the simp argument list.\n  [apply] simp [quadraticMatrix, quadratic, points, moment, Matrix.cons_val_zero, Matrix.cons_val_succ]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\n"
+  },
+  {
+    "command": [
+      "/workspace/scratch/3409b31dac3b/lean_env/lean-4.33.1-linux/bin/lean",
+      "-j1",
+      "--root=/workspace/scratch/d0879c712b86/work/verification/mo-67775",
+      "-o",
+      "/workspace/scratch/d0879c712b86/work/verification/mo-67775/OMAStatements/S_mo_67775.olean",
+      "/workspace/scratch/d0879c712b86/work/verification/mo-67775/OMAStatements/S_mo_67775.lean"
+    ],
+    "exit_code": 0,
+    "output": "/workspace/scratch/d0879c712b86/work/verification/mo-67775/OMAStatements/S_mo_67775.lean:32:8: warning: declaration uses `sorry`\n"
+  },
+  {
+    "command": [
+      "/workspace/scratch/3409b31dac3b/lean_env/lean-4.33.1-linux/bin/lean",
+      "-j1",
+      "-DautoImplicit=false",
+      "/workspace/scratch/d0879c712b86/work/verification/mo-67775/Audit.lean"
+    ],
+    "exit_code": 0,
+    "output": "/workspace/scratch/d0879c712b86/work/verification/mo-67775/Audit.lean:39:38: warning: This simp argument is unused:\n  Matrix.cons_val_succ\n\nHint: Omit it from the simp argument list.\n  [apply] simp [moment, Matrix.cons_val_zero]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\n/workspace/scratch/d0879c712b86/work/verification/mo-67775/Audit.lean:63:74: warning: This simp argument is unused:\n  Matrix.cons_val_succ\n\nHint: Omit it from the simp argument list.\n  [apply] simp [quadraticMatrix, quadratic, points, moment, Matrix.cons_val_zero, Matrix.cons_val_fin_one]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\n/workspace/scratch/d0879c712b86/work/verification/mo-67775/Audit.lean:63:96: warning: This simp argument is unused:\n  Matrix.cons_val_fin_one\n\nHint: Omit it from the simp argument list.\n  [apply] simp [quadraticMatrix, quadratic, points, moment, Matrix.cons_val_zero, Matrix.cons_val_succ]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\n'OMA.disproof' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  }
+]

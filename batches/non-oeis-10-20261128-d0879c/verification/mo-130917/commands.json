@@ -1,0 +1,53 @@
+[
+  {
+    "command": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+      "tools/lint.py",
+      "statements/mo-130917.lean",
+      "data/catalog.json"
+    ],
+    "exit_code": 0,
+    "output": "{\"file\": \"statements/mo-130917.lean\", \"type\": \"statement\", \"problem\": \"mo-130917\", \"module\": \"OMAStatements.S_mo_130917\", \"ok\": true, \"kind\": \"statement\", \"polarity\": \"proof\", \"theorem\": \"OMA.S_mo_130917.main\", \"imports\": \"Mathlib\", \"errors\": []}\n"
+  },
+  {
+    "command": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+      "tools/lint.py",
+      "proofs/mo-130917.lean",
+      "data/catalog.json"
+    ],
+    "exit_code": 0,
+    "output": "{\"file\": \"proofs/mo-130917.lean\", \"type\": \"proof\", \"problem\": \"mo-130917\", \"ok\": true, \"kind\": \"open\", \"polarity\": \"proof\", \"theorem\": \"OMA.solution\", \"imports\": \"OMAStatements.S_mo_130917\", \"errors\": [], \"decl\": \"OMA.S_mo_130917.main\"}\n"
+  },
+  {
+    "command": [
+      "/workspace/scratch/3409b31dac3b/lean_env/lean-4.33.1-linux/bin/lean",
+      "-j1",
+      "/workspace/scratch/d0879c712b86/agents/04/solution.lean"
+    ],
+    "exit_code": 0,
+    "output": "/workspace/scratch/d0879c712b86/agents/04/solution.lean:26:31: warning: Variable name `hp` is not explicitly referenced.\n\nHint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:\n  [apply] _hp\n\nNote: This linter can be disabled with `set_option linter.unusedVariables false`\n/workspace/scratch/d0879c712b86/agents/04/solution.lean:32:142: warning: This simp argument is unused:\n  h\n\nHint: Omit it from the simp argument list.\n  [apply] simp [h']\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\n/workspace/scratch/d0879c712b86/agents/04/solution.lean:46:70: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\n\nNote: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`\n/workspace/scratch/d0879c712b86/agents/04/solution.lean:46:82: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\n\nNote: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`\n/workspace/scratch/d0879c712b86/agents/04/solution.lean:60:98: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\n\nNote: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`\n/workspace/scratch/d0879c712b86/agents/04/solution.lean:60:110: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\n\nNote: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`\n/workspace/scratch/d0879c712b86/agents/04/solution.lean:126:72: warning: This simp argument is unused:\n  f\n\nHint: Omit it from the simp argument list.\n  [apply] simp [slope, Function.comp_def]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\n/workspace/scratch/d0879c712b86/agents/04/solution.lean:126:82: warning: This simp argument is unused:\n  Function.comp_def\n\nHint: Omit it from the simp argument list.\n  [apply] simp [f, slope]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\n"
+  },
+  {
+    "command": [
+      "/workspace/scratch/3409b31dac3b/lean_env/lean-4.33.1-linux/bin/lean",
+      "-j1",
+      "--root=/workspace/scratch/d0879c712b86/work/verification/mo-130917",
+      "-o",
+      "/workspace/scratch/d0879c712b86/work/verification/mo-130917/OMAStatements/S_mo_130917.olean",
+      "/workspace/scratch/d0879c712b86/work/verification/mo-130917/OMAStatements/S_mo_130917.lean"
+    ],
+    "exit_code": 0,
+    "output": "/workspace/scratch/d0879c712b86/work/verification/mo-130917/OMAStatements/S_mo_130917.lean:16:8: warning: declaration uses `sorry`\n"
+  },
+  {
+    "command": [
+      "/workspace/scratch/3409b31dac3b/lean_env/lean-4.33.1-linux/bin/lean",
+      "-j1",
+      "-DautoImplicit=false",
+      "/workspace/scratch/d0879c712b86/work/verification/mo-130917/Audit.lean"
+    ],
+    "exit_code": 0,
+    "output": "/workspace/scratch/d0879c712b86/work/verification/mo-130917/Audit.lean:27:31: warning: Variable name `hp` is not explicitly referenced.\n\nHint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:\n  [apply] _hp\n\nNote: This linter can be disabled with `set_option linter.unusedVariables false`\n/workspace/scratch/d0879c712b86/work/verification/mo-130917/Audit.lean:33:142: warning: This simp argument is unused:\n  h\n\nHint: Omit it from the simp argument list.\n  [apply] simp [h']\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\n/workspace/scratch/d0879c712b86/work/verification/mo-130917/Audit.lean:47:70: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\n\nNote: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`\n/workspace/scratch/d0879c712b86/work/verification/mo-130917/Audit.lean:47:82: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\n\nNote: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`\n/workspace/scratch/d0879c712b86/work/verification/mo-130917/Audit.lean:61:98: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\n\nNote: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`\n/workspace/scratch/d0879c712b86/work/verification/mo-130917/Audit.lean:61:110: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\n\nNote: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`\n/workspace/scratch/d0879c712b86/work/verification/mo-130917/Audit.lean:127:72: warning: This simp argument is unused:\n  f\n\nHint: Omit it from the simp argument list.\n  [apply] simp [slope, Function.comp_def]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\n/workspace/scratch/d0879c712b86/work/verification/mo-130917/Audit.lean:127:82: warning: This simp argument is unused:\n  Function.comp_def\n\nHint: Omit it from the simp argument list.\n  [apply] simp [f, slope]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\n'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  }
+]
