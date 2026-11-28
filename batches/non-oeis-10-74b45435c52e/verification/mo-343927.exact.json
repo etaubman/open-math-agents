@@ -1,0 +1,17 @@
+{
+  "ok": true,
+  "target": "OMA.solution",
+  "returncode": 0,
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "original_statement_body_unchanged": true,
+  "sha256": {
+    "statement.lean": "8675d20eddb640ec28f086b6252fc31d32c5569ef014d86188209d164048c3a8",
+    "proof.lean": "5d6b56cf07c1a0dcd5ed8ed5859587ff7f856f1f9c1475c23b5f6bd497a92d1d",
+    "standalone.lean": "787f53d8220f8e573380895f80131bdb620b3a4b9a0819a4dccf90d88460d92a",
+    "root_exact_target_check.lean": "8716e4092a21af53bd8cebb596049c0de0897eb58f31ddf4618e568568126344"
+  }
+}

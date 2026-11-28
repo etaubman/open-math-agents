@@ -1,0 +1,47 @@
+/workspace/scratch/74b45435c52e/agents/09/standalone_check.lean:67:13: warning: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [x, hne, hne.symm] at hu
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/74b45435c52e/agents/09/standalone_check.lean:67:35: warning: This simp argument is unused:
+  hne.symm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [x, Pi.single_apply, hne] at hu
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/74b45435c52e/agents/09/standalone_check.lean:70:6: warning: This simp argument is unused:
+  Matrix.add_mulVec
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [x, star_trivial, sub_dotProduct, Matrix.mulVec_sub, Matrix.one_mulVec, Matrix.mulVec_single_one,
+    single_dotProduct, A, SimpleGraph.adjMatrix_apply, huv, huv.symm, Pi.single_apply, hne, hne.symm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/74b45435c52e/agents/09/standalone_check.lean:70:25: warning: This simp argument is unused:
+  Matrix.one_mulVec
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [x, star_trivial, sub_dotProduct, Matrix.mulVec_sub, Matrix.add_mulVec, Matrix.mulVec_single_one,
+    single_dotProduct, A, SimpleGraph.adjMatrix_apply, huv, huv.symm, Pi.single_apply, hne, hne.symm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/74b45435c52e/agents/09/standalone_check.lean:70:44: warning: This simp argument is unused:
+  Matrix.mulVec_single_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [x, star_trivial, sub_dotProduct, Matrix.mulVec_sub, Matrix.add_mulVec, Matrix.one_mulVec,
+    single_dotProduct, A, SimpleGraph.adjMatrix_apply, huv, huv.symm, Pi.single_apply, hne, hne.symm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/74b45435c52e/agents/09/standalone_check.lean:72:6: warning: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [x, star_trivial, sub_dotProduct, Matrix.mulVec_sub, Matrix.add_mulVec, Matrix.one_mulVec,
+    Matrix.mulVec_single_one, single_dotProduct, A, SimpleGraph.adjMatrix_apply, huv, huv.symm, hne, hne.symm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]

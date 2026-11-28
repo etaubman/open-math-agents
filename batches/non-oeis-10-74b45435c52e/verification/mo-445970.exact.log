@@ -1,0 +1,2 @@
+/workspace/scratch/74b45435c52e/agents/01/root_exact_target_check.lean:36:8: warning: declaration uses `sorry`
+'OMA.disproof' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,1 @@
+{"file": "statements/mo-202502.lean", "type": "statement", "problem": "mo-202502", "module": "OMAStatements.S_mo_202502", "ok": true, "kind": "statement", "polarity": "proof", "theorem": "OMA.S_mo_202502.main", "imports": "Mathlib", "errors": []}

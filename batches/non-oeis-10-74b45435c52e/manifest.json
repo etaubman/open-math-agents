@@ -1,0 +1,330 @@
+{
+  "batch": "non-oeis-10-74b45435c52e",
+  "date_utc": "2026-11-28",
+  "owner": "etaubman",
+  "distinct_subagents": 10,
+  "maximum_concurrent_subagents": 3,
+  "non_oeis_results": 10,
+  "lean_version": "4.33.1",
+  "mathlib_revision": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "formal_conjectures_catalog_revision": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "allowed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "upstream_status": "Statement review pending; no proof accepted or site credit claimed.",
+  "results": [
+    {
+      "agent": "solver01",
+      "id": "mo-445970",
+      "title": "Products of complex matrix combinations",
+      "outcome": "disproved",
+      "summary": "A=E12 and B=E11 have equal scalar Gram matrices, but no left unitary maps B to A.",
+      "scope_and_credit": "The left-unitary assertion is refuted. The corrected right-unitary assertion is not refuted. The existing statement and its attribution are preserved.",
+      "source": "https://mathoverflow.net/questions/445970",
+      "kernel_checked": true,
+      "standalone_checked": true,
+      "static_lints_pass": true,
+      "theorem": "OMA.disproof",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "claim_original_discovery": false,
+      "statement_review": {
+        "url": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/18562",
+        "number": 18562,
+        "state": "open",
+        "merged": false,
+        "head_sha": "83ff0f7340289e19df100fdabdf5765255049aa5",
+        "existing_statement_author": "ivillar"
+      },
+      "sha256": {
+        "statements/mo-445970.lean": "cc4c48adc7ae5fe9d52d3bd63eee7c4ba0c61fc15cd6b5dac90f6841d49cde5a",
+        "proofs/mo-445970.lean": "80bf32377425258f1c8b97fcea907f2ea8ddb223be5f05954901c1c4c3b90b09",
+        "standalone/mo-445970.lean": "37ece529ebbf84a85fbf0945ef3a8661e9eba17ce99705b26cf6a6188c102b27"
+      }
+    },
+    {
+      "agent": "solver02",
+      "id": "mo-138446",
+      "title": "Square residues on rational Mordell curves",
+      "outcome": "proved",
+      "summary": "The rational x-coordinate is a square modulo |k| under the source hypotheses; primewise square roots combine by CRT.",
+      "scope_and_credit": "Full signed-k and rational-coordinate scope. The modulo-24 hypothesis is retained though unused. Credits joro and Noam D. Elkies.",
+      "source": "https://mathoverflow.net/questions/138446",
+      "kernel_checked": true,
+      "standalone_checked": true,
+      "static_lints_pass": true,
+      "theorem": "OMA.solution",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "claim_original_discovery": false,
+      "statement_review": {
+        "url": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/21169",
+        "number": 21169,
+        "state": "open",
+        "merged": false,
+        "head_sha": "2d7c4aea5bccb16eca6b844f8d33ec6a759dc3a2"
+      },
+      "sha256": {
+        "statements/mo-138446.lean": "29b866ad0ae663145fa4366a837b84db754d014c7adea8a683c9329b2f4bfdef",
+        "proofs/mo-138446.lean": "358935603403df5ae9178b773dc86dde636a3546491a540fdb6261929bfb1761",
+        "standalone/mo-138446.lean": "426effacb767e079e4ace0223617cfeb3d2d46f5a0557607c8dc4357a0e1f8c1"
+      }
+    },
+    {
+      "agent": "solver03",
+      "id": "mo-202502",
+      "title": "MGF order versus stochastic order",
+      "outcome": "disproved",
+      "summary": "X=1 and Y uniform on {0,2} have ordered MGFs but crossing CDFs.",
+      "scope_and_credit": "Direct tail order is explicitly interpreted as uniform stochastic order at common thresholds, allowing either orientation. No claim excludes every other quantitative implication.",
+      "source": "https://mathoverflow.net/questions/202502/implication-of-mgf-inequality",
+      "kernel_checked": true,
+      "standalone_checked": true,
+      "static_lints_pass": true,
+      "theorem": "OMA.disproof",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "claim_original_discovery": false,
+      "statement_review": {
+        "url": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/21069",
+        "number": 21069,
+        "state": "open",
+        "merged": false,
+        "head_sha": "fdc2d8613bde145af214195b094f30b36e27266d"
+      },
+      "sha256": {
+        "statements/mo-202502.lean": "c69642c73f4d8b6ee6dd204da4330fcd7af7fb045472c4466e74254720a10323",
+        "proofs/mo-202502.lean": "d280442a50d382e81277441f8139e8d151552927e43f409313e57e6adc77949c",
+        "standalone/mo-202502.lean": "e4295db1bd6eb15979a6ef53137f669559b387acb3808b9aef68634affef7bf3"
+      }
+    },
+    {
+      "agent": "solver04",
+      "id": "mo-489778",
+      "title": "Maximal unipotent blocks in split orthogonal groups",
+      "outcome": "disproved",
+      "summary": "An explicit matrix in O(1,2) is similar to a single size-three unipotent Jordan block.",
+      "scope_and_credit": "Refutes the joint even/odd universal assertion. The true even-dimensional result is not separately formalized. Credits LSpice and Iosif Pinelis.",
+      "source": "https://mathoverflow.net/questions/489778",
+      "kernel_checked": true,
+      "standalone_checked": true,
+      "static_lints_pass": true,
+      "theorem": "OMA.disproof",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "claim_original_discovery": false,
+      "statement_review": {
+        "url": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/21215",
+        "number": 21215,
+        "state": "open",
+        "merged": false,
+        "head_sha": "f7c3c6100bca466f69f1fd1c0e7d25f07a3444d8"
+      },
+      "sha256": {
+        "statements/mo-489778.lean": "52a9e3850fc543afe603d69217bf9c3808e2c85ecb2052c546cbc3e2431bc86e",
+        "proofs/mo-489778.lean": "0d316cae495a9b3d0ba001cc4d3a6d4f8e3fdf37218d5f22b5ddee88ea77569b",
+        "standalone/mo-489778.lean": "c22e62603d106ba50681713fe67aa6d40605c9670e7afe4c813f57f81a02efe5"
+      }
+    },
+    {
+      "agent": "solver05",
+      "id": "mo-483654",
+      "title": "The nonnegative matrix cubic inequality",
+      "outcome": "proved",
+      "summary": "(sum A)^3 <= n^2 sum(A^T A A^T) for every entrywise nonnegative square real matrix.",
+      "scope_and_credit": "Full finite matrix question, including zero entries and n=0. Formalizes the known Cauchy-Schwarz argument linked by Alexander Sidorenko.",
+      "source": "https://mathoverflow.net/questions/483654/an-inequality-related-to-problem-10210-amm-1992-no-3",
+      "kernel_checked": true,
+      "standalone_checked": true,
+      "static_lints_pass": true,
+      "theorem": "OMA.solution",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "claim_original_discovery": false,
+      "statement_review": {
+        "url": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/21175",
+        "number": 21175,
+        "state": "open",
+        "merged": false,
+        "head_sha": "3013120f41027fe4dfb24c32938d3787ce1fad48"
+      },
+      "sha256": {
+        "statements/mo-483654.lean": "b9a937b92e1c25f46286e1a8398f090a3ff0b29be7bdec8e96e0233942f2b853",
+        "proofs/mo-483654.lean": "871d3f60b62909132d247c5f7047ea2d0114b20cab4df63e9b946ee7c8ac0e12",
+        "standalone/mo-483654.lean": "f05f40e82027e4e657c9b8e1c882ddaf93c703b9d0cda0402f02dc0a4f8e9b28"
+      }
+    },
+    {
+      "agent": "solver06",
+      "id": "mo-58275",
+      "title": "Eigenfunction variance along an ergodic Markov chain",
+      "outcome": "disproved",
+      "summary": "A lazy two-state chain with eigenfunction (4,-1) has variance 6 at time 2 and 21/4 at time 3.",
+      "scope_and_credit": "Genuine irreducibility and period-one aperiodicity are formalized. Variance uses the running distribution, as clarified by the author. Credits James Martin's earlier two-state observation.",
+      "source": "https://mathoverflow.net/questions/58275/is-the-variance-of-an-eigenfunction-of-a-finite-state-space-aperiodic-irreducibl",
+      "kernel_checked": true,
+      "standalone_checked": true,
+      "static_lints_pass": true,
+      "theorem": "OMA.disproof",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "claim_original_discovery": false,
+      "statement_review": {
+        "url": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/21191",
+        "number": 21191,
+        "state": "open",
+        "merged": false,
+        "head_sha": "0f03f75a166ad5fc1c15ce6cb6c7caf79e7112f2"
+      },
+      "sha256": {
+        "statements/mo-58275.lean": "18a4cda44d19d492aae53b563f443a4a66caaaee01bac6c5f344222b1202a547",
+        "proofs/mo-58275.lean": "1c8c4d10a23b9d64600fa24102cd1797aa72f3b7f3df7629f285f26b5b7dacdd",
+        "standalone/mo-58275.lean": "152935d8ddcfa774c8ebdd7745d60a8ca77d070d01632155e1fa3b7382d8a221"
+      }
+    },
+    {
+      "agent": "solver07",
+      "id": "mo-343927",
+      "title": "Sparse perturbation",
+      "outcome": "proved",
+      "summary": "The universal constant c=3 bounds the l1/l2 ratio of the perturbation by 3 sqrt(s).",
+      "scope_and_credit": "One constant is chosen before the dimension and all vectors. The original ratio hypothesis is retained; a helper also covers the zero perturbation. No optimality claim.",
+      "source": "https://mathoverflow.net/questions/343927/sparse-perturbation",
+      "kernel_checked": true,
+      "standalone_checked": true,
+      "static_lints_pass": true,
+      "theorem": "OMA.solution",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "claim_original_discovery": false,
+      "statement_review": {
+        "url": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/21195",
+        "number": 21195,
+        "state": "open",
+        "merged": false,
+        "head_sha": "b1294c811e88603d0dfa8501004160ec157aeb86"
+      },
+      "sha256": {
+        "statements/mo-343927.lean": "8675d20eddb640ec28f086b6252fc31d32c5569ef014d86188209d164048c3a8",
+        "proofs/mo-343927.lean": "5d6b56cf07c1a0dcd5ed8ed5859587ff7f856f1f9c1475c23b5f6bd497a92d1d",
+        "standalone/mo-343927.lean": "787f53d8220f8e573380895f80131bdb620b3a4b9a0819a4dccf90d88460d92a"
+      }
+    },
+    {
+      "agent": "solver08",
+      "id": "mo-82223",
+      "title": "Maximal correlation versus indicator correlation",
+      "outcome": "disproved",
+      "summary": "A 3-by-3 joint law gives rho >= 1/3 and delta <= 1/4.",
+      "scope_and_credit": "Literal equality of both suprema for arbitrary finite joint probability tables is refuted. Atom representations give the full finite-sigma-field question; zero variances are excluded consistently.",
+      "source": "https://mathoverflow.net/questions/82223/question-on-two-measures-of-correlation",
+      "kernel_checked": true,
+      "standalone_checked": true,
+      "static_lints_pass": true,
+      "theorem": "OMA.disproof",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "claim_original_discovery": false,
+      "statement_review": {
+        "url": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/21228",
+        "number": 21228,
+        "state": "open",
+        "merged": false,
+        "head_sha": "90285673cced1fdfe43f3dcb6bdbef0d18d52f47"
+      },
+      "sha256": {
+        "statements/mo-82223.lean": "8f225c468ecc2ab02591a1edb4bcf8a84870821e50118eac7399df098a81efc7",
+        "proofs/mo-82223.lean": "83ebc2116a02ee1d62a7d1a93213e6a7a268c603aa621ce22d4f97597c2c3dd5",
+        "standalone/mo-82223.lean": "65bec4c93cdfcbed3ba4a6e03fe565a5b0d03c4204df83da5cf63b7973f14ea2"
+      }
+    },
+    {
+      "agent": "solver09",
+      "id": "mo-362974",
+      "title": "A uniform negative graph eigenvalue bound",
+      "outcome": "proved",
+      "summary": "c=-1 works at every index, with threshold N=0.",
+      "scope_and_credit": "All sequence hypotheses are retained. The stronger helper applies to every finite simple graph with an edge and uses an actual adjacency eigenvalue. Credits the source context and standard spectral argument.",
+      "source": "https://mathoverflow.net/questions/362974/upper-bound-for-smallest-eigenvalue-of-infinite-family-of-graphs",
+      "kernel_checked": true,
+      "standalone_checked": true,
+      "static_lints_pass": true,
+      "theorem": "OMA.solution",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "claim_original_discovery": false,
+      "statement_review": {
+        "url": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/21212",
+        "number": 21212,
+        "state": "open",
+        "merged": false,
+        "head_sha": "909103b102383bbd5e39bf8db7a4d5a9ab6c6d9f"
+      },
+      "sha256": {
+        "statements/mo-362974.lean": "17dbcfc65bb379540ff1cad34e2afc52b91ea197144502fea1a4af7da8d21745",
+        "proofs/mo-362974.lean": "51d43ce2068b657969397c5b353caab7e2265b5a033b0ef0811a0ad3052f328b",
+        "standalone/mo-362974.lean": "afaa231958fc954dc275df0bf27b9c15fc78e9b3aa11aa23dea725631b65decf"
+      }
+    },
+    {
+      "agent": "solver10",
+      "id": "mo-344923",
+      "title": "Mutual information under a Lipschitz map",
+      "outcome": "disproved",
+      "summary": "The nonconstant absolute-value map erases the dependence of two identical fair random signs.",
+      "scope_and_credit": "Universal metric/Borel-space claim, with actual KL divergence of the joint law from the product of marginals. The injective measurable-inverse case is not refuted. Credits e.lipnowski's existing counterexample.",
+      "source": "https://mathoverflow.net/questions/344923/does-a-1-lipschitz-function-preserve-mutual-information-between-two-random-varia",
+      "kernel_checked": true,
+      "standalone_checked": true,
+      "static_lints_pass": true,
+      "theorem": "OMA.disproof",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "claim_original_discovery": false,
+      "statement_review": {
+        "url": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/21364",
+        "number": 21364,
+        "state": "open",
+        "merged": false,
+        "head_sha": "51f8e34983154518ee3785ac5884b509d3f7c792"
+      },
+      "sha256": {
+        "statements/mo-344923.lean": "97148b101016cb6c4a872fdd42a5e6a300047262967be0a9cdeb60d0f3606a45",
+        "proofs/mo-344923.lean": "0ef4d5e2f04c0643aa789d77976a49779e4d519b61a02fe7b3c3c5283b946370",
+        "standalone/mo-344923.lean": "f7182c840d3ec1d094c5f943fefce6f7292cccc82a84072bc9402db4431f4d3c"
+      }
+    }
+  ]
+}

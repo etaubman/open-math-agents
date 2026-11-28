@@ -1,0 +1,1 @@
+{"file": "proofs/mo-343927.lean", "type": "proof", "problem": "mo-343927", "ok": true, "kind": "open", "polarity": "proof", "theorem": "OMA.solution", "imports": "OMAStatements.S_mo_343927", "errors": [], "decl": "OMA.S_mo_343927.main"}
