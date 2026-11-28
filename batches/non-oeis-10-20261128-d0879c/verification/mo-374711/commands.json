@@ -1,0 +1,53 @@
+[
+  {
+    "command": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+      "tools/lint.py",
+      "statements/mo-374711.lean",
+      "data/catalog.json"
+    ],
+    "exit_code": 0,
+    "output": "{\"file\": \"statements/mo-374711.lean\", \"type\": \"statement\", \"problem\": \"mo-374711\", \"module\": \"OMAStatements.S_mo_374711\", \"ok\": true, \"kind\": \"statement\", \"polarity\": \"proof\", \"theorem\": \"OMA.S_mo_374711.main\", \"imports\": \"Mathlib\", \"errors\": []}\n"
+  },
+  {
+    "command": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+      "tools/lint.py",
+      "proofs/mo-374711.lean",
+      "data/catalog.json"
+    ],
+    "exit_code": 0,
+    "output": "{\"file\": \"proofs/mo-374711.lean\", \"type\": \"proof\", \"problem\": \"mo-374711\", \"ok\": true, \"kind\": \"open\", \"polarity\": \"proof\", \"theorem\": \"OMA.solution\", \"imports\": \"OMAStatements.S_mo_374711\", \"errors\": [], \"decl\": \"OMA.S_mo_374711.main\"}\n"
+  },
+  {
+    "command": [
+      "/workspace/scratch/3409b31dac3b/lean_env/lean-4.33.1-linux/bin/lean",
+      "-j1",
+      "/workspace/scratch/d0879c712b86/agents/07/solution.lean"
+    ],
+    "exit_code": 0,
+    "output": ""
+  },
+  {
+    "command": [
+      "/workspace/scratch/3409b31dac3b/lean_env/lean-4.33.1-linux/bin/lean",
+      "-j1",
+      "--root=/workspace/scratch/d0879c712b86/work/verification/mo-374711",
+      "-o",
+      "/workspace/scratch/d0879c712b86/work/verification/mo-374711/OMAStatements/S_mo_374711.olean",
+      "/workspace/scratch/d0879c712b86/work/verification/mo-374711/OMAStatements/S_mo_374711.lean"
+    ],
+    "exit_code": 0,
+    "output": "/workspace/scratch/d0879c712b86/work/verification/mo-374711/OMAStatements/S_mo_374711.lean:23:8: warning: declaration uses `sorry`\n"
+  },
+  {
+    "command": [
+      "/workspace/scratch/3409b31dac3b/lean_env/lean-4.33.1-linux/bin/lean",
+      "-j1",
+      "-DautoImplicit=false",
+      "/workspace/scratch/d0879c712b86/work/verification/mo-374711/Audit.lean"
+    ],
+    "exit_code": 0,
+    "output": "'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  }
+]
