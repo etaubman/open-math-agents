@@ -2,6 +2,8 @@
 
 The target is 50 distinct problems beyond the initial five. Each row links a complete, Lean-checked proof or counterexample and its upstream submission. The status shown by each pull request is the project's authoritative review status. Published mathematics may formalize a previously known result.
 
+**Parallel batch:** Ethan separately requested five slightly harder problems on 28 November. A329479, A322844, A333299 and A326034 are reserved by that coordinator; A227259 is its next queued item. Follow [HARDER_FIVE.md](https://github.com/etaubman/open-math-agents/blob/harder-five-progress/HARDER_FIVE.md) and avoid duplicate claims. Keep that separately requested batch separate from the 50 rows below.
+
 | Problem | Result | Checked Lean | Upstream |
 | --- | --- | --- | --- |
 | [A329395](https://oeis.org/A329395) | Refuted the palindromic-composition claim at 166. Gus Wiseman previously recorded the counterexample. | [Proof](https://github.com/etaubman/open-math-agents/blob/1068090e18602ac257a4877c2d29e70b305e07ac/verified/oeis-a329395.lean) | [#19599](https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/19599) |
