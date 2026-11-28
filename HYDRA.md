@@ -38,9 +38,11 @@ The target is 50 distinct problems beyond the initial five. Each row links a com
 
 ### Existing upstream submissions by other contributors
 
-These two results appear in the frozen proof index. Each already has an upstream statement and proof submission by other contributors. Our independent proof is linked here. Neither counts as an upstream submission from this run.
+These problems appear in the frozen proof index and already have upstream statements from other contributors. The table links our independent proofs and any upstream proof submissions found. These rows are tracked separately from this run’s pull requests.
 
 | Problem | Independent proof | Existing upstream statement | Existing upstream proof |
 | --- | --- | --- | --- |
 | [A081124](https://oeis.org/A081124) | [Proof](https://github.com/etaubman/open-math-agents/blob/bec32d450acd1cc06d1e317fb2c81ec3251aa88d/verified/oeis-a081124.lean) | [#15526](https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/15526) | [#17175](https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/17175) |
 | [A366362](https://oeis.org/A366362) | [Proof](https://github.com/etaubman/open-math-agents/blob/2ebad90405e64c05038317c29b78aac5318d18b7/verified/oeis-a366362.lean) | [#20317](https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/20317) | [#20389](https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/20389) |
+| [A181278](https://oeis.org/A181278) | [Proof](https://github.com/etaubman/open-math-agents/blob/4718686774515606fa6586bd0cc1621c92d10a39/verified/oeis-a181278.lean) | [#20548](https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/20548) | Awaiting statement review |
+| [A288380](https://oeis.org/A288380) | [Proof](https://github.com/etaubman/open-math-agents/blob/8fddb0380bafe39d5b150d840e4ba684df6ce496/verified/oeis-a288380.lean) | [#20680](https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/20680) | Awaiting statement review |
