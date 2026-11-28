@@ -21,6 +21,8 @@
       "sha256": {
         "Audit.log": "34a8af3a9464fb474dfff910575b0107a3028511e29600302bd2074faf88152c",
         "ExactCheck.lean": "1ef652b790f162357dcce03fa4deb9025fdf691f68d28e2b402b1fb76dc8c43f",
+        "Lint-proofs.json": "4c872aab5046b61a932539bb2cd2f607fff8fa1c358087cfc02021fb8a023bb5",
+        "Lint-statements.json": "14de48abb2bf1c354e2c9a34e029985d81512e2e4da9cf2c27ec9ae3630c8af0",
         "Proof.lean": "00a73a38cc2093047335b8d90fda6518eba6d83346fa4af39a09f38314593cda",
         "README.md": "72e94c282931afaf2178d1b2f0fa6fe45a07f2feafab8c4edaa8597e43f06faf",
         "Solution.lean": "15293663c409471a2000077fad2e5e7995bf69a109b815e8e8c12dda1da4ba33",
@@ -45,6 +47,8 @@
       "sha256": {
         "Audit.log": "8c740b35b6790b32a62406162bf021f67bae034342dff0a4e54ba13ee8f52c6e",
         "ExactCheck.lean": "c3c57ff9c209b083e637bb1067e35d251960a9af94abd5fc91a4bd6ca710c37b",
+        "Lint-proofs.json": "3fd512b19317e79271dc7d9be64d5f6d14f33b7563f930268cb6a36db8cf6724",
+        "Lint-statements.json": "dea8fdfa35c92e0ac82dc42106fbe938c6dbf131e27cb7667247d28be0ab6d00",
         "Proof.lean": "384c189b3f3d0ab443624b2d9b755fcfdcf47999133672b57b02aacad418f3bd",
         "README.md": "b6a512d41db039b6154f7cdb918cf94f7ef1a718c8c0e04a2bca3d8693135c02",
         "Solution.lean": "ea008125321bc1ea760ddaf5bee45bbf37c85a18e54485dd8367779b5110ec74",
@@ -69,6 +73,8 @@
       "sha256": {
         "Audit.log": "ebec2a3a0aabefa294ac4b488d5791c056a929d5d9c0fbf3a50f2a1f2540fc0b",
         "ExactCheck.lean": "77f171ff7ea5cd29b31c330c1f1e5821ded3583be7a761a73ab19fe6a25d6351",
+        "Lint-proofs.json": "a6bbd17b2f105f121ec4b5bf590a1927853bc8ccbffbfc9f311efebad1bf36e1",
+        "Lint-statements.json": "949cd26ba61ef455baee9fc9be912ad84d8cf1b3ed2f2b5876eb663530a3e581",
         "Proof.lean": "ec3c46a61c977d9f10c91a2001d4f483ea9ffcb7eb72c33d88fd281b3a5136af",
         "README.md": "e7c5b934d02da9182e9550f8a5069583d677b1753f812af0154d91c2523e62bc",
         "Solution.lean": "f6b5cb6b0fe79698deac885122614c35e3e2569df0461fad04fe43e227e1a407",
@@ -93,6 +99,8 @@
       "sha256": {
         "Audit.log": "8450808757b867171a2747192d7e39680ad78f20c58b2587208d283b851a1830",
         "ExactCheck.lean": "07fccaa06bf9b3caf0437bb012a71cc7d710c9e033238f5820e5cfa5acb46612",
+        "Lint-proofs.json": "3ffb80bc076465bf5de67623fa4a059d9c70b8dfc39d43ad3c76be328f78f357",
+        "Lint-statements.json": "91ff5a4e0c231b5fc9ee3ae6310e52ca2c092409d4382ccbba30aff3342f8734",
         "Proof.lean": "280968409cb3203e173136d7c07a2c3c5669efd67ba2b774f6ee3ba6e815d583",
         "README.md": "1e0ae12f74b53b673ba641b77943086f05486bb7b4a205b4f4eb2253de085507",
         "Solution.lean": "0adcdcd2e8741f0ebdd0bd242e4fc30d6f556ffac0efb42e3326ee8cfc30f353",
@@ -117,6 +125,8 @@
       "sha256": {
         "Audit.log": "74515082555721f3c9376c34f71c224575d47da568862fbec738df27d5754184",
         "ExactCheck.lean": "6c6ee98d42314b372a78942fd78d32c3b216dbfd6d42c3299f8cc86757c92960",
+        "Lint-proofs.json": "e92d799fc9f6d9899eb41604aa19538c4395f85ad32ea1d2e7e82aaa930676b7",
+        "Lint-statements.json": "863372f6996d5f343f416acf0cc262e528f17205fa1bf9b613c98e39f2dad9fb",
         "Proof.lean": "4f35b4401cb70dda01e9971e5a36b20bbcb787f27d00006d90584b13073c5557",
         "README.md": "e46c204d0d7156f5d3cf47861b70d6a611f8c4d60a7ef99b52ca1516e1c69f72",
         "Solution.lean": "4aa8ea6bccbba94293fd1fc73db0ba7227ddbb7a7694561802652b7ab18132a5",
@@ -143,11 +153,39 @@
       "sha256": {
         "Audit.log": "17602f32a40f7baa6c30989f1be30b6ba8d640e35c2dae78473e1524f9f161c7",
         "ExactCheck.lean": "6ed2761abe4b19b9a958101830402ad7a4be079d4439faf00b093f905a0e33c5",
+        "Lint-proofs.json": "10f7e8016f802ee07306f0272ee1087ef0bece79052e7fd2ce53a8d9a8a7dadd",
+        "Lint-statements.json": "bc528d2ecc5cdc74982883c0b7f53c89530731d3957c279ab5ec0282bd8b3ab5",
         "Proof.lean": "dfc8e4642081e5a6be9b266c144e3c18475085e535a5dd3d61b51ec0f7f44461",
         "README.md": "b9cb668dd3162dbe26c3b8eec7bc6818ce5a7879a7c8ed8aea60bcce794a710e",
         "Solution.lean": "bf8639185c88cd4c338fa5eb728a1a797cf1f8c29c0edd15accd89b7be9f39db",
         "Solver-notes.md": "6fe0f1f31880795294f2f55f3fb6f10cd167fd0c1f939260b2c4d9d039ec97c8",
         "Statement.lean": "5e11d0d66f23cccde5a05ac67b65f009c074a3adbe94597d541211c8574c963b"
+      }
+    },
+    {
+      "solver": "07",
+      "id": "mo-281977",
+      "title": "One-sided Harnack inequality",
+      "result": "counterexample",
+      "source": "https://mathoverflow.net/questions/281977",
+      "verified": true,
+      "audit_exit_code": 0,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "result_summary": "False for a constant uniform over positive Poisson solutions. Shifted positive quadratics have Laplacian one but violate any proposed positive constant.",
+      "sha256": {
+        "Audit.log": "58ca4e46fecd0aea210427c9c3237b58f39b150757eaa7134cdb6db1b0ec5f44",
+        "ExactCheck.lean": "ee2a9a7d56b51c5c4f9f2786f84a7a3f5971563ff3ffd41ee1b26a941a2ba8d1",
+        "Lint-proofs.json": "28f92f339a517151a28adf17722759bbb1c80e39cca0fd4612b3db9dabd5ac76",
+        "Lint-statements.json": "2c83b74cb349c59bcfd5c6a294192929e367f7060ab7348d0e519fa782f324c7",
+        "Proof.lean": "89360f9df386a397a49d7a01c3c019743e7977688869490a45933fb18e679e84",
+        "README.md": "ed2d0822124fafce1edf92e17114ba9b8c11ce0bdc2f58655efee4d00a30bcd0",
+        "Solution.lean": "6ac3f1cc21917c756394a84b502fe1dcafe49630cf8937263f6d080f97d68f9e",
+        "Solver-notes.md": "a9711574478e53d64c317074f553540407f7d803e55962feae80dfd5d6675f33",
+        "Statement.lean": "346cfe2abd66e13fd2527be63bd62660821464de86454fb37cbf3e4be4920377"
       }
     },
     {
@@ -167,15 +205,71 @@
       "sha256": {
         "Audit.log": "91f07a53add1748cab898b1671dbd0ea577394df79f2c2fbf5faf76bd787d5f4",
         "ExactCheck.lean": "72f25b778573772622414babe868b6752096cac6805a7fd832de820062b8b8c6",
+        "Lint-proofs.json": "b6710009d03faa9218a2739812b2a12914f58db6f96e4549338feb3c4b0570fe",
+        "Lint-statements.json": "ed1875aba111e9d9aaceef3576b527c83d302181ab8d456b205714f5454eae6d",
         "Proof.lean": "e1b99b239257a29355b94d11ac4fa745f7dae28cf252e2bb34264a1ec9cb1c79",
         "README.md": "f2906666c9a93b6d864da16482d0e25c194b5c5c1290b210536a1d459ac0288a",
         "Solution.lean": "e03accdd19a162fc60f4ea1ec24e66150de1204f1cae696f55f06598c7058f31",
         "Solver-notes.md": "ddc1f48153e88aeb6996a8a8c67a6e10e3c1c7afb3988b173c31647b852413e7",
         "Statement.lean": "cd50b2967aa79cf2700987fa9e4873bd6ab8c7e660f22b2149d9621c93d28355"
       }
+    },
+    {
+      "solver": "09",
+      "id": "mo-258600",
+      "title": "Surjections on general linear groups",
+      "result": "counterexample",
+      "source": "https://mathoverflow.net/questions/258600",
+      "verified": true,
+      "audit_exit_code": 0,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "result_summary": "False: diag(2,1) over Z/5Z cannot lift to GL₂(Z), since its determinant is neither 1 nor −1 modulo 5.",
+      "sha256": {
+        "Audit.log": "f59f2f77023d7eeaff4116f7f77b522ad1183abdfbeefa2b93f228f270400fd9",
+        "ExactCheck.lean": "f2b0775f70340baab656c047a1e0dc00daf435e4b03a11807efb2980024d742f",
+        "Lint-proofs.json": "d18902ac8156c84231984f20f27a4653c061ef531c1f3a82b6331827264d728b",
+        "Lint-statements.json": "21e95a160bad0115a470b2e2e9dcc96bac8edca6cb5a4486173ff081f0f9d731",
+        "Proof.lean": "bf1fccd37899310ed1edd3f172bb2b2ce3762104f6515dd27c8ba5ad599fd82c",
+        "README.md": "93e402acca30619fd58aa58c0584b41397925efbb3a404462a23d71065d0be73",
+        "Solution.lean": "299011f75e6e6103614f14a78ed434c3294094ac5984329d0a6c00fe97cb88d7",
+        "Solver-notes.md": "701733c50acfe0ecddfe7559a675a64c8d1687d4e6fb0ed1b829fc9b1041c778",
+        "Statement.lean": "b89d85c7c93ebc201680a1247d9a8882742dee9aede07766722725da1b28569e",
+        "provenance.json": "779dde0e99b440da1f4dfb7a0a5180145fb38e32a4fdacc6c69c79ea435b1ac9"
+      }
+    },
+    {
+      "solver": "10",
+      "id": "mo-151738",
+      "title": "Finite-order block triangular matrices",
+      "result": "counterexample",
+      "source": "https://mathoverflow.net/questions/151738",
+      "verified": true,
+      "audit_exit_code": 0,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "result_summary": "False: [[1,2],[0,−1]] is diagonalizable, has square I and finite-order diagonal blocks, but has a nonzero off-diagonal entry.",
+      "sha256": {
+        "Audit.log": "15445373c31542fa7ca61b87fce9c9bdcbd8448d71cfe37ceda8c8b652f3272c",
+        "ExactCheck.lean": "7cbbeb2665706677dbda124de253b83aeb1c813d5052e8893279dd5aa73da21a",
+        "Lint-proofs.json": "c2730db2882c00a14827387ebf5c49b15ae36515b58db98335978812d2826281",
+        "Lint-statements.json": "b4af922416c6b036df22182cbaf20f42e845861afe3421c4a10b7cc43970eb3e",
+        "Proof.lean": "6bad5fe0cab62a194a3dd657461430a747c0b7e24fc859936046da025771b0ba",
+        "README.md": "887ca2dd416eb4c2f0b7a705c98b6f3c7f6816cdfa69151775497a6c9c32cf7e",
+        "Solution.lean": "e4337dd18df5dffc0cf6c22aa2e54636a0b648c664e0769c1b619eed58f3f702",
+        "Solver-notes.md": "e2d78fb596c16e9d985f3ec66d22cd9f49f81021e8294f887f5fcfdaf6570bd2",
+        "Statement.lean": "ffdcff314fbdde0286291249652909ed72bfde76e69b3aa7001ffb676c2fc27e",
+        "upstream-statement.lean": "5341980e6dfee4ec3cba193bf648534f49f9664497435572242b108c0d244b08"
+      }
     }
   ],
-  "verified_count": 7,
+  "verified_count": 10,
   "mathlib_commit": "0df444a360eaa60ab8c11dca51a86af692955474",
   "publication_status": "Independent verified solutions; no new upstream acceptance or credit claimed"
 }

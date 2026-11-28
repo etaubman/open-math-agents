@@ -1,6 +1,6 @@
 # Ten known, non-OEIS mathematics problems
 
-**7/10 solutions verified.** This batch uses ten distinct solver agents, launched in waves because the session permits three concurrent subagents. Every problem is from MathOverflow and has an established mathematical resolution. None is an OEIS problem, and no open-conjecture breakthrough is claimed.
+**10/10 solutions verified.** This batch uses ten distinct solver agents, launched in waves because the session permits three concurrent subagents. Every problem is from MathOverflow and has an established mathematical resolution. None is an OEIS problem, and no open-conjecture breakthrough is claimed.
 
 | Solver | Problem and proof files | Subject | Result |
 |---|---|---|---|
@@ -10,7 +10,10 @@
 | 04 | [mo-244114](mo-244114/README.md) | Radical ideals and coordinate sections | False: the kernel of K[x,y] → K[ε]/(ε²), x,y ↦ ε is nonradical, but every coordinate section is radical. |
 | 05 | [mo-185536](mo-185536/README.md) | Exponential on self-adjoint elements | True: the continuous-functional-calculus logarithm is a left inverse of the exponential on self-adjoint elements. A nonunital extension is included. |
 | 06 | [mo-308189](mo-308189/README.md) | Polynomial rotation inequality | False: P(z)=z+2, α=1, z=−1 gives 8/3 on the left and 2 on the right; the actual unit-circle maximum is 3. |
+| 07 | [mo-281977](mo-281977/README.md) | One-sided Harnack inequality | False for a constant uniform over positive Poisson solutions. Shifted positive quadratics have Laplacian one but violate any proposed positive constant. |
 | 08 | [mo-72143](mo-72143/README.md) | Shifted matrix inverse information | False: two explicit invertible 2×2 complex matrices have the same A⁻¹v but different (A+I)⁻¹v; all four inverses are certified. |
+| 09 | [mo-258600](mo-258600/README.md) | Surjections on general linear groups | False: diag(2,1) over Z/5Z cannot lift to GL₂(Z), since its determinant is neither 1 nor −1 modulo 5. |
+| 10 | [mo-151738](mo-151738/README.md) | Finite-order block triangular matrices | False: [[1,2],[0,−1]] is diagonalizable, has square I and finite-order diagonal blocks, but has a nonzero off-diagonal entry. |
 
 ## What was checked
 

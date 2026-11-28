@@ -1,0 +1,12 @@
+{
+  "id": "mo-258600",
+  "source": "https://mathoverflow.net/questions/258600/inducing-surjections-on-gl-n",
+  "existing_statement_pr": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/14805",
+  "statement_pr_state": "open",
+  "statement_pr_merged": false,
+  "statement_pr_head": "149a9d6bfdb94157562a3d37e5dd68ce7ab7d437",
+  "statement_pr_head_repo": "dwilfand-sys/open-math-agents",
+  "target": "All unital rings, including noncommutative rings; all surjective ring homomorphisms; all n>1",
+  "fixture_changes": "Narrowed imports and rewritten documentation; glMap definition and main theorem type preserved.",
+  "verification": "passed: standalone, exact adapter, both official static gates"
+}

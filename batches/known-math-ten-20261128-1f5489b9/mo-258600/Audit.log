@@ -1,0 +1,3 @@
+/workspace/scratch/1f5489b91966/agents/09/ExactCheck.lean:28:8: warning: declaration uses `sorry`
+'OMA.disproof' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.MO258600Proof.surjective_of_section' depends on axioms: [propext, Classical.choice, Quot.sound]

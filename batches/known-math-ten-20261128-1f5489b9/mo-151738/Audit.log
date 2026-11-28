@@ -1,0 +1,3 @@
+/workspace/scratch/1f5489b91966/agents/10/ExactCheck.lean:40:8: warning: declaration uses `sorry`
+'OMA.disproof' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.MO151738Proof.involution' depends on axioms: [propext, Classical.choice, Quot.sound]

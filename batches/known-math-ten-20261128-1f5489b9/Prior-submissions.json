@@ -1,0 +1,65 @@
+{
+  "note": "Earlier GitHub submissions found during prepublication search. Listing is not a claim of current merge status.",
+  "problems": {
+    "mo-365623": [
+      {
+        "url": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/19226",
+        "title": "mo-365623"
+      }
+    ],
+    "mo-218348": [
+      {
+        "url": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/13605",
+        "title": "mo-218348"
+      }
+    ],
+    "mo-244114": [
+      {
+        "url": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/16217",
+        "title": "mo-244114"
+      },
+      {
+        "url": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/11305",
+        "title": "mo-244114"
+      }
+    ],
+    "mo-185536": [
+      {
+        "url": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/10247",
+        "title": "mo-185536"
+      }
+    ],
+    "mo-258600": [
+      {
+        "url": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/14805",
+        "title": "mo-258600"
+      }
+    ],
+    "mo-281977": [
+      {
+        "url": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/13458",
+        "title": "mo-281977"
+      }
+    ],
+    "mo-151738": [
+      {
+        "url": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/17065",
+        "title": "mo-151738"
+      }
+    ],
+    "mo-308189": [
+      {
+        "url": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/12816",
+        "title": "mo-308189"
+      },
+      {
+        "url": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/9830",
+        "title": "mo-308189"
+      },
+      {
+        "url": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/8563",
+        "title": "mo-308189"
+      }
+    ]
+  }
+}
