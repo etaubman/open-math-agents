@@ -1,0 +1,25 @@
+{
+  "id": "mo-311259",
+  "agent": 10,
+  "verified": true,
+  "theorem": "OMA.disproof",
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "files": {
+    "solution.lean": {
+      "sha256": "6fe74fb500d53f20f00ab861274483e6617799be28892712d0a0d4e495ca3984",
+      "bytes": 3292
+    },
+    "statement.lean": {
+      "sha256": "9a7692ec368a8ef72756b45b03bf56e8d6dacc849d12ebb10beff5f2aa9b5d0e",
+      "bytes": 1316
+    },
+    "proof.lean": {
+      "sha256": "6950145b54c24693b685e10093677d698ccd765f332c641a478649417e79968b",
+      "bytes": 2338
+    }
+  }
+}
