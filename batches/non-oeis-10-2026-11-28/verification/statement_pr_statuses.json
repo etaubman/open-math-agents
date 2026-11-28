@@ -1,0 +1,102 @@
+[
+  {
+    "id": "mse-2360165",
+    "number": 20342,
+    "state": "open",
+    "merged": false,
+    "url": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/20342",
+    "head": "e7d1c41ab9b3d1036c79751b6a4b8366c8d0cb39",
+    "created_at": "2026-11-28T04:52:15Z",
+    "updated_at": "2026-11-28T04:52:15Z"
+  },
+  {
+    "id": "mo-406611",
+    "number": 20518,
+    "state": "open",
+    "merged": false,
+    "url": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/20518",
+    "head": "52b447ea4825c846d53bcd946c7eb39d6907331c",
+    "created_at": "2026-11-28T05:04:56Z",
+    "updated_at": "2026-11-28T05:04:56Z"
+  },
+  {
+    "id": "mo-295663",
+    "number": 20530,
+    "state": "open",
+    "merged": false,
+    "url": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/20530",
+    "head": "3a0b626a646af0b4818e2c0bcdf872e4f4ff1618",
+    "created_at": "2026-11-28T05:05:56Z",
+    "updated_at": "2026-11-28T05:05:56Z"
+  },
+  {
+    "id": "mo-350765",
+    "number": 20542,
+    "state": "open",
+    "merged": false,
+    "url": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/20542",
+    "head": "4b908a772aa47a384c2f764cd92318d5f426355a",
+    "created_at": "2026-11-28T05:06:32Z",
+    "updated_at": "2026-11-28T05:06:32Z"
+  },
+  {
+    "id": "mo-351449",
+    "number": 20579,
+    "state": "open",
+    "merged": false,
+    "url": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/20579",
+    "head": "81d563d4768845ce054e591624363d00d6e7c08b",
+    "created_at": "2026-11-28T05:08:46Z",
+    "updated_at": "2026-11-28T05:08:46Z"
+  },
+  {
+    "id": "mo-245620",
+    "number": 20596,
+    "state": "open",
+    "merged": false,
+    "url": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/20596",
+    "head": "6499b00092ee81561e036192c68ba94712ab356e",
+    "created_at": "2026-11-28T05:10:00Z",
+    "updated_at": "2026-11-28T05:10:00Z"
+  },
+  {
+    "id": "mo-233336",
+    "number": 20624,
+    "state": "open",
+    "merged": false,
+    "url": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/20624",
+    "head": "ada11d20d8e691be511183b75a9d437ddd70f822",
+    "created_at": "2026-11-28T05:11:18Z",
+    "updated_at": "2026-11-28T05:11:18Z"
+  },
+  {
+    "id": "mo-335144",
+    "number": 20635,
+    "state": "open",
+    "merged": false,
+    "url": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/20635",
+    "head": "442282dda9c79ad7d7cb16a660d895649574f491",
+    "created_at": "2026-11-28T05:12:30Z",
+    "updated_at": "2026-11-28T05:12:30Z"
+  },
+  {
+    "id": "mo-454408",
+    "number": 20715,
+    "state": "open",
+    "merged": false,
+    "url": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/20715",
+    "head": "19ac5fa42b8173343621e1ec02501c9b0fccf5fa",
+    "created_at": "2026-11-28T05:17:54Z",
+    "updated_at": "2026-11-28T05:17:54Z"
+  },
+  {
+    "id": "mo-323234",
+    "number": 20762,
+    "state": "open",
+    "merged": false,
+    "url": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/20762",
+    "head": "6a23b5ec88d9bc2b9e77e317af31f78c4048a749",
+    "created_at": "2026-11-28T05:21:07Z",
+    "updated_at": "2026-11-28T05:21:07Z"
+  }
+]

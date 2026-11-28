@@ -1,0 +1,2 @@
+{"id": "mo-335144", "verified": true, "checks": ["standalone compilation and axiom audit", "separately compiled statement", "exact imported proof compilation and axiom audit"], "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+PASS: 1 problem developments; all audited axioms are standard.

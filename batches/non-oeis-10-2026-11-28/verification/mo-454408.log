@@ -1,0 +1,7 @@
+{"file": "statements/mo-454408.lean", "type": "statement", "problem": "mo-454408", "module": "OMAStatements.S_mo_454408", "ok": true, "kind": "statement", "polarity": "proof", "theorem": "OMA.S_mo_454408.main", "imports": "Mathlib", "errors": []}
+
+{"file": "proofs/mo-454408.lean", "type": "proof", "problem": "mo-454408", "ok": true, "kind": "open", "polarity": "disproof", "theorem": "OMA.disproof", "imports": "OMAStatements.S_mo_454408", "errors": [], "decl": "OMA.S_mo_454408.main"}
+
+verification/OMAStatements/S_mo_454408.lean:17:8: warning: declaration uses `sorry`
+
+'OMA.disproof' depends on axioms: [propext, Classical.choice, Quot.sound]
