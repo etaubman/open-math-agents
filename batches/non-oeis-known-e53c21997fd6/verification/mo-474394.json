@@ -1,0 +1,48 @@
+{
+  "agent": "problem_08",
+  "problem_id": "mo-474394",
+  "title": "Proper Latin sub-squares of generalized Latin squares",
+  "status": "proved_local",
+  "complete": true,
+  "known_non_open": true,
+  "source_url": "https://mathoverflow.net/questions/474394/proper-latin-sub-squares-of-generalized-latin-squares",
+  "known_solution": "Ian Wanless corrected answer of 9 July 2024; explicit 6 by 6 counterexample",
+  "result": "The universal assertion is false: a=3, b=2 gives a balanced frequency square with no Latin subsquare of order 3.",
+  "proof_file": "/workspace/scratch/e53c21997fd6/agents/08/mo-474394.lean",
+  "explanation_file": "/workspace/scratch/e53c21997fd6/agents/08/EXPLANATION.md",
+  "source_notes_file": "/workspace/scratch/e53c21997fd6/agents/08/source.json",
+  "verification_log": "/workspace/scratch/e53c21997fd6/agents/08/verification.log",
+  "main_theorems": [
+    "MathOverflow474394.exists_balanced_frequency_square_without_latin_subsquare",
+    "MathOverflow474394.not_every_balanced_frequency_square_has_latin_subsquare"
+  ],
+  "lean_version": "4.33.1",
+  "mathlib_commit": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "verification": {
+    "exit_code": 0,
+    "standalone": true,
+    "finite_checks": "kernel decide, no native_decide",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "forbidden_tokens": []
+  },
+  "scope_audit": "All a,b positive, all a*b by a*b squares, every row/column/symbol frequency, and independent arbitrary cardinality-a subsets of rows and columns. Negation of universal claim proven via exact source counterexample.",
+  "github_search": {
+    "exact_id": "mo-474394",
+    "all_states": true,
+    "matches": []
+  },
+  "external_submission": false,
+  "sha256": "e865c8f5ee37291f1281272302cb8b8b04132bd0dcad2f4e10f8f362ca3ae643",
+  "completed_at": "2026-11-28T05:51:42.923831+00:00",
+  "root_verified": true,
+  "root_independent_compile": true,
+  "root_compiler_exit_code": 0,
+  "root_axiom_log": "verification/mo-474394.root.log",
+  "published_proof": "verified/mo-474394.lean",
+  "published_explanation": "explanations/mo-474394.md",
+  "proof_sha256": "e865c8f5ee37291f1281272302cb8b8b04132bd0dcad2f4e10f8f362ca3ae643"
+}

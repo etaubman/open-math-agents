@@ -1,6 +1,6 @@
 {
   "target": 10,
-  "complete": 5,
+  "complete": 8,
   "status": "in_progress",
   "results": [
     {
@@ -20,7 +20,8 @@
       ],
       "sha256": "12680dbb45f72f0fcf16cdedfbaaab10e661c10f0be9a241c32e28fe819238f1",
       "upstream_accepted_in_this_batch": false,
-      "new_open_problem_claim": false
+      "new_open_problem_claim": false,
+      "agent": 1
     },
     {
       "problem_id": "mo-67775",
@@ -39,7 +40,8 @@
       ],
       "sha256": "46ff46c6e57ac478ff89fdc302595f548c6448712dcfe28cd97bbb86f75a7751",
       "upstream_accepted_in_this_batch": false,
-      "new_open_problem_claim": false
+      "new_open_problem_claim": false,
+      "agent": 2
     },
     {
       "problem_id": "mo-239951",
@@ -58,7 +60,8 @@
       ],
       "sha256": "df263f6753e152a14710009daad08e134efb8a8add69ee506f458ee6df450ed7",
       "upstream_accepted_in_this_batch": false,
-      "new_open_problem_claim": false
+      "new_open_problem_claim": false,
+      "agent": 3
     },
     {
       "problem_id": "mo-225964",
@@ -76,7 +79,8 @@
       ],
       "sha256": "2aefe66b489f47582f09050a2228dac69e6a451f75cb55923812fc919677283c",
       "upstream_accepted_in_this_batch": false,
-      "new_open_problem_claim": false
+      "new_open_problem_claim": false,
+      "agent": 4
     },
     {
       "problem_id": "mo-40121",
@@ -94,7 +98,69 @@
       ],
       "sha256": "ae6bfecd6bec14c1c74b273fa4861349307f7728cf084cb34b65e5c6f98ab68b",
       "upstream_accepted_in_this_batch": false,
+      "new_open_problem_claim": false,
+      "agent": 5
+    },
+    {
+      "agent": 6,
+      "problem_id": "mo-370909",
+      "title": "Entropy inequality on a probability space",
+      "result": "Proves the entropy bound for every real p>1, including infinite moments; derives integrability in the finite case.",
+      "source": "https://mathoverflow.net/questions/370909/an-elementary-inequality",
+      "known_answer": "Giorgio Metafune, 2020",
+      "proof_file": "verified/mo-370909.lean",
+      "explanation_file": "explanations/mo-370909.md",
+      "theorem": "MO370909.mo_370909",
+      "root_independent_compile": true,
+      "allowed_axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "sha256": "9223d2e8c774879288841267bfd4b8a62336de2f7971d95c30d4661cb83c1bed",
+      "upstream_accepted_in_this_batch": false,
+      "new_open_problem_claim": false
+    },
+    {
+      "agent": 7,
+      "problem_id": "mo-336099",
+      "title": "Entrywise Euclidean sums can destroy positive semidefiniteness",
+      "result": "Two 4×4 correlation matrices give output quadratic form 4√2−8<0.",
+      "source": "https://mathoverflow.net/questions/336099/hadamard-ell-p-sum-of-two-symmetric-positive-semidefinite-matrices-follow-up",
+      "known_answer": "fedja, 2019",
+      "proof_file": "verified/mo-336099.lean",
+      "explanation_file": "explanations/mo-336099.md",
+      "theorem": "MO336099.main",
+      "root_independent_compile": true,
+      "allowed_axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "sha256": "84a50dbc429fbfbafe3de21442cff001d02a938efcc00871680c6e4f91d10232",
+      "upstream_accepted_in_this_batch": false,
+      "new_open_problem_claim": false
+    },
+    {
+      "agent": 8,
+      "problem_id": "mo-474394",
+      "title": "Balanced frequency squares need not contain Latin subsquares",
+      "result": "A 6×6 square has each of three symbols twice per row and column but no 3×3 Latin subsquare.",
+      "source": "https://mathoverflow.net/questions/474394/proper-latin-sub-squares-of-generalized-latin-squares",
+      "known_answer": "Ian Wanless, corrected 2024",
+      "proof_file": "verified/mo-474394.lean",
+      "explanation_file": "explanations/mo-474394.md",
+      "theorem": "MathOverflow474394.not_every_balanced_frequency_square_has_latin_subsquare",
+      "root_independent_compile": true,
+      "allowed_axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "sha256": "e865c8f5ee37291f1281272302cb8b8b04132bd0dcad2f4e10f8f362ca3ae643",
+      "upstream_accepted_in_this_batch": false,
       "new_open_problem_claim": false
     }
-  ]
+  ],
+  "distinct_subagents_spawned": 10
 }

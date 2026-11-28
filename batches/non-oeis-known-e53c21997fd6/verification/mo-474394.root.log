@@ -1,0 +1,6 @@
+'MathOverflow474394.exists_balanced_frequency_square_without_latin_subsquare' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MathOverflow474394.not_every_balanced_frequency_square_has_latin_subsquare' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
