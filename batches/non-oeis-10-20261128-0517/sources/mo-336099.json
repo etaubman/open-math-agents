@@ -119,6 +119,6 @@
   "status": "Standalone and exact imported target accepted by Lean.",
   "pinned_verification_note": "Repository tools/check.sh accepted the exact imported target with only the allowed axioms.",
   "repository_checker_verified": true,
-  "upstream_statement_pr": null,
-  "upstream_status": "Statement ready for submission; no upstream acceptance claimed."
+  "upstream_statement_pr": 21342,
+  "upstream_status": "Human translation review pending; no upstream proof acceptance or credit claimed."
 }

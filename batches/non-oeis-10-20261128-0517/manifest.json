@@ -27,7 +27,7 @@
     "Quot.sound"
   ],
   "verification": "All ten complete proofs accepted by the repository checker against their exact imported statements.",
-  "upstream_status": "5 statement translations submitted for human review; no merged proof or platform credit claimed.",
+  "upstream_status": "10 statement translations submitted for human review; no merged proof or platform credit claimed.",
   "originality": "Known results and source-comment solutions are explicitly attributed. No first resolution of an open research problem is claimed.",
   "supplement": {
     "problem": "mo-345716",
@@ -217,7 +217,7 @@
       "result": "proof",
       "source_url": "https://mathoverflow.net/questions/345716/can-a-quadratic-polynomial-in-mathbbf-px-1-dots-x-d-divide-a-linea?r=31",
       "verification": "verification/mo-345716.json",
-      "statement_pr": null,
+      "statement_pr": 21333,
       "files": {
         "standalone/mo-345716.lean": {
           "sha256": "580fe475b0da6a25c44957c13abb15175abea7f1549ea17bf8d99b150ce9347e",
@@ -252,7 +252,7 @@
       "result": "proof",
       "source_url": "https://mathoverflow.net/questions/95937/copositive-matrix",
       "verification": "verification/mo-95937.json",
-      "statement_pr": null,
+      "statement_pr": 21335,
       "files": {
         "standalone/mo-95937.lean": {
           "sha256": "362e807f8e40803eb3f889c87e7f31d22ad6a5eb7562f0da53b741e31e18c3d7",
@@ -287,7 +287,7 @@
       "result": "disproof",
       "source_url": "https://mathoverflow.net/questions/397958/structure-of-certain-arithmetic-sets",
       "verification": "verification/mo-397958.json",
-      "statement_pr": null,
+      "statement_pr": 21337,
       "files": {
         "standalone/mo-397958.lean": {
           "sha256": "cc8f89706c9fa6941faf0713a640eb37c12857583491ff3deab04109c61d574d",
@@ -322,7 +322,7 @@
       "result": "disproof",
       "source_url": "https://mathoverflow.net/questions/336099/hadamard-ell-p-sum-of-two-symmetric-positive-semidefinite-matrices-follow-up",
       "verification": "verification/mo-336099.json",
-      "statement_pr": null,
+      "statement_pr": 21342,
       "files": {
         "standalone/mo-336099.lean": {
           "sha256": "8ae58baad971d417c23497a7bfe6f18cb5141e6dd8d55ce38edec63c689387ec",
@@ -357,7 +357,7 @@
       "result": "proof",
       "source_url": "https://mathoverflow.net/questions/254890/is-the-following-inequality-true-for-the-norm-of-moore-penrose-pseudoinverses",
       "verification": "verification/mo-254890.json",
-      "statement_pr": null,
+      "statement_pr": 21346,
       "files": {
         "standalone/mo-254890.lean": {
           "sha256": "ce4bbcf1a2e24efb142a51f7f55454b37cfceb0494de1d3b7fa1bc6a077a66f7",
