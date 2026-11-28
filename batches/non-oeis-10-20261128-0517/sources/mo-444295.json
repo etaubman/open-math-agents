@@ -1,0 +1,154 @@
+{
+  "problem_id": "mo-444295",
+  "title": "Maximal minors of tensor product",
+  "source_url": "https://mathoverflow.net/questions/444295/maximal-minors-of-tensor-product",
+  "source_author": "Ben",
+  "source_license": "CC BY-SA 4.0",
+  "outcome": "disproof",
+  "complete": true,
+  "verification_status": "Standalone and exact imported-target Lean audits passed; both report only standard axioms. Statement and proof static lint passed.",
+  "counterexample": {
+    "r": 3,
+    "n": 6,
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        -1,
+        -1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0,
+        -1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1,
+        1
+      ]
+    ],
+    "tensor_minor_columns_zero_based": [
+      2,
+      3,
+      6,
+      11,
+      13,
+      19,
+      24,
+      34,
+      35
+    ],
+    "tensor_minor_determinant": 2
+  },
+  "scope": "Refutes the complete universal conjecture for all r<=n and all integer r-by-n matrices satisfying the maximal-minor condition.",
+  "source_fidelity": "Uses the corrected r-by-r and r-squared-by-r-squared minor sizes in the April10 edit. The source comments retract a different-size proposed counterexample; that retracted example is not used.",
+  "novelty": "No first-discovery claim; no accepted answer or valid counterexample was visible in the fetched source.",
+  "excluded_supplemental": "mo-110025 was rejected because author comments clarify that signed coordinate permutations were also intended to be excluded.",
+  "solver": "solver_05",
+  "lefttosolve_url": "https://lefttosolve.com/p/mo-444295",
+  "summary": "A reduced signed K4 incidence matrix has every maximal 3-by-3 minor in {0,1,-1}, but its tensor square has a maximal 9-by-9 minor with determinant 2.",
+  "mathematical_status": "Explicit counterexample with independent Lean formalization; no first-discovery claim.",
+  "proof_outline": [
+    "Use the displayed 3-by-6 integer matrix and verify the standard 3-by-3 determinant formula for every ordered column triple.",
+    "Select nine distinct tensor-product columns using an explicit Fin 9 embedding into Fin 36.",
+    "Prove entrywise equality of the selected Kronecker-product minor and the displayed 9-by-9 matrix.",
+    "Compute its determinant as 2 by sparse Laplace expansions reducing to two explicit 3-by-3 determinants.",
+    "Apply the proposed universal implication to this matrix to obtain the impossible assertion that 2 belongs to {0,1,-1}."
+  ],
+  "lean_version": "4.33.1",
+  "standalone_theorem": "OMA.disproof",
+  "exact_theorem": "OMA.disproof",
+  "exact_target": "\u00ac (type_of% @OMA.S_mo_444295.main)",
+  "statement_namespace": "OMA.S_mo_444295",
+  "statement_theorem": "OMA.S_mo_444295.main",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "standalone_compile_exit": 0,
+  "statement_compile_exit": 0,
+  "exact_target_compile_exit": 0,
+  "statement_static_lint": true,
+  "proof_static_lint": true,
+  "external_submission": "Parent handles statement review, publication, lease management, and durable saving. No external submission created by solver.",
+  "files": {
+    "standalone.lean": {
+      "path": "/workspace/scratch/cd904a4bde0f/agents/05/standalone.lean",
+      "sha256": "05d098749b7ee23f2a9a0f2b916ba6aead25821bfbf774c0057a6e6aad282297"
+    },
+    "statement.lean": {
+      "path": "/workspace/scratch/cd904a4bde0f/agents/05/statement.lean",
+      "sha256": "86344ad29231147d87585fc64b41c4fa941255ef202610a91f997055e95a6f7f"
+    },
+    "proof.lean": {
+      "path": "/workspace/scratch/cd904a4bde0f/agents/05/proof.lean",
+      "sha256": "6678885a4bdc37cb0d5c1c93ec1b836f297d123311cfd64993d7bc1318fd99fb"
+    },
+    "StandaloneAudit.lean": {
+      "path": "/workspace/scratch/cd904a4bde0f/agents/05/StandaloneAudit.lean",
+      "sha256": "aea12613f6800f2df28311cc10496f243b8e451d84aff994e9e144241dcd9752"
+    },
+    "Audit.lean": {
+      "path": "/workspace/scratch/cd904a4bde0f/agents/05/Audit.lean",
+      "sha256": "38dedb4180e1a5018361de9318e3195c2190031ce08f1d629efcb728163b8c4a"
+    },
+    "audit.log": {
+      "path": "/workspace/scratch/cd904a4bde0f/agents/05/audit.log",
+      "sha256": "d434de80edcbc69a5d9ba36b38a14036098be32191d9ff76e55486cbf36ea679"
+    },
+    "exact_audit.log": {
+      "path": "/workspace/scratch/cd904a4bde0f/agents/05/exact_audit.log",
+      "sha256": "fadebe87f7e32ea2f96da941a3b2baf26cbbd24a8c81aa64bf138b06e4aea9fc"
+    },
+    "statement_compile.log": {
+      "path": "/workspace/scratch/cd904a4bde0f/agents/05/statement_compile.log",
+      "sha256": "9fcbf7eeaba24e816eaa4b20e99ebd61cfbf896c629f5ea9d7e674d917caa8da"
+    },
+    "Explanation.md": {
+      "path": "/workspace/scratch/cd904a4bde0f/agents/05/Explanation.md",
+      "sha256": "473b241b5fcfc4ead68c57232f02b00b6643d08d2c2fa09bc49dc317686e6a00"
+    },
+    "independent_checks.json": {
+      "path": "/workspace/scratch/cd904a4bde0f/agents/05/independent_checks.json",
+      "sha256": "8da920ca4038639e82e6cfca33368c32dc5e316f85db26dd29df1793025aa601"
+    },
+    "444295_question.json": {
+      "path": "/workspace/scratch/cd904a4bde0f/agents/05/444295_question.json",
+      "sha256": "eee52912deab0ab03d85bdaef941a739ee405852bd4f226627bd6dd9ac630c2b"
+    },
+    "444295_comments.json": {
+      "path": "/workspace/scratch/cd904a4bde0f/agents/05/444295_comments.json",
+      "sha256": "51ef77499e20fcaee9bfff11ce3c4021c542c519e92bb934358eff7ac2fdb9f9"
+    },
+    "444295_answers.json": {
+      "path": "/workspace/scratch/cd904a4bde0f/agents/05/444295_answers.json",
+      "sha256": "89bbb641481d61fa1433b73c6983499af3ec615e71d1dc4a2c0e01d2d260eed7"
+    }
+  },
+  "repository_checker_verified": true,
+  "repository_verdict": {
+    "file": "proofs/mo-444295.lean",
+    "type": "proof",
+    "problem": "mo-444295",
+    "ok": true,
+    "kind": "open",
+    "polarity": "disproof",
+    "theorem": "OMA.disproof",
+    "imports": "OMAStatements.S_mo_444295",
+    "errors": [],
+    "decl": "OMA.S_mo_444295.main",
+    "verdict": "accepted",
+    "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+    "log": "'OMA.disproof' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  }
+}
