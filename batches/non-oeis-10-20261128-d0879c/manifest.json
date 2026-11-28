@@ -1,0 +1,448 @@
+{
+  "batch": "non-oeis-10-20261128-d0879c",
+  "date": "2026-11-28",
+  "requested_agents": 10,
+  "distinct_agents_launched": 10,
+  "concurrent_subagent_limit": 3,
+  "total_results": 10,
+  "kernel_verified_results": 10,
+  "upstream_accepted_solutions": 0,
+  "lean_version": "4.33.1",
+  "lean_commit": "819816b2e0a3bf405af45ae5c7af2491d8f5bee6",
+  "mathlib_commit": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "formal_conjectures_commit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "source_proofs_commit": "43c63079bf0e28605387f2567e82bd9d46a7dd49",
+  "branch": "maths/non-oeis-10-20261128-d0879c",
+  "results": [
+    {
+      "agent": 1,
+      "id": "mo-490476",
+      "title": "Precomposition duality",
+      "source": "https://mathoverflow.net/questions/490476",
+      "author": "grge",
+      "source_date": "2025-04-04",
+      "source_license": "CC BY-SA 4.0",
+      "conclusion": "Proved both injectivity/surjectivity dualities for nontrivial codomains, classified degenerate codomains, and explained the image/fiber factorization.",
+      "scope": "The corrected dualities require at least two codomain elements; the original unrestricted formulation is false.",
+      "verification": {
+        "id": "mo-490476",
+        "agent": 1,
+        "verified": true,
+        "theorem": "OMA.solution",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "files": {
+          "solution.lean": {
+            "sha256": "c8f44f5f23bad466c4bdad9915577ad9e37de6b5d47d03d52e1594836478fa02",
+            "bytes": 5245
+          },
+          "statement.lean": {
+            "sha256": "36f3c325c77fca53b40065e2b4e56660217f541b95f61faaf6ff3e223bf76dc3",
+            "bytes": 1252
+          },
+          "proof.lean": {
+            "sha256": "073ca0856feda5bf3f4bddc1286088d67afaa781335364d4e037a001b2e120a9",
+            "bytes": 613
+          }
+        }
+      },
+      "statement_pr": {
+        "number": 20970,
+        "url": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/20970",
+        "state": "open",
+        "merged": false,
+        "changed_files": 1
+      }
+    },
+    {
+      "agent": 2,
+      "id": "mo-202502",
+      "title": "MGF order versus stochastic tail order",
+      "source": "https://mathoverflow.net/questions/202502",
+      "author": "axk",
+      "source_date": "2015-04-10",
+      "source_license": "CC BY-SA 3.0",
+      "conclusion": "Constructed bounded nonnegative random variables with ordered MGFs for every real argument and crossing upper tails.",
+      "scope": "This refutes first-order stochastic dominance at common thresholds; it does not exclude every possible alternative tail bound.",
+      "verification": {
+        "id": "mo-202502",
+        "agent": 2,
+        "verified": true,
+        "theorem": "OMA.disproof",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "files": {
+          "solution.lean": {
+            "sha256": "abf82bcae00593c3167e43f0247fca886d10f7c8f112caa8c48b352da1d1b313",
+            "bytes": 3671
+          },
+          "statement.lean": {
+            "sha256": "52ff51322e19c00f75e5fdb57f88b7dd033dcb1153d94c1daf0f992a6cb2da7d",
+            "bytes": 867
+          },
+          "proof.lean": {
+            "sha256": "7228d109610b5183e89cc9950a1a2bccf6143a61baacc3af1a3e7e23becfe6c4",
+            "bytes": 3803
+          }
+        }
+      },
+      "statement_pr": {
+        "number": 20879,
+        "url": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/20879",
+        "state": "open",
+        "merged": false,
+        "changed_files": 1
+      }
+    },
+    {
+      "agent": 3,
+      "id": "mo-436630",
+      "title": "Canonical modular square roots",
+      "source": "https://mathoverflow.net/questions/436630",
+      "author": "joro",
+      "source_date": "2022-12-15",
+      "source_license": "CC BY-SA 4.0",
+      "conclusion": "Proved all three modular-root identities for primes congruent to 3 modulo 4 and characterized the unique quadratic-residue square root.",
+      "scope": "Answers Q1. The separate Q2 about improving a discrete-logarithm attack is not solved.",
+      "verification": {
+        "id": "mo-436630",
+        "agent": 3,
+        "verified": true,
+        "theorem": "OMA.solution",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "files": {
+          "solution.lean": {
+            "sha256": "0826759bed60ecbb9d0538064d58dd124e78c613916f9234184e74ae54d28ced",
+            "bytes": 3638
+          },
+          "statement.lean": {
+            "sha256": "69afd3a7edbe6c0e55e197456a679629708dc7440101a41cfffa6bc3c9acc99a",
+            "bytes": 1034
+          },
+          "proof.lean": {
+            "sha256": "617276ceade0081343e248107a136a2defc8738123efd4269df4ea3048fcf7cb",
+            "bytes": 3869
+          }
+        }
+      },
+      "statement_pr": {
+        "number": 20883,
+        "url": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/20883",
+        "state": "open",
+        "merged": false,
+        "changed_files": 1
+      }
+    },
+    {
+      "agent": 4,
+      "id": "mo-130917",
+      "title": "Real-power difference inequality",
+      "source": "https://mathoverflow.net/questions/130917",
+      "author": "Craig",
+      "source_date": "2013-05-17",
+      "source_license": "CC BY-SA 3.0",
+      "conclusion": "Proved the exact global difference estimate for every real p>1 and all real x,y, with one constant depending only on p.",
+      "scope": "Full stated inequality, with the additional valid conclusion that the constant can be nonnegative.",
+      "verification": {
+        "id": "mo-130917",
+        "agent": 4,
+        "verified": true,
+        "theorem": "OMA.solution",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "files": {
+          "solution.lean": {
+            "sha256": "0f77dd8e0f48ab356dc76a5faa4a58404d795e776f76ade51eacbb94ffb2ce99",
+            "bytes": 6634
+          },
+          "statement.lean": {
+            "sha256": "adfd70f39d5b7ddd2808d746b9cb6e17a7e6b2c016ab005f68b96cc0c5c12944",
+            "bytes": 661
+          },
+          "proof.lean": {
+            "sha256": "9c5a8f997ba5e0d453932a9e457cd37ecf0bfbf789ed0df777a8fac3246be8a5",
+            "bytes": 6808
+          }
+        }
+      },
+      "statement_pr": {
+        "number": 21152,
+        "url": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/21152",
+        "state": "open",
+        "merged": false,
+        "changed_files": 1
+      }
+    },
+    {
+      "agent": 5,
+      "id": "mo-430974",
+      "title": "Sharp minimum eigenvalue bound",
+      "source": "https://mathoverflow.net/questions/430974",
+      "author": "getraparth",
+      "source_date": "2022-09-22",
+      "source_license": "CC BY-SA 4.0",
+      "conclusion": "Proved the sharp bound max(0,1-(n-1)epsilon), including admissible matrices attaining equality for every parameter choice.",
+      "scope": "The statement retains 0<=epsilon<=1/sqrt(2); the standalone proof covers every epsilon>=0 and n>=1.",
+      "verification": {
+        "id": "mo-430974",
+        "agent": 5,
+        "verified": true,
+        "theorem": "OMA.solution",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "files": {
+          "solution.lean": {
+            "sha256": "f7b92dc048da88c79ebc88e4f48546e918ce38d6055ef5f896cd01e45a1413a8",
+            "bytes": 6840
+          },
+          "statement.lean": {
+            "sha256": "04c49ffebb4cdf5b870eb9efc858f3e63e5b61a7bab9d9146f406f6508038f7c",
+            "bytes": 1253
+          },
+          "proof.lean": {
+            "sha256": "6bc2bad097e09a7354031fa1599ab0998af530e1e194c0a51917118ebf8b6550",
+            "bytes": 7055
+          }
+        }
+      },
+      "statement_pr": {
+        "number": 21158,
+        "url": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/21158",
+        "state": "open",
+        "merged": false,
+        "changed_files": 1
+      }
+    },
+    {
+      "agent": 6,
+      "id": "mo-67775",
+      "title": "Quadratic general-position conjecture",
+      "source": "https://mathoverflow.net/questions/67775",
+      "author": "vanvu",
+      "source_date": "2011-06-14",
+      "source_license": "CC BY-SA 3.0",
+      "conclusion": "Refuted the explicit conjecture using six moment-curve vectors whose every triple is independent but whose quadratic images are dependent.",
+      "scope": "Refutes the displayed general-position implication; does not classify all sufficient conditions or all higher-dimensional interpolation configurations.",
+      "verification": {
+        "id": "mo-67775",
+        "agent": 6,
+        "verified": true,
+        "theorem": "OMA.disproof",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "files": {
+          "solution.lean": {
+            "sha256": "3905e987f28a83fa0f43443635d2809dca637432aa010abf3212e6c6753873a5",
+            "bytes": 3253
+          },
+          "statement.lean": {
+            "sha256": "afa88affdb71294e680a184b8c3fdc9d2ac903f77ab3c7fed41c036de6cf24de",
+            "bytes": 1304
+          },
+          "proof.lean": {
+            "sha256": "7d75139e523e6345b8184b80ff5922d8998e5aeecbe10d0158812d278cb1c610",
+            "bytes": 3376
+          }
+        }
+      },
+      "statement_pr": {
+        "number": 21164,
+        "url": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/21164",
+        "state": "open",
+        "merged": false,
+        "changed_files": 1
+      }
+    },
+    {
+      "agent": 7,
+      "id": "mo-374711",
+      "title": "Square-root quadratic matrix equation",
+      "source": "https://mathoverflow.net/questions/374711",
+      "author": "Alison",
+      "source_date": "2020-10-23",
+      "source_license": "CC BY-SA 4.0",
+      "conclusion": "Parameterized every solution for arbitrary real symmetric positive definite A,B, including zero and a unique nonzero point on each ray.",
+      "scope": "Full solution; automatically covers the source special case A=f(B).",
+      "verification": {
+        "id": "mo-374711",
+        "agent": 7,
+        "verified": true,
+        "theorem": "OMA.solution",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "files": {
+          "solution.lean": {
+            "sha256": "5d066c4bbca8b3088ea313a6dddeb7735c67079196f20cdd496c3908f638fa29",
+            "bytes": 3608
+          },
+          "statement.lean": {
+            "sha256": "1b7ef2f3bab6f0aae9933ece390af810763faa2e21f7dffe26fcafc71e6802f1",
+            "bytes": 1018
+          },
+          "proof.lean": {
+            "sha256": "a37ff257bb902be861075267715f190bccd9a2f65f232da389d3de3be6d7bdac",
+            "bytes": 3815
+          }
+        }
+      },
+      "statement_pr": {
+        "number": 21171,
+        "url": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/21171",
+        "state": "open",
+        "merged": false,
+        "changed_files": 1
+      }
+    },
+    {
+      "agent": 8,
+      "id": "mo-256729",
+      "title": "Nonnegative integer linear feasibility",
+      "source": "https://mathoverflow.net/questions/256729",
+      "author": "Ladar",
+      "source_date": "2016-12-08",
+      "source_license": "CC BY-SA 3.0",
+      "conclusion": "Proved that searching the finite box 0<=x_j<=sum_i b_i decides Ax=b, and verified an executable Boolean decision procedure.",
+      "scope": "All dimensions and zero-column cases are included. No efficiency claim; the box has (sum_i b_i+1)^n candidates.",
+      "verification": {
+        "id": "mo-256729",
+        "agent": 8,
+        "verified": true,
+        "theorem": "OMA.solution",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "files": {
+          "solution.lean": {
+            "sha256": "0cb34d78fb1b8b02da23e844ee29a7b6f08e9380244efb8f22d1d98934ba1d7f",
+            "bytes": 2502
+          },
+          "statement.lean": {
+            "sha256": "3095ba54808fdfc52713bb2a897def6ba802817a20bbb14e704bf06fb1df0b1b",
+            "bytes": 1006
+          },
+          "proof.lean": {
+            "sha256": "4d3e966c2dc5020ec7b3d0b38619b48a1f95b22cd27fb71775cf07d8d62207bf",
+            "bytes": 1758
+          }
+        }
+      },
+      "statement_pr": {
+        "number": 21203,
+        "url": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/21203",
+        "state": "open",
+        "merged": false,
+        "changed_files": 1
+      }
+    },
+    {
+      "agent": 9,
+      "id": "mo-258111",
+      "title": "Trace obstruction for a matrix equation",
+      "source": "https://mathoverflow.net/questions/258111",
+      "author": "Joppi",
+      "source_date": "2016-12-27",
+      "source_license": "CC BY-SA 3.0",
+      "conclusion": "Proved that XA-AX+N^T X N+Q=0 with Q positive definite has no positive semidefinite solution in positive dimension.",
+      "scope": "Full positive-dimensional existence/uniqueness answer; the standalone proof also treats the empty-matrix boundary.",
+      "verification": {
+        "id": "mo-258111",
+        "agent": 9,
+        "verified": true,
+        "theorem": "OMA.solution",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "files": {
+          "solution.lean": {
+            "sha256": "e61f7464904fa6534c1326cd48c688fc75e710304233f329975ada301c8f4452",
+            "bytes": 2475
+          },
+          "statement.lean": {
+            "sha256": "5f00e3f0aada795eef79bacfa2c643a36a7d45428c2707b52c93cef4e1a4aba6",
+            "bytes": 727
+          },
+          "proof.lean": {
+            "sha256": "7f4c1700a9acbd0273726b3d4bdb795ca0c3c8af3a6a5adb439eda0db1d3954f",
+            "bytes": 2192
+          }
+        }
+      },
+      "statement_pr": {
+        "number": 21208,
+        "url": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/21208",
+        "state": "open",
+        "merged": false,
+        "changed_files": 1
+      }
+    },
+    {
+      "agent": 10,
+      "id": "mo-311259",
+      "title": "Defective eigenvalue in a block matrix",
+      "source": "https://mathoverflow.net/questions/311259",
+      "author": "UserName",
+      "source_date": "2018-09-23",
+      "source_license": "CC BY-SA 4.0",
+      "conclusion": "Exhibited a nontrivial Jordan chain at -2 for the exact displayed family with d=3 and a=4, disproving absence of defective eigenvalues.",
+      "scope": "Refutes the primary claim; does not give a general characteristic-polynomial formula or general eigenvalue bounds.",
+      "verification": {
+        "id": "mo-311259",
+        "agent": 10,
+        "verified": true,
+        "theorem": "OMA.disproof",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "files": {
+          "solution.lean": {
+            "sha256": "6fe74fb500d53f20f00ab861274483e6617799be28892712d0a0d4e495ca3984",
+            "bytes": 3292
+          },
+          "statement.lean": {
+            "sha256": "9a7692ec368a8ef72756b45b03bf56e8d6dacc849d12ebb10beff5f2aa9b5d0e",
+            "bytes": 1316
+          },
+          "proof.lean": {
+            "sha256": "6950145b54c24693b685e10093677d698ccd765f332c641a478649417e79968b",
+            "bytes": 2338
+          }
+        }
+      },
+      "statement_pr": {
+        "number": 21210,
+        "url": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/21210",
+        "state": "open",
+        "merged": false,
+        "changed_files": 1
+      }
+    }
+  ]
+}
