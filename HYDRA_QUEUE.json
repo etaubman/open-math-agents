@@ -66,6 +66,12 @@
       "proof_commit": "ad6b950d03597b3784186d73fb647ababe431b61",
       "statement_commit": "f27ba1d853cb1ebf9e8e922162f47d7251c8487b",
       "result": "Derived the quartic count, generating function and recurrence by recursively scanning adjacent repeats of four letters."
+    },
+    {
+      "id": "A269641",
+      "proof_commit": "b1b43fa2cd0b697c95d794044cd0d9b3f8a3cfa4",
+      "statement_commit": "cd837657e58f0b3df955ecfd0ab2296dc31cf753",
+      "result": "Counts four-letter words whose second repeated value rises by two or falls by one, and proves the quartic, recurrence and rational generating function."
     }
   ]
 }
