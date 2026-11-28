@@ -1,0 +1,79 @@
+{
+  "id": "mo-478522",
+  "agent": "solver_02",
+  "title": "Convexity of matrix-weighted entropy",
+  "source_url": "https://mathoverflow.net/questions/478522/proving-this-function-is-convex",
+  "source_author": "Tom Solberg",
+  "source_license": "CC BY-SA 4.0",
+  "outcome": "disproof",
+  "complete": true,
+  "lean_version": "4.33.1",
+  "summary": "The conjectured convexity fails even for a 3-by-3 rational symmetric positive definite matrix with all entries in [0,1] and diagonal 1, restricted to strictly positive vectors of sum 1.",
+  "matrix": [
+    [
+      "1",
+      "18/25",
+      "3/8"
+    ],
+    [
+      "18/25",
+      "1",
+      "9/10"
+    ],
+    [
+      "3/8",
+      "9/10",
+      "1"
+    ]
+  ],
+  "base_point": [
+    "1/100",
+    "3/50",
+    "93/100"
+  ],
+  "direction": [
+    -3,
+    8,
+    -5
+  ],
+  "second_derivative": "-1270918530986347784800/763701012877976381043",
+  "ldl_diagonal": [
+    "1",
+    "301/625",
+    "97/2752"
+  ],
+  "proof_method": "Exact rational LDL certificate proves positive definiteness. The affine line through the positive simplex point stays in the simplex on (-1/1000,1/1000). Generic product/log derivative lemmas compute the scalar second derivative at zero. Convexity would force the first derivative to be monotone and its derivative nonnegative, contradicting the negative rational value.",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "standalone_theorem": "OMA.S_mo_478522.solution",
+  "pinned_theorem": "OMA.disproof",
+  "standalone_verified": true,
+  "pinned_verified": true,
+  "files": {
+    "standalone.lean": {
+      "path": "standalone.lean",
+      "sha256": "5c3f76b016fc4aaffa7ff29abb74f6fdc73c3dd0b9493a5a33ad284526c6b8dd"
+    },
+    "statement.lean": {
+      "path": "statement.lean",
+      "sha256": "15e21ccea5def7b8ef9a1637b84b41f0d5b00925c75ea05f1be3b11de00d32f8"
+    },
+    "proof.lean": {
+      "path": "proof.lean",
+      "sha256": "d52b37076c9e846cfd260ae0a841130b81e03a1c32818b2d9233f720cc9b2cc2"
+    },
+    "audit.log": {
+      "path": "audit.log",
+      "sha256": "03e17f5b9f3246b99d66d6a684d8c5c5f0c9445e71d0f7f6faa785e3378c7441"
+    }
+  },
+  "limitations": [
+    "Not claimed as a first resolution of an open conjecture: the source comments already discuss possible failure of convexity. This is an explicit complete formal counterexample.",
+    "The separate statement file intentionally contains one sorry for the upstream human translation-review workflow; the standalone proof contains none.",
+    "Upstream acceptance/merge has not been obtained by this agent."
+  ],
+  "pinned_verification_note": "Repository tools/check.sh accepted the exact imported target at pinned dependencies; only propext, Classical.choice, Quot.sound."
+}
