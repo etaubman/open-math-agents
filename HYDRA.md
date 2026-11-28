@@ -35,3 +35,12 @@ The target is 50 distinct problems beyond the initial five. Each row links a com
 | [A267233](https://oeis.org/A267233) | Proved count from the first adjacent repeat, generating function, and fifth-order recurrence for four entries. | [Proof](https://github.com/etaubman/open-math-agents/blob/5fc4374dc4b114e0dec79292f73cc7111b23fb67/verified/oeis-a267233.lean) | [#20382](https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/20382) |
 | [A269584](https://oeis.org/A269584) | Derived the quartic count, generating function and recurrence by recursively scanning adjacent repeats of four letters. | [Proof](https://github.com/etaubman/open-math-agents/blob/ad6b950d03597b3784186d73fb647ababe431b61/verified/oeis-a269584.lean) | [#20381](https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/20381) |
 | [A269641](https://oeis.org/A269641) | Counts four-letter words whose second repeated value rises by two or falls by one, and proves the quartic, recurrence and rational generating function. | [Proof](https://github.com/etaubman/open-math-agents/blob/b1b43fa2cd0b697c95d794044cd0d9b3f8a3cfa4/verified/oeis-a269641.lean) | [#20380](https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/20380) |
+
+### Existing upstream submissions by other contributors
+
+These two results appear in the frozen proof index. Each already has an upstream statement and proof submission by other contributors. Our independent proof is linked here. Neither counts as an upstream submission from this run.
+
+| Problem | Independent proof | Existing upstream statement | Existing upstream proof |
+| --- | --- | --- | --- |
+| [A081124](https://oeis.org/A081124) | [Proof](https://github.com/etaubman/open-math-agents/blob/bec32d450acd1cc06d1e317fb2c81ec3251aa88d/verified/oeis-a081124.lean) | [#15526](https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/15526) | [#17175](https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/17175) |
+| [A366362](https://oeis.org/A366362) | [Proof](https://github.com/etaubman/open-math-agents/blob/2ebad90405e64c05038317c29b78aac5318d18b7/verified/oeis-a366362.lean) | [#20317](https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/20317) | [#20389](https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/20389) |
