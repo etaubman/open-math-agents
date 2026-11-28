@@ -7,5 +7,19 @@
     "Quot.sound",
     "propext"
   ],
-  "log": "/workspace/scratch/7b40a256dae3/verification/logs/mo-295663.log"
+  "log": "verification/mo-295663.log",
+  "files": {
+    "statements": {
+      "path": "statements/mo-295663.lean",
+      "sha256": "669dbde462cc3cc13ced73273cd33f7e36f1c6b89327f38a652117c25ae3f4f8"
+    },
+    "proofs": {
+      "path": "proofs/mo-295663.lean",
+      "sha256": "f66b0bf54fed56bf21641fd8aa28bd25b2e89deaf790b1350f842fa728fb8b00"
+    },
+    "solutions": {
+      "path": "solutions/mo-295663.lean",
+      "sha256": "0875b425b908fe163ad7de6963a96ca76e5aa89931c26c85d19f57029220dbe4"
+    }
+  }
 }

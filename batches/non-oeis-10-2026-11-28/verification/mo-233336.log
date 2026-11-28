@@ -1,0 +1,10 @@
+{"file": "statements/mo-233336.lean", "type": "statement", "problem": "mo-233336", "module": "OMAStatements.S_mo_233336", "ok": true, "kind": "statement", "polarity": "proof", "theorem": "OMA.S_mo_233336.main", "imports": "Mathlib", "errors": []}
+
+{"file": "proofs/mo-233336.lean", "type": "proof", "problem": "mo-233336", "ok": true, "kind": "open", "polarity": "disproof", "theorem": "OMA.disproof", "imports": "OMAStatements.S_mo_233336", "errors": [], "decl": "OMA.S_mo_233336.main"}
+
+verification/OMAStatements/S_mo_233336.lean:21:8: warning: declaration uses `sorry`
+
+verification/Audit_S_mo_233336.lean:63:28: warning: Try `simp at hh` instead of `simpa using hh`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+'OMA.disproof' depends on axioms: [propext, Classical.choice, Quot.sound]

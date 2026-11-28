@@ -1,0 +1,7 @@
+{"file": "statements/mo-88509.lean", "type": "statement", "problem": "mo-88509", "module": "OMAStatements.S_mo_88509", "ok": true, "kind": "statement", "polarity": "proof", "theorem": "OMA.S_mo_88509.main", "imports": "Mathlib", "errors": []}
+
+{"file": "proofs/mo-88509.lean", "type": "proof", "problem": "mo-88509", "ok": true, "kind": "open", "polarity": "proof", "theorem": "OMA.solution", "imports": "OMAStatements.S_mo_88509", "errors": [], "decl": "OMA.S_mo_88509.main"}
+
+verification/OMAStatements/S_mo_88509.lean:17:8: warning: declaration uses `sorry`
+
+'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]

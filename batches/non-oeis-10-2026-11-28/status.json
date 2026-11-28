@@ -5,7 +5,31 @@
     "title": "A strict Hoeffding-style probability claim",
     "verified_by_root": true,
     "source": "https://mathoverflow.net/questions/245620",
-    "upstream_statement_pr": null
+    "upstream_statement_pr": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/20596",
+    "theorem": "OMA.disproof",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "role": "primary",
+    "files": {
+      "statements": {
+        "path": "statements/mo-245620.lean",
+        "sha256": "ac22cc18ebf3d8887cc9b435aeae73e174d719838245c3c43625358bd2304647"
+      },
+      "proofs": {
+        "path": "proofs/mo-245620.lean",
+        "sha256": "af660fccaaa48eb27e4c105826fc30e8afb4ee9a918620ea6d61bcd128d7a2e1"
+      },
+      "solutions": {
+        "path": "solutions/mo-245620.lean",
+        "sha256": "d59f8d2d863daedd58bb327cf0923192f35f7a32b6c5275e4691082222da74a6"
+      }
+    },
+    "submission_status": "statement submitted for human translation review; complete proof preserved here",
+    "submitted_by_this_run": true,
+    "accepted_proof_from_this_run": false
   },
   {
     "id": "mse-2360165",
@@ -13,7 +37,31 @@
     "title": "Euler totient tail limit inferior",
     "verified_by_root": true,
     "source": "https://math.stackexchange.com/questions/2360165",
-    "upstream_statement_pr": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/20342"
+    "upstream_statement_pr": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/20342",
+    "theorem": "OMA.solution",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "role": "primary",
+    "files": {
+      "statements": {
+        "path": "statements/mse-2360165.lean",
+        "sha256": "741293acdc3c6f2a0500f570207a29c00e653cc9aa003d344170e87703ef93fc"
+      },
+      "proofs": {
+        "path": "proofs/mse-2360165.lean",
+        "sha256": "0f286bf5dcae0afb5dae27754d70122a079739d73382c69d6e7f29648f96ebf5"
+      },
+      "solutions": {
+        "path": "solutions/mse-2360165.lean",
+        "sha256": "1165fd4bb8762a7ad158d983a56a475cada8cb8b15327a26bd4b30d519a969b4"
+      }
+    },
+    "submission_status": "statement submitted for human translation review; complete proof preserved here",
+    "submitted_by_this_run": true,
+    "accepted_proof_from_this_run": false
   },
   {
     "id": "mo-295663",
@@ -21,7 +69,31 @@
     "title": "Integer matrices with prescribed row and column sums",
     "verified_by_root": true,
     "source": "https://mathoverflow.net/questions/295663",
-    "upstream_statement_pr": null
+    "upstream_statement_pr": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/20530",
+    "theorem": "OMA.solution",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "role": "primary",
+    "files": {
+      "statements": {
+        "path": "statements/mo-295663.lean",
+        "sha256": "669dbde462cc3cc13ced73273cd33f7e36f1c6b89327f38a652117c25ae3f4f8"
+      },
+      "proofs": {
+        "path": "proofs/mo-295663.lean",
+        "sha256": "f66b0bf54fed56bf21641fd8aa28bd25b2e89deaf790b1350f842fa728fb8b00"
+      },
+      "solutions": {
+        "path": "solutions/mo-295663.lean",
+        "sha256": "0875b425b908fe163ad7de6963a96ca76e5aa89931c26c85d19f57029220dbe4"
+      }
+    },
+    "submission_status": "statement submitted for human translation review; complete proof preserved here",
+    "submitted_by_this_run": true,
+    "accepted_proof_from_this_run": false
   },
   {
     "id": "mo-406611",
@@ -29,54 +101,223 @@
     "title": "Inverse-Hadamard identity does not force acyclicity",
     "verified_by_root": true,
     "source": "https://mathoverflow.net/questions/406611",
-    "upstream_statement_pr": null
+    "upstream_statement_pr": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/20518",
+    "theorem": "OMA.disproof",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "role": "primary",
+    "files": {
+      "statements": {
+        "path": "statements/mo-406611.lean",
+        "sha256": "829af3ca6b9c2ee576e073ef96ac0091830f6fe391f5e23cef174096c235b3e1"
+      },
+      "proofs": {
+        "path": "proofs/mo-406611.lean",
+        "sha256": "cc7b8a6a9a1b6ceaf16a2b36796a37f460430f4dd749db0fd6801990425260f1"
+      },
+      "solutions": {
+        "path": "solutions/mo-406611.lean",
+        "sha256": "ee0d7494abea51ebb480ed4bb12fc2459b678ebb1845b78a1ea38c675dc73483"
+      }
+    },
+    "submission_status": "statement submitted for human translation review; complete proof preserved here",
+    "submitted_by_this_run": true,
+    "accepted_proof_from_this_run": false
   },
   {
     "id": "mo-350765",
     "agent": 5,
     "title": "No uniform perturbation bound for inverses of principal blocks",
-    "verified_by_root": false,
+    "verified_by_root": true,
     "source": "https://mathoverflow.net/questions/350765",
-    "upstream_statement_pr": null
+    "upstream_statement_pr": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/20542",
+    "theorem": "OMA.disproof",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "role": "primary",
+    "files": {
+      "statements": {
+        "path": "statements/mo-350765.lean",
+        "sha256": "de72f4aa21f493437fd6481c9562c2a89b4266d772a79cc5e90f931f37b1ae0e"
+      },
+      "proofs": {
+        "path": "proofs/mo-350765.lean",
+        "sha256": "ecc67251e52e0ea89c800c341344f64581ca082f25225dd632a96b387e2810c4"
+      },
+      "solutions": {
+        "path": "solutions/mo-350765.lean",
+        "sha256": "def80d29e770be001c12464af99a41b7c76c96a199424ee4ad169c551d17dae3"
+      }
+    },
+    "submission_status": "statement submitted for human translation review; complete proof preserved here",
+    "submitted_by_this_run": true,
+    "accepted_proof_from_this_run": false
   },
   {
     "id": "mo-88509",
     "agent": 6,
     "title": "Minimum rank with nonsingular antisymmetric part",
-    "verified_by_root": false,
+    "verified_by_root": true,
     "source": "https://mathoverflow.net/questions/88509",
-    "upstream_statement_pr": null
+    "upstream_statement_pr": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/20535",
+    "theorem": "OMA.solution",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "role": "supplemental",
+    "files": {
+      "statements": {
+        "path": "statements/mo-88509.lean",
+        "sha256": "581ce79973b4b5d4a4361694843cad0bfe98abcdc90a3b0840a246948edc423c"
+      },
+      "proofs": {
+        "path": "proofs/mo-88509.lean",
+        "sha256": "cd9f3fd4cadec46f099191a5f5000483cadaa323217cd5ec8097d4f7f766b4f6"
+      },
+      "solutions": {
+        "path": "solutions/mo-88509.lean",
+        "sha256": "209f1aa3ab1e76f9af540d550207c5e1b8317d9179a0ff2f86f7321dca7c22d0"
+      }
+    },
+    "submission_status": "another etaubman run submitted concurrently; no duplicate PR from this run",
+    "submitted_by_this_run": false,
+    "accepted_proof_from_this_run": false
   },
   {
     "id": "mo-351449",
     "agent": 7,
     "title": "Spectral-radius equality does not imply one global phase",
-    "verified_by_root": false,
+    "verified_by_root": true,
     "source": "https://mathoverflow.net/questions/351449",
-    "upstream_statement_pr": null
+    "upstream_statement_pr": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/20579",
+    "theorem": "OMA.disproof",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "role": "primary",
+    "files": {
+      "statements": {
+        "path": "statements/mo-351449.lean",
+        "sha256": "7c1c7b855f61f22df230449de4713c83b8e9ea7e77219b67fb998c1999193536"
+      },
+      "proofs": {
+        "path": "proofs/mo-351449.lean",
+        "sha256": "9d2c4ab432c0601ea0207fccffb99e897726d57ee7ef42dbff39213f1917ba89"
+      },
+      "solutions": {
+        "path": "solutions/mo-351449.lean",
+        "sha256": "053b4f48360cf7611f7a654d7fc7cff6ec276d8337c34625c0680d1e2570bf90"
+      }
+    },
+    "submission_status": "statement submitted for human translation review; complete proof preserved here",
+    "submitted_by_this_run": true,
+    "accepted_proof_from_this_run": false
   },
   {
     "id": "mo-291544",
     "agent": 8,
     "title": "Determinant inequality for a rank-one perturbation",
-    "verified_by_root": false,
+    "verified_by_root": true,
     "source": "https://mathoverflow.net/questions/291544",
-    "upstream_statement_pr": null
+    "upstream_statement_pr": null,
+    "theorem": "OMA.solution",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "role": "supplemental",
+    "files": {
+      "statements": {
+        "path": "statements/mo-291544.lean",
+        "sha256": "b6d1aa027ec9c77e53bf1609e7169e6b89d6ac914f7a534bb5b54a70f034abd2"
+      },
+      "proofs": {
+        "path": "proofs/mo-291544.lean",
+        "sha256": "e628eec5d45abcab6fed52a61d73bc80cd0b1bd021bce37ddd91d77eeddc8b1a"
+      },
+      "solutions": {
+        "path": "solutions/mo-291544.lean",
+        "sha256": "5d3f3d163189c25241a85533e9ea17b356b7b26758876f1d6667e54923021b7a"
+      }
+    },
+    "existing_proof_pr": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/9393",
+    "submission_status": "already solved elsewhere; retained only as supplemental work",
+    "submitted_by_this_run": false,
+    "accepted_proof_from_this_run": false
   },
   {
     "id": "mo-233336",
     "agent": 9,
     "title": "No general upper bound on Egyptian-fraction denominators",
-    "verified_by_root": false,
+    "verified_by_root": true,
     "source": "https://mathoverflow.net/questions/233336",
-    "upstream_statement_pr": null
+    "upstream_statement_pr": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/20624",
+    "theorem": "OMA.disproof",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "role": "primary",
+    "files": {
+      "statements": {
+        "path": "statements/mo-233336.lean",
+        "sha256": "8278f7336dddf8831c5cbb227d9d7afca581610c32d32ded2a7939da005416b2"
+      },
+      "proofs": {
+        "path": "proofs/mo-233336.lean",
+        "sha256": "e68f827623d0e4ae4861864c9ce9ef41b2d21019c29c3e004a0d79885e1ca8cc"
+      },
+      "solutions": {
+        "path": "solutions/mo-233336.lean",
+        "sha256": "a5c9560bc50a79c0464beb1c17817e340603364bd6dc07b63482903b446b3633"
+      }
+    },
+    "submission_status": "statement submitted for human translation review; complete proof preserved here",
+    "submitted_by_this_run": true,
+    "accepted_proof_from_this_run": false
   },
   {
     "id": "mo-335144",
     "agent": 10,
     "title": "Dependent centered Bernoulli product inequality",
-    "verified_by_root": false,
+    "verified_by_root": true,
     "source": "https://mathoverflow.net/questions/335144",
-    "upstream_statement_pr": null
+    "upstream_statement_pr": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/20635",
+    "theorem": "OMA.disproof",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "role": "primary",
+    "files": {
+      "statements": {
+        "path": "statements/mo-335144.lean",
+        "sha256": "93352cfdf9f5a9a969a4d397082253f757793aff7b7d92fb0c4d0a37d5f94bb9"
+      },
+      "proofs": {
+        "path": "proofs/mo-335144.lean",
+        "sha256": "d04e94ed6ca49f783b62e53c5cb4e5379735fb022c28197fd8ce65208b0d9ac7"
+      },
+      "solutions": {
+        "path": "solutions/mo-335144.lean",
+        "sha256": "2b6d0dbf61ef05794b271388df8cd9510fcd05bdcc5dd09f281e30eea0aa3c96"
+      }
+    },
+    "submission_status": "statement submitted for human translation review; complete proof preserved here",
+    "submitted_by_this_run": true,
+    "accepted_proof_from_this_run": false
   }
 ]
