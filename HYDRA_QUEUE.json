@@ -114,6 +114,18 @@
       "proof_commit": "ec700f5c772c55bd70a0b8f5e8e6d174c484d52f",
       "statement_commit": "129298a7f8c4cb9aecdad6a9a304b8ecc50fa2bd",
       "result": "Proved the quintic count, generating function and recurrence for five-letter words whose successive repeated values weakly decrease."
+    },
+    {
+      "id": "A269496",
+      "proof_commit": "d1d7e042fb31197f41bf310765342f8c09ceb853",
+      "statement_commit": "a39000752ae1c2c6c1ffc257c125886f1a61e3bc",
+      "result": "Derived the five-letter count (n+1)^5−2n(3n+1), its recurrence and rational generating function."
+    },
+    {
+      "id": "A256012",
+      "proof_commit": "61a07932c65ab83dc40ec604268d3397ba96981b",
+      "statement_commit": "f69229e6aa53f385d8ddf41b437978b71d6cf691",
+      "result": "Proved every n>23 admits a partition into distinct nonsquarefree parts. The OEIS entry already credits AlphaProof Nexus with a formal proof. Cite the prior work in the PR."
     }
   ]
 }
