@@ -1,0 +1,11 @@
+{
+  "id": "mse-2360165",
+  "verified": true,
+  "theorem": "OMA.solution",
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "log": "/workspace/scratch/7b40a256dae3/verification/logs/mse-2360165.log"
+}

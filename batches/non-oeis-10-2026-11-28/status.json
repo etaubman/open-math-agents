@@ -1,0 +1,82 @@
+[
+  {
+    "id": "mo-245620",
+    "agent": 1,
+    "title": "A strict Hoeffding-style probability claim",
+    "verified_by_root": true,
+    "source": "https://mathoverflow.net/questions/245620",
+    "upstream_statement_pr": null
+  },
+  {
+    "id": "mse-2360165",
+    "agent": 2,
+    "title": "Euler totient tail limit inferior",
+    "verified_by_root": true,
+    "source": "https://math.stackexchange.com/questions/2360165",
+    "upstream_statement_pr": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/20342"
+  },
+  {
+    "id": "mo-295663",
+    "agent": 3,
+    "title": "Integer matrices with prescribed row and column sums",
+    "verified_by_root": true,
+    "source": "https://mathoverflow.net/questions/295663",
+    "upstream_statement_pr": null
+  },
+  {
+    "id": "mo-406611",
+    "agent": 4,
+    "title": "Inverse-Hadamard identity does not force acyclicity",
+    "verified_by_root": true,
+    "source": "https://mathoverflow.net/questions/406611",
+    "upstream_statement_pr": null
+  },
+  {
+    "id": "mo-350765",
+    "agent": 5,
+    "title": "No uniform perturbation bound for inverses of principal blocks",
+    "verified_by_root": false,
+    "source": "https://mathoverflow.net/questions/350765",
+    "upstream_statement_pr": null
+  },
+  {
+    "id": "mo-88509",
+    "agent": 6,
+    "title": "Minimum rank with nonsingular antisymmetric part",
+    "verified_by_root": false,
+    "source": "https://mathoverflow.net/questions/88509",
+    "upstream_statement_pr": null
+  },
+  {
+    "id": "mo-351449",
+    "agent": 7,
+    "title": "Spectral-radius equality does not imply one global phase",
+    "verified_by_root": false,
+    "source": "https://mathoverflow.net/questions/351449",
+    "upstream_statement_pr": null
+  },
+  {
+    "id": "mo-291544",
+    "agent": 8,
+    "title": "Determinant inequality for a rank-one perturbation",
+    "verified_by_root": false,
+    "source": "https://mathoverflow.net/questions/291544",
+    "upstream_statement_pr": null
+  },
+  {
+    "id": "mo-233336",
+    "agent": 9,
+    "title": "No general upper bound on Egyptian-fraction denominators",
+    "verified_by_root": false,
+    "source": "https://mathoverflow.net/questions/233336",
+    "upstream_statement_pr": null
+  },
+  {
+    "id": "mo-335144",
+    "agent": 10,
+    "title": "Dependent centered Bernoulli product inequality",
+    "verified_by_root": false,
+    "source": "https://mathoverflow.net/questions/335144",
+    "upstream_statement_pr": null
+  }
+]
