@@ -3,7 +3,7 @@
   "title": "When is the equalizer of group homomorphisms a normal subgroup?",
   "source_url": "https://mathoverflow.net/questions/225964/when-is-the-equalizer-of-group-homomorphisms-a-normal-subgroup",
   "mathematical_status": "known necessary and sufficient criterion (Geoff Robinson, 2015-12-12, comment 557845)",
-  "result": "For arbitrary group homomorphisms f,g:G\u2192H, their equalizer C is normal iff every f(x)g(x)^(-1) centralizes f(C).",
+  "result": "For arbitrary group homomorphisms f,g:G→H, their equalizer C is normal iff every f(x)g(x)^(-1) centralizes f(C).",
   "theorem": "NonOEIS225964.main",
   "axioms": [
     "propext",
@@ -18,5 +18,11 @@
     "RESULT.md": "0c042a8cbe806bfd7c3e47cac736b3913d09ff955305d830b4fb57015c52d6f9",
     "submission/statements/mo-225964.lean": "582acacd701dd4c90746f5e89eea1040ccc5c5f8712f3de1141d4e762aa21c9c",
     "submission/proofs/mo-225964.lean": "45ab8760513356f2f1889d1d4d39d3fc3e065cee3320c01a8b955e6ce7cca73c"
-  }
+  },
+  "root_verified": true,
+  "root_independent_compile": true,
+  "root_compiler_exit_code": 0,
+  "published_proof": "verified/mo-225964.lean",
+  "published_explanation": "explanations/mo-225964.md",
+  "proof_sha256": "2aefe66b489f47582f09050a2228dac69e6a451f75cb55923812fc919677283c"
 }

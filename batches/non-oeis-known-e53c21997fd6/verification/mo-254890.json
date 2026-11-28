@@ -1,0 +1,90 @@
+{
+  "problem_id": "mo-254890",
+  "agent": "09",
+  "status": "proved",
+  "result_type": "known_settled_theorem",
+  "title": "Is the following inequality true for the norm of Moore-Penrose pseudoinverses?",
+  "source_url": "https://mathoverflow.net/questions/254890/is-the-following-inequality-true-for-the-norm-of-moore-penrose-pseudoinverses",
+  "source_import": {
+    "repository": "GuillaumeBAUD-coder/open-math-agents",
+    "path": "data/extra3.json.gz",
+    "row_id": 254890,
+    "source_kind": "MathOverflow, not OEIS"
+  },
+  "known_resolution": {
+    "author": "Fedor Petrov",
+    "date": "2016-11-17",
+    "location": "comments at 08:44 and 09:08",
+    "summary": "The strict Euclidean operator-norm hypothesis forces invertibility. The ordinary inverse estimate therefore gives the requested pseudoinverse bound."
+  },
+  "theorem": "MO254890.mo_254890",
+  "auxiliary_theorem": "MO254890.generalized_inverse_norm_bound",
+  "proof_file": "/workspace/scratch/e53c21997fd6/agents/09/solution.lean",
+  "explanation_file": "/workspace/scratch/e53c21997fd6/agents/09/explanation.md",
+  "audit_log": "/workspace/scratch/e53c21997fd6/agents/09/audit.log",
+  "compile_log": "/workspace/scratch/e53c21997fd6/agents/09/compile.log",
+  "source_evidence_files": [
+    "/workspace/scratch/e53c21997fd6/agents/09/source-web.json",
+    "/workspace/scratch/e53c21997fd6/agents/09/source-catalog.json"
+  ],
+  "pr_search_file": "/workspace/scratch/e53c21997fd6/agents/09/pr-search.json",
+  "claim_file": "/workspace/scratch/e53c21997fd6/claims/mo-254890.json",
+  "proof_sha256": "a216a64328d17bbb4fd56be0334fd95c4147b7bf877fbb7d48c5ece119b935b7",
+  "statement": "For every finite real symmetric positive semidefinite square matrix L and every P satisfying all four Moore-Penrose identities, ||I-L||_2 < 1 implies ||P||_2 <= 1/(1-||I-L||_2).",
+  "norm": "Euclidean operator norm using Mathlib scoped Matrix.Norms.L2Operator; identity bound bridged through Matrix.cstar_norm_def and ContinuousLinearMap.norm_id_le.",
+  "faithfulness": {
+    "all_original_conditions_retained": true,
+    "extra_invertibility_assumption": false,
+    "all_four_penrose_identities_explicit": true,
+    "empty_dimension_also_allowed": true,
+    "stronger_auxiliary_result": "Only L*P*L=L is needed; positivity and symmetry are unnecessary to this proof."
+  },
+  "runtime": {
+    "root": "/workspace/library-files/lefttosolve-runtime/formal-conjectures",
+    "lean_version": "4.33.1",
+    "lean_toolchain": "leanprover/lean4:v4.33.1",
+    "mathlib_commit": "0df444a360eaa60ab8c11dca51a86af692955474",
+    "formal_conjectures_commit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+    "overlay_used": false,
+    "shared_runtime_modified": false
+  },
+  "imports": [
+    "Mathlib.Analysis.CStarAlgebra.Matrix",
+    "Mathlib.LinearAlgebra.Matrix.PosDef",
+    "Mathlib.LinearAlgebra.Matrix.Symmetric",
+    "Mathlib.Tactic.Linarith"
+  ],
+  "verification": {
+    "command": "LEAN_NUM_THREADS=1 timeout 600 /workspace/scratch/d0879c712b86/check_lean.sh -j1 /workspace/scratch/e53c21997fd6/agents/09/solution.lean",
+    "exit_code": 0,
+    "checked_at_utc": "2026-11-28T06:01:37.763675+00:00",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "no_sorry_admit_new_axioms_native_decide_unsafe": true,
+    "source_hash_matches_compiled_file": true,
+    "namespace_explicitly_closed": true,
+    "root_verified": true
+  },
+  "prior_work_check": {
+    "query": "\"mo-254890\"",
+    "repository_full_name": "GuillaumeBAUD-coder/open-math-agents",
+    "state": "all",
+    "topn": 20,
+    "matching_prs": 0
+  },
+  "external_mutations": {
+    "lease_created": false,
+    "pr_created": false,
+    "published": false,
+    "shared_repo_modified": false
+  },
+  "root_verified": true,
+  "root_independent_compile": true,
+  "root_compiler_exit_code": 0,
+  "root_axiom_log": "verification/mo-254890.root.log",
+  "published_proof": "verified/mo-254890.lean",
+  "published_explanation": "explanations/mo-254890.md"
+}

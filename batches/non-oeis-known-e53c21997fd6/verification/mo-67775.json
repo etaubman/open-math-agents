@@ -8,7 +8,7 @@
   "source_reference": "turn807851387view0",
   "platform_url": "https://lefttosolve.com/p/mo-67775",
   "platform_status": "Unformalized; statement review required; no submission by this agent",
-  "scope": "Complete disproof of the expressly asked assertion that six integer vectors in R\u00b3 in linear general position have independent quadratic lifts. No claim to classify all sufficient criteria.",
+  "scope": "Complete disproof of the expressly asked assertion that six integer vectors in R³ in linear general position have independent quadratic lifts. No claim to classify all sufficient criteria.",
   "proof_file": "/workspace/scratch/e53c21997fd6/agents/02/replacement/mo-67775.lean",
   "exact_check_file": "/workspace/scratch/e53c21997fd6/agents/02/replacement/ExactCheck.lean",
   "verification_log": "/workspace/scratch/e53c21997fd6/agents/02/replacement/verification.log",
@@ -29,5 +29,10 @@
     "results": 0,
     "independently_confirmed_by_root": true
   },
-  "replaces": "mo-103292 (already pending upstream before this batch; retained only as extra)"
+  "replaces": "mo-103292 (already pending upstream before this batch; retained only as extra)",
+  "root_verified": true,
+  "root_independent_compile": true,
+  "root_compiler_exit_code": 0,
+  "published_proof": "verified/mo-67775.lean",
+  "published_explanation": "explanations/mo-67775.md"
 }

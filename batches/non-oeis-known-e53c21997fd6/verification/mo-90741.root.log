@@ -1,0 +1,3 @@
+'MO90741.stirlingSecond_log_concave_shifted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO90741.stirlingSecond_log_concave' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO90741.stirlingSecond_log_concave_including_zero' depends on axioms: [propext, Classical.choice, Quot.sound]

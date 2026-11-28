@@ -47,5 +47,11 @@
     "propext",
     "Classical.choice",
     "Quot.sound"
-  ]
+  ],
+  "root_verified": true,
+  "root_independent_compile": true,
+  "root_compiler_exit_code": 0,
+  "published_proof": "verified/mo-239951.lean",
+  "published_explanation": "explanations/mo-239951.md",
+  "proof_sha256": "df263f6753e152a14710009daad08e134efb8a8add69ee506f458ee6df450ed7"
 }

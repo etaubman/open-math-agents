@@ -1,0 +1,2 @@
+'NonOEIS225964.main' depends on axioms: [propext, Quot.sound]
+'NonOEIS225964.normal_of_central_discrepancies' depends on axioms: [propext, Classical.choice, Quot.sound]

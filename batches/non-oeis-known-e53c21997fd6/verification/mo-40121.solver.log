@@ -1,0 +1,1 @@
+'OMA.S_mo_40121.main' depends on axioms: [propext, Quot.sound]

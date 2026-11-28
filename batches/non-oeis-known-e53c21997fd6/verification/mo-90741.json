@@ -1,0 +1,64 @@
+{
+  "agent": "problem_10",
+  "problem_id": "mo-90741",
+  "title": "Inequality with Stirling's numbers of the second kind",
+  "status": "proved_local",
+  "complete": true,
+  "known_non_open": true,
+  "source_url": "https://mathoverflow.net/questions/90741/inequality-with-stirlings-numbers-of-the-second-kind",
+  "known_solution": "Masaaki Sibuya (1988), Annals of the Institute of Statistical Mathematics40(4),693–714, Corollary3.2 on page700. Original MO thread cites this literature; source PDF visually checked.",
+  "known_solution_url": "https://www.ism.ac.jp/editsec/aism/pdf/040_4_0693.pdf",
+  "result": "Every row of standard Stirling numbers of the second kind is log-concave: S(n,k−1) S(n,k+1) ≤ S(n,k)^2 for all natural n and positive k, including k=0 under the conventional zero extension.",
+  "proof_file": "/workspace/scratch/e53c21997fd6/agents/10/MO90741.lean",
+  "explanation_file": "/workspace/scratch/e53c21997fd6/agents/10/explanation.md",
+  "source_notes_file": "/workspace/scratch/e53c21997fd6/agents/10/source.json",
+  "verification_log": "/workspace/scratch/e53c21997fd6/agents/10/compile.log",
+  "audit_log": "/workspace/scratch/e53c21997fd6/agents/10/audit.log",
+  "main_theorem": "MO90741.stirlingSecond_log_concave",
+  "main_theorems": [
+    "MO90741.stirlingSecond_log_concave_shifted",
+    "MO90741.stirlingSecond_log_concave",
+    "MO90741.stirlingSecond_log_concave_including_zero"
+  ],
+  "lean_version": "4.33.1",
+  "mathlib_commit": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "runtime_root": "/workspace/library-files/lefttosolve-runtime/formal-conjectures",
+  "runtime_overlay": null,
+  "shared_runtime_modified": false,
+  "check_command": "LEAN_NUM_THREADS=1 timeout 600 /workspace/scratch/d0879c712b86/check_lean.sh -j1 /workspace/scratch/e53c21997fd6/agents/10/MO90741.lean",
+  "verification": {
+    "exit_code": 0,
+    "standalone": true,
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "forbidden_tokens": [],
+    "root_verified": true
+  },
+  "scope_audit": "Uses the standard existing Nat.stirlingSecond definition, all rows and all positive columns. Shifted theorem quantifies over all natural n,k; source formula proved exactly; integer-index zero extension separately handles k=0. No bounded search or extra hypotheses. Inductive proof method explicitly disclosed.",
+  "github_search": {
+    "exact_id": "mo-90741",
+    "all_states": true,
+    "matches": [],
+    "duplicate_source_id": "mse-118029",
+    "duplicate_source_matches": []
+  },
+  "external_submission": false,
+  "sha256": "f6adb0aa2adadb4e9a4daab2b84679a38dd0f96d95dd5f66843cf14e0213b887",
+  "proof_sha256": "f6adb0aa2adadb4e9a4daab2b84679a38dd0f96d95dd5f66843cf14e0213b887",
+  "completed_at": "2026-11-28T06:02:43.237484+00:00",
+  "imports": [
+    "Mathlib.Combinatorics.Enumerative.Stirling",
+    "Mathlib.Tactic.Linarith",
+    "Mathlib.Tactic.Ring"
+  ],
+  "standard_stirling_source_sha256": "a73d2d2eac293e87def7ee0484133ed193bcf1ac6bcbb545ca4c809ca9d94cdd",
+  "root_verified": true,
+  "root_independent_compile": true,
+  "root_compiler_exit_code": 0,
+  "root_axiom_log": "verification/mo-90741.root.log",
+  "published_proof": "verified/mo-90741.lean",
+  "published_explanation": "explanations/mo-90741.md"
+}

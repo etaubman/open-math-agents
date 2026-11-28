@@ -11,7 +11,7 @@
   "theorem": "OMA.S_mo_40121.main",
   "lean_version": "4.33.1",
   "verified_local": true,
-  "root_verified": false,
+  "root_verified": true,
   "compiler_exit_code": 0,
   "axioms": [
     "propext",
@@ -25,5 +25,9 @@
   "upstream_submission": null,
   "external_actions": "No claim, submission or acceptance by agent5",
   "duplicate_check": "Root coordinator searched upstream pull requests across all states for mo-40121 and reported zero matches before proof work",
-  "proof_sha256": "ae6bfecd6bec14c1c74b273fa4861349307f7728cf084cb34b65e5c6f98ab68b"
+  "proof_sha256": "ae6bfecd6bec14c1c74b273fa4861349307f7728cf084cb34b65e5c6f98ab68b",
+  "root_independent_compile": true,
+  "root_compiler_exit_code": 0,
+  "published_proof": "verified/mo-40121.lean",
+  "published_explanation": "explanations/mo-40121.md"
 }

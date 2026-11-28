@@ -59,5 +59,11 @@
     "source-comments.json": {
       "sha256": "5f567491c0fcca3bce6a3a2220c5abb81904fa63a3b8607ea0dbd5016349e542"
     }
-  }
+  },
+  "root_verified": true,
+  "root_independent_compile": true,
+  "root_compiler_exit_code": 0,
+  "published_proof": "verified/mo-258111.lean",
+  "published_explanation": "explanations/mo-258111.md",
+  "proof_sha256": "12680dbb45f72f0fcf16cdedfbaaab10e661c10f0be9a241c32e28fe819238f1"
 }

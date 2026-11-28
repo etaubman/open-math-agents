@@ -1,13 +1,13 @@
 {
   "target": 10,
-  "complete": 8,
-  "status": "in_progress",
+  "complete": 10,
+  "status": "complete",
   "results": [
     {
       "problem_id": "mo-258111",
       "title": "No positive definite solution to the matrix equation",
       "result": "Trace of a commutator is zero, while the other terms force positive trace.",
-      "source": "https://mathoverflow.net/questions/258111",
+      "source": "https://mathoverflow.net/questions/258111/when-does-this-linear-matrix-equation-have-a-unique-symmetric-positive-definite",
       "known_answer": "Andreas Thom, 2016/2017",
       "proof_file": "verified/mo-258111.lean",
       "explanation_file": "explanations/mo-258111.md",
@@ -27,7 +27,7 @@
       "problem_id": "mo-67775",
       "title": "Linear general position does not ensure independence after a quadratic lift",
       "result": "Six integer vectors (1,t,t²) have every triple independent but quadratically dependent images.",
-      "source": "https://mathoverflow.net/questions/67775",
+      "source": "https://mathoverflow.net/questions/67775/non-singularity-of-a-quadratic-matrix",
       "known_answer": "Torsten Ekedahl, 2011",
       "proof_file": "verified/mo-67775.lean",
       "explanation_file": "explanations/mo-67775.md",
@@ -47,7 +47,7 @@
       "problem_id": "mo-239951",
       "title": "Metropolis–Hastings smallest-eigenvalue bound is false",
       "result": "The connected graph K₄,₄ yields eigenvalue −3/5, below the proposed −1/2.",
-      "source": "https://mathoverflow.net/questions/239951",
+      "source": "https://mathoverflow.net/questions/239951/lower-bound-for-smallest-eigenvalue-of-symmetric-doubly-stochastic-metropolis-ha",
       "known_answer": "Koen, 2016",
       "proof_file": "verified/mo-239951.lean",
       "explanation_file": "explanations/mo-239951.md",
@@ -67,7 +67,7 @@
       "problem_id": "mo-225964",
       "title": "Normality criterion for an equalizer of group homomorphisms",
       "result": "The equalizer is normal exactly when all discrepancy elements centralize its image.",
-      "source": "https://mathoverflow.net/questions/225964",
+      "source": "https://mathoverflow.net/questions/225964/when-is-the-equalizer-of-group-homomorphisms-a-normal-subgroup",
       "known_answer": "Geoff Robinson, 2015",
       "proof_file": "verified/mo-225964.lean",
       "explanation_file": "explanations/mo-225964.md",
@@ -86,7 +86,7 @@
       "problem_id": "mo-40121",
       "title": "Strict order on finite von Neumann natural numbers",
       "result": "Proves membership irreflexivity, asymmetry and transitivity, with an explicit recursive-order bridge.",
-      "source": "https://mathoverflow.net/questions/40121",
+      "source": "https://mathoverflow.net/questions/40121/strict-ordering-on-natural-numbers",
       "known_answer": "Peter LeFanu Lumsdaine, 2010",
       "proof_file": "verified/mo-40121.lean",
       "explanation_file": "explanations/mo-40121.md",
@@ -160,7 +160,50 @@
       "sha256": "e865c8f5ee37291f1281272302cb8b8b04132bd0dcad2f4e10f8f362ca3ae643",
       "upstream_accepted_in_this_batch": false,
       "new_open_problem_claim": false
+    },
+    {
+      "agent": 9,
+      "problem_id": "mo-254890",
+      "title": "Moore–Penrose pseudoinverse norm bound",
+      "result": "If ‖I−L‖₂<1, then ‖L⁺‖₂≤1/(1−‖I−L‖₂), with no invertibility assumption.",
+      "source": "https://mathoverflow.net/questions/254890/is-the-following-inequality-true-for-the-norm-of-moore-penrose-pseudoinverses",
+      "known_answer": "Fedor Petrov, 2016",
+      "proof_file": "verified/mo-254890.lean",
+      "explanation_file": "explanations/mo-254890.md",
+      "theorem": "MO254890.mo_254890",
+      "root_independent_compile": true,
+      "allowed_axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "sha256": "a216a64328d17bbb4fd56be0334fd95c4147b7bf877fbb7d48c5ece119b935b7",
+      "upstream_accepted_in_this_batch": false,
+      "new_open_problem_claim": false
+    },
+    {
+      "agent": 10,
+      "problem_id": "mo-90741",
+      "title": "Log-concavity of Stirling numbers of the second kind",
+      "result": "Proves S(n,k−1)S(n,k+1)≤S(n,k)² for every row and column, with the zero-index convention explicit.",
+      "source": "https://mathoverflow.net/questions/90741/inequality-with-stirlings-numbers-of-the-second-kind",
+      "known_answer": "Classical result; Sibuya (1988), Corollary 3.2",
+      "proof_file": "verified/mo-90741.lean",
+      "explanation_file": "explanations/mo-90741.md",
+      "theorem": "MO90741.stirlingSecond_log_concave",
+      "root_independent_compile": true,
+      "allowed_axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "sha256": "f6adb0aa2adadb4e9a4daab2b84679a38dd0f96d95dd5f66843cf14e0213b887",
+      "upstream_accepted_in_this_batch": false,
+      "new_open_problem_claim": false
     }
   ],
-  "distinct_subagents_spawned": 10
+  "distinct_subagents_spawned": 10,
+  "all_primary_results_root_verified": true,
+  "upstream_accepted_count": 0,
+  "completed_at_utc": "2026-11-28T06:03:56.141755+00:00"
 }
