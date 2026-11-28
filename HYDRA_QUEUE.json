@@ -84,6 +84,12 @@
       "proof_commit": "75f193e1955f82b759f3cf5e94617368fa7413ae",
       "statement_commit": "25362bdd146082e16c0cf22c837b9dc2a8a4c7b8",
       "result": "Proved the four-letter count, recurrence and generating function from the scan of adjacent repeats."
+    },
+    {
+      "id": "A269585",
+      "proof_commit": "474a82e911b41e46fb53753d6f10fa29e11da832",
+      "statement_commit": "3bba7d0d0a8f08caa8ef31aa608f5be3b8364913",
+      "result": "Proved the five-letter enumeration by inclusion–exclusion on adjacent repeats, along with the generating function and recurrence."
     }
   ]
 }
