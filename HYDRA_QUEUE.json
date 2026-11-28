@@ -144,6 +144,18 @@
       "proof_commit": "52a81efb2c1f6f4cb3261d9f86aa231e19c6ddd5",
       "statement_commit": "86c76f03aa8cda52f42c3bb45e7f56cbd884205f",
       "result": "Used eighty states to count three overlapping six-letter windows and prove the empirical degree-eight polynomial, recurrence and generating function."
+    },
+    {
+      "id": "A366362",
+      "proof_commit": "2ebad90405e64c05038317c29b78aac5318d18b7",
+      "statement_commit": "2219cb0ec2b9fd581eba95f1d8a7cb5062ab2f57",
+      "result": "Identified the top gcd class with the residue points satisfying the defining elliptic-curve equation, proving its diagonal identity."
+    },
+    {
+      "id": "A288520",
+      "proof_commit": "cf04963327f60658a9156efcb6cd03ef554d5d07",
+      "statement_commit": "1d07cd2332b9b3b8af7c69201256274500066279",
+      "result": "Derived the iterate lengths of the original nonoverlapping two-pattern binary substitution using three blocks and its own fourth-order recurrence."
     }
   ]
 }
