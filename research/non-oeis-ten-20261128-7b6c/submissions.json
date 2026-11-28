@@ -1,0 +1,99 @@
+{
+  "date": "2026-11-28",
+  "proof_bundle_commit": "bc86bf21a008baff7b339d9dc64185ab0602aff9",
+  "complete_proofs": 10,
+  "locally_accepted_proofs": 10,
+  "new_statement_prs": 7,
+  "existing_statement_prs": 3,
+  "upstream_merges_observed": 0,
+  "status_note": "All mathematical proofs are complete and passed the local project checker. Upstream statement translations require human review before their proof submissions can be merged. No leaderboard credits are claimed here.",
+  "submissions": [
+    {
+      "id": "mo-253088",
+      "number": 20493,
+      "url": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/20493",
+      "new_in_this_batch": true,
+      "state": "open",
+      "merged": false,
+      "head_sha": "d44fa6cb224451cb7f827a413b9b8d0f5764c993"
+    },
+    {
+      "id": "mo-254323",
+      "number": 20480,
+      "url": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/20480",
+      "new_in_this_batch": true,
+      "state": "open",
+      "merged": false,
+      "head_sha": "7c6ea0a68770f8b118f26954ed6b1322f3b3403d"
+    },
+    {
+      "id": "mo-295656",
+      "number": 17373,
+      "url": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/17373",
+      "new_in_this_batch": false,
+      "state": "open",
+      "merged": false
+    },
+    {
+      "id": "mo-298012",
+      "number": 20484,
+      "url": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/20484",
+      "new_in_this_batch": true,
+      "state": "open",
+      "merged": false,
+      "head_sha": "e841058d37bd0b568f92daa0c80ee02a90355f9d"
+    },
+    {
+      "id": "mse-2397343",
+      "number": 20313,
+      "url": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/20313",
+      "new_in_this_batch": false,
+      "state": "open",
+      "merged": false
+    },
+    {
+      "id": "mse-3117996",
+      "number": 20469,
+      "url": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/20469",
+      "new_in_this_batch": true,
+      "state": "open",
+      "merged": false,
+      "head_sha": "bcbd87c17f6b1087065c0a5494fdde9126060741"
+    },
+    {
+      "id": "mse-3578846",
+      "number": 20488,
+      "url": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/20488",
+      "new_in_this_batch": true,
+      "state": "open",
+      "merged": false,
+      "head_sha": "14208dc9c3a2348104f07abcea20fe592a883274"
+    },
+    {
+      "id": "mse-4439933",
+      "number": 20462,
+      "url": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/20462",
+      "new_in_this_batch": true,
+      "state": "open",
+      "merged": false,
+      "head_sha": "d9aa378bf6bb32be72da42607cb1d5e02871b2c2"
+    },
+    {
+      "id": "mse-4522800",
+      "number": 20474,
+      "url": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/20474",
+      "new_in_this_batch": true,
+      "state": "open",
+      "merged": false,
+      "head_sha": "82c8aad47a7865957c97a84ec2fbfbc84616e869"
+    },
+    {
+      "id": "mse-4636083",
+      "number": 14965,
+      "url": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/14965",
+      "new_in_this_batch": false,
+      "state": "open",
+      "merged": false
+    }
+  ]
+}
