@@ -21,7 +21,7 @@ The complete formal deliverable is [`KnownMath.lean`](KnownMath.lean). It contai
 
 ## Verification and reproduction
 
-**All ten solutions passed the final strict Lean check. All 29 audited declarations have only the permitted standard axioms, and the final compiler run produced no errors or warnings.**
+**All ten solutions passed the final strict Lean check. All 29 audited declarations have only the permitted standard axioms, and the final compiler run completed with exit code 0.**
 
 The package pins **Lean 4.33.1** and **Mathlib commit `0df444a360eaa60ab8c11dca51a86af692955474`**. See [`manifest.json`](manifest.json) for the exact proof hash, the ten source URLs, and 29 audited declarations. The final compiler output is in [`verification/axioms.log`](verification/axioms.log).
 
