@@ -156,6 +156,12 @@
       "proof_commit": "cf04963327f60658a9156efcb6cd03ef554d5d07",
       "statement_commit": "1d07cd2332b9b3b8af7c69201256274500066279",
       "result": "Derived the iterate lengths of the original nonoverlapping two-pattern binary substitution using three blocks and its own fourth-order recurrence."
+    },
+    {
+      "id": "A081124",
+      "proof_commit": "bec32d450acd1cc06d1e317fb2c81ec3251aa88d",
+      "statement_commit": "0b640865aa512fdbbfab4aecd9be237a7c0c8632",
+      "result": "Proved Mathar’s recurrence for the binomial transform of floor(n/2)! by proving a stronger shift identity. A previous formal proof is credited at https://www.trureturing.org/research/mathar-2012-a081124-recurrence/."
     }
   ]
 }
