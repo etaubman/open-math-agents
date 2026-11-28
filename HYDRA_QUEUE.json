@@ -174,6 +174,18 @@
       "proof_commit": "4e761cf9adc92eebf64cf065293eb7895492eede",
       "statement_commit": "e46704991ccedb568c8bab5c4d4b0cfc4b563a7b",
       "result": "Refuted the conjectured divisibility at 9216 and first powers from its nonunitary divisors. The counterexample was previously documented by TrureTuring."
+    },
+    {
+      "id": "A140356",
+      "proof_commit": "15f59773907a7b15f25a1405acce47b70a8ffaa7",
+      "statement_commit": "7f1daddc74cc3f6491d6a948e86fb779ab297845",
+      "result": "Refuted the published zero-limit conjecture by proving an upper bound of −1/2 for every n≥2."
+    },
+    {
+      "id": "A288380",
+      "proof_commit": "8fddb0380bafe39d5b150d840e4ba684df6ce496",
+      "statement_commit": "3a09bcedbfe3192302d04102eb249e1cc5dc22d4",
+      "result": "Proved that the independently defined A288380 counts the lengths of the literal replacement iterates in A288377 via six substitution states. Sources include https://oeis.org/A288377."
     }
   ]
 }
