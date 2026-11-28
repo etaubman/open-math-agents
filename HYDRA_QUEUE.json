@@ -1,0 +1,59 @@
+{
+  "instructions": "Each entry has passed Lean. Cross-check HYDRA.md, open and closed upstream pull requests, and the live project desk before submission. A prior conflicting submission excludes a candidate. Use formalize/oeis-aNNNNNN for its statement branch and verified/oeis-aNNNNNN.lean at its proof commit. Append the result to HYDRA.md only after the upstream pull request opens. Entries can remain here after submission and are reconciled by ID.",
+  "candidates": [
+    {
+      "id": "A269495",
+      "proof_commit": "f31fd3ef082573f36040cd28763436c7e4827d9c",
+      "statement_commit": "4e054892b7e694821948007c4d41a5fb288257f4",
+      "result": "Proved the four-entry array count, recurrence and generating function by classifying the two orientations of each forbidden adjacent pair."
+    },
+    {
+      "id": "A131439",
+      "proof_commit": "afe22ee58694c1b11a12231f5c697e2ba732c4b5",
+      "statement_commit": "0fab81ad6fdb3dead6c4ade8e15f0bc2459c0598",
+      "result": "Proved that the inverse binomial transform begins with 1 and 7 and then equals 4k+14, using forward differences."
+    },
+    {
+      "id": "A386314",
+      "proof_commit": "575ae240572427da43dc4a9308b43d704cca990c",
+      "statement_commit": "1ef291693cf8aa815bd58986666ec0cac85c5962",
+      "result": "Proved that the least-eligible reduced Collatz preimage enumeration is a permutation of the positive integers coprime to six, assuming the ordinary Collatz conjecture."
+    },
+    {
+      "id": "A215229",
+      "proof_commit": "c62c61db563b90bc66fa30a1380725733f760702",
+      "statement_commit": "8085c3ba93a847cb4d9abea5837c9ab00b3a1705",
+      "result": "Proved the polynomial, recurrence and generating function for literal six-letter circular squarefree words by a bijection with equality patterns and injective colorings. Colin Barker proposed the identities for R. H. Hardin’s sequence."
+    },
+    {
+      "id": "A215230",
+      "proof_commit": "8a3308c83ab3e6fae20573fafecd202802b65c38",
+      "statement_commit": "63f52574d195706da46b581698164f68529e8f18",
+      "result": "Proved the polynomial, eighth-order recurrence and generating function for R. H. Hardin’s seven-letter circular squarefree words. Exactly 35, 49, 14 and 1 admissible patterns use four, five, six and seven letters. Colin Barker proposed the identities in 2018."
+    },
+    {
+      "id": "A269436",
+      "proof_commit": "ef29a480453e31e9bbb2b1f084787e8ede9422f1",
+      "statement_commit": "81e1adf9798f09f11af396dcd85e05942a59a838",
+      "result": "Proved the counting formula, recurrence and generating function for four-entry arrays whose consecutive repeat values never increase."
+    },
+    {
+      "id": "A362602",
+      "proof_commit": "88d2dd7f9c22b251c152d9c12bfe6cd203d7b01d",
+      "statement_commit": "c46216a097bc0fa7cc3380c209c5c10744bc11f1",
+      "result": "Proved that infinitely many convergent numerators of 2π meet the stated interval condition, using Hurwitz’s theorem, Legendre’s criterion, and bounds on reduced denominators."
+    },
+    {
+      "id": "A269469",
+      "proof_commit": "50fa70f3bd935f713f3d2660894812d91a426f81",
+      "statement_commit": "d544666a63214fbbb86f007d3fa84374515c0953",
+      "result": "Proved the counting polynomial, sixth-order recurrence and generating function for the five-entry repeat condition via a disjoint classification of forbidden tuples."
+    },
+    {
+      "id": "A228767",
+      "proof_commit": "1f1c8e6cc20b1aae06e0184ca1e56148eab1f14f",
+      "statement_commit": "a4482e5b64897f5e6d8f83bd43ed3f008ea3f8a1",
+      "result": "Proved Bruno Berselli’s closed form and rational generating function from the Bernoulli-polynomial input formula in Michel Marcus’s entry."
+    }
+  ]
+}
