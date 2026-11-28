@@ -1,0 +1,18 @@
+Build completed successfully (8987 jobs).
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Formal Conjectures 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+'Erdos124Case.last_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos124Case.all_from_cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos124Case.project_membership' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos124Case.exact_last_exception_upstream' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.R_Erdos124_erdos124_ne_zero_R2.reserve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.R_Erdos124_erdos124_ne_zero_R2.lift_class' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.R_Erdos124_erdos124_ne_zero_R2.main' depends on axioms: [propext, Classical.choice, Quot.sound]
+All seven axiom audits passed.
+Seed: 8,388,608 subsets; total 429,048
+Coverage [52,567, 376,481]; largest gap 52,566
+Missing positive integers: 1,695
+Seed membership bytes SHA-256: f381682325c9c6209da1b4f2c0f6ac52b18d17e50267cafd0871f081063a6354
+19 extensions; minimum overlap margin 126,075
+Tail starts at total 1,024,296,880; next powers [387420489, 1220703125, 2176782336, 1801088541]
+Guaranteed extra length 106,288; required 105,173
