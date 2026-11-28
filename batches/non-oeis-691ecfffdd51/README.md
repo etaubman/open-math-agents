@@ -1,6 +1,6 @@
 # Ten non-OEIS problems — proof batch
 
-Work requested by etaubman on 28 November 2026. This checkpoint contains **nine completed, kernel-verified resolutions**; the final eligible assignment is in progress. The final requested total is ten distinct problems handled by ten distinct subagents, run in waves of at most three.
+Work requested by etaubman on 28 November 2026. This batch contains **ten completed, kernel-verified resolutions: two affirmative proofs and eight counterexamples**. Ten distinct subagents handled the ten selected problems, in waves of at most three concurrent children. Duplicate and off-catalogue exploratory candidates are excluded from this count.
 
 | Problem | Resolution | Verification |
 |---|---|---|
@@ -13,7 +13,7 @@ Work requested by etaubman on 28 November 2026. This checkpoint contains **nine 
 | [mo-440654](https://mathoverflow.net/questions/440654/whether-d-xt-p-tx-x-h-is-increasing-in-t-where-p-th-to-h-is-t) — Monotonicity of proximal displacement | For proper convex extended-real functions, squared displacement of supplied proximal minimizers is nondecreasing. | Lean kernel passed; [audit](verification/mo-440654/proof.log) |
 | [mo-476014](https://mathoverflow.net/questions/476014/an-s-convex-function-lying-between-two-convex-functions) — s-convexity between multiples of a convex function | The function x+1+sqrt(x) is 1/2-convex and lies between x+1 and 2(x+1), but fails ordinary convexity. | Lean kernel passed; [audit](verification/mo-476014/proof.log) |
 | [mo-239951](https://mathoverflow.net/questions/239951/lower-bound-for-smallest-eigenvalue-of-symmetric-doubly-stochastic-metropolis-ha) — A proposed graph transition eigenvalue bound | The degree-defined transition matrix of K4,4 has eigenvalue -3/5, below the proposed -1/2 bound. | Lean kernel passed; [audit](verification/mo-239951/proof.log) |
-
+| [mo-69015](https://mathoverflow.net/questions/69015/maximization-of-a-matrix-product-by-iterative-methods) — Optimization by a matrix iteration | A positive-definite matrix has a fixed point that is not even locally maximal; an invertible two-cycle reduces the optimized value from 2 to 1. | Lean kernel passed; [audit](verification/mo-69015/proof.log) |
 
 ## What is verified
 
@@ -23,7 +23,7 @@ The separate `statements/<id>.lean` files intentionally contain one placeholder 
 
 ## Review status and scope
 
-These are new formalization contributions for this batch, including known answers from source comments and answers. They are not presented as new research discoveries. Upstream statement review and proof acceptance are separate stages and are recorded per item in the manifest. In particular, MO 471006 concerns the literal polynomial formulation, which permits repeated factors; it does not settle the different irreducible-minimal-polynomial question. MO 311259 refutes the main absence-of-defects assertion; it does not supply general determinant or spectral-bound formulas.
+These are checked formalization contributions for this batch, including known answers from source comments and answers. Source attribution is recorded in the reports; no research-novelty claim is made. Upstream statement review and proof acceptance are separate stages and are recorded per item in the manifest. In particular, MO 471006 concerns the literal polynomial formulation, which permits repeated factors; it does not settle the different irreducible-minimal-polynomial question. MO 311259 refutes the main absence-of-defects assertion; it does not supply general determinant or spectral-bound formulas.
 
 Individual reports under `reports/` give the mathematical proof, source mapping, and attribution.
 
@@ -36,7 +36,7 @@ python3 batches/non-oeis-691ecfffdd51/verify.py \
   --runtime /path/to/formal-conjectures \
   --lean /path/to/lean-4.33.1/bin/lean \
   mo-466940 mo-256897 mo-48770 mo-442547 mo-311259 mo-471006 \
-  mo-440654 mo-476014 mo-239951
+  mo-440654 mo-476014 mo-239951 mo-69015
 ```
 
 The runner uses the repository's unmodified static lint, compiles the statement into an isolated import overlay, compiles the exact-target proof with `autoImplicit=false` and `warningAsError=true`, and checks its printed axiom dependencies. These are local lint and kernel checks, not a claim that an upstream CI review has passed.

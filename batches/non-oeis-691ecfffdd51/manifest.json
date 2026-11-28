@@ -4,7 +4,7 @@
   "owner": "etaubman",
   "requested_problems": 10,
   "agents_started": 10,
-  "kernel_verified_count": 9,
+  "kernel_verified_count": 10,
   "lean": "4.33.1",
   "mathlib_commit": "0df444a360eaa60ab8c11dca51a86af692955474",
   "formal_conjectures_commit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
@@ -254,7 +254,17 @@
         "proof_sha256": "6434fccbf77870a5bd1e90d5291cb614c4684c0a97fb72bf58220c07339a0202",
         "statement_sha256": "5d2837bcb9a005a3ce7496d9d5b1645e2535124b92a070e633348a9c2fd79bcb"
       },
-      "upstream_status": "statement review not yet submitted"
+      "upstream_status": "statement PR open; human review pending",
+      "statement_pr": {
+        "id": "mo-440654",
+        "branch": "formalize-mo-440654-691ecfffdd51",
+        "commit": "801b70917c52260b882934f55639fab5d12bfd47",
+        "url": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/21251",
+        "number": 21251,
+        "state": "open",
+        "merged": false,
+        "changed_files": 1
+      }
     },
     {
       "id": "mo-476014",
@@ -282,7 +292,17 @@
         "proof_sha256": "72686685c368c3fa8b93bd773ff1f993fc764dac7ce0897bef2c83b56e2d7295",
         "statement_sha256": "2804159e4c1d38e5e2b8fa7f0651472267e9080e9502c4bf756c73548d228a61"
       },
-      "upstream_status": "statement review not yet submitted"
+      "upstream_status": "statement PR open; human review pending",
+      "statement_pr": {
+        "id": "mo-476014",
+        "branch": "formalize-mo-476014-691ecfffdd51",
+        "commit": "b1af562d0760b50e3385f10f108b50f3f3039b14",
+        "url": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/21258",
+        "number": 21258,
+        "state": "open",
+        "merged": false,
+        "changed_files": 1
+      }
     },
     {
       "id": "mo-239951",
@@ -310,8 +330,62 @@
         "proof_sha256": "e8e9793d7463be09e1da00ec1548600b96636504db1fc0c50babf6190df0fa72",
         "statement_sha256": "7b19f67223d69144e3cfe3f26b88d9f6e8a81074ef5ece6e36c544c10f51508a"
       },
+      "upstream_status": "statement PR open; human review pending",
+      "statement_pr": {
+        "id": "mo-239951",
+        "branch": "formalize-mo-239951-691ecfffdd51",
+        "commit": "a59742168a18e99933aca1eeb38c1064f037b670",
+        "url": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/21264",
+        "number": 21264,
+        "state": "open",
+        "merged": false,
+        "changed_files": 1
+      }
+    },
+    {
+      "id": "mo-69015",
+      "agent": "solver10",
+      "title": "Optimization by a matrix iteration",
+      "outcome": "disproof",
+      "source": "https://mathoverflow.net/questions/69015/maximization-of-a-matrix-product-by-iterative-methods",
+      "result": "A fixed point for a positive-definite matrix is not even a local maximum; an invertible two-cycle decreases the optimized step value from 2 to 1.",
+      "kernel_verified": true,
+      "verification": {
+        "problem_id": "mo-69015",
+        "lean": "4.33.1",
+        "ok": true,
+        "stage": "proof-audit",
+        "theorem": "OMA.disproof",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "returncode": 0,
+        "statement_body_unchanged": true,
+        "verified_by": "solver10",
+        "helper": "solver05 local maximum certificate",
+        "parent_checked_byte_identity": true,
+        "proof_sha256": "db5714b952495518cf1139a46c5c04e32ecb974b0c18a9f634f5802e1d428210",
+        "statement_sha256": "d2ced173472bba8f8abf916549b5d81ab3b1cb032ef1a4d2919fdaa96cb61fe6"
+      },
       "upstream_status": "statement review not yet submitted"
     }
   ],
-  "novelty_note": "This batch records mathematical resolutions and checked formalizations; it makes no claim of ten new research discoveries or upstream acceptance."
+  "novelty_note": "This batch records mathematical resolutions and checked formalizations; it makes no claim of ten new research discoveries or upstream acceptance.",
+  "verification_flags": [
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true"
+  ],
+  "allowed_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "outcomes": {
+    "affirmative_proofs": 2,
+    "counterexamples": 8
+  },
+  "status": "all ten mathematical resolutions kernel verified; statement reviews pending"
 }
