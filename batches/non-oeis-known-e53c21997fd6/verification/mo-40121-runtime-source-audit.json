@@ -1,0 +1,20 @@
+{
+  "mathlib_commit": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "compiled_directly_from_unmodified_pinned_sources": true,
+  "files": [
+    {
+      "relative_source": "Mathlib/SetTheory/ZFC/PSet.lean",
+      "source_sha256": "67c480b5c73efdede91beca021f27df0af01064318cff06c37b277b021264038",
+      "actual_git_blob": "7c20f1bef9f6458a6e18f6b2070b2db8be676794",
+      "expected_git_blob": "7c20f1bef9f6458a6e18f6b2070b2db8be676794",
+      "unmodified": true
+    },
+    {
+      "relative_source": "Mathlib/SetTheory/ZFC/Basic.lean",
+      "source_sha256": "3063d0ae7371fc60adeb609031ceb9582b1726081d1e6cb46637946778d9508b",
+      "actual_git_blob": "2535cff6f31071f59ebb21f3ac1de877b12f8515",
+      "expected_git_blob": "2535cff6f31071f59ebb21f3ac1de877b12f8515",
+      "unmodified": true
+    }
+  ]
+}

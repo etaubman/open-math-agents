@@ -1,0 +1,11 @@
+{
+  "lean_version": "4.33.1",
+  "formal_conjectures_commit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "mathlib_commit": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "mathlib_tag": "v4.33.1",
+  "proof_axiom_allowlist": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

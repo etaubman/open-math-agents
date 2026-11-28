@@ -1,0 +1,5 @@
+'OMA.S_mo_239951.main' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_mo_239951.K44_symmetric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_mo_239951.K44_nonnegative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_mo_239951.K44_row_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_mo_239951.K44_column_sum' depends on axioms: [propext, Classical.choice, Quot.sound]

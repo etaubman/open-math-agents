@@ -1,0 +1,3 @@
+'OMA.S_mo_67775.main' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_mo_67775.chosen_general_position' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_mo_67775.chosen_lifts_dependent' depends on axioms: [propext, Classical.choice, Quot.sound]

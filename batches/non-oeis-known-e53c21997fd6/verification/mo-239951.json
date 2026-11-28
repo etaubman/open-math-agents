@@ -1,0 +1,51 @@
+{
+  "id": "mo-239951",
+  "agent": "problem_03",
+  "title": "Metropolis-Hastings eigenvalue lower bound",
+  "result": "False: the connected complete bipartite graph K4,4 has an eigenvalue -3/5, below -1/2.",
+  "counts_in_primary_batch": true,
+  "known_result": true,
+  "known_answer_author": "Koen",
+  "known_answer_date": "2016-06-08",
+  "source_url": "https://mathoverflow.net/questions/239951/lower-bound-for-smallest-eigenvalue-of-symmetric-doubly-stochastic-metropolis-ha",
+  "source_ref": "turn453340607search0",
+  "platform_kind": "unformalized/open (stale classification; source already answered negatively in 2016)",
+  "standalone_compiled": true,
+  "standalone_compile_exit": 0,
+  "standalone_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "exact_target_audit": "passed",
+  "lint_statement": true,
+  "lint_proof": true,
+  "upstream_submitted": false,
+  "upstream_accepted": false,
+  "files": {
+    "mo-239951.lean": "/workspace/scratch/e53c21997fd6/agents/03/replacement/mo-239951.lean",
+    "ExactCheck.lean": "/workspace/scratch/e53c21997fd6/agents/03/replacement/ExactCheck.lean",
+    "statement-mo-239951.lean": "/workspace/scratch/e53c21997fd6/agents/03/replacement/statement-mo-239951.lean",
+    "proof-mo-239951.lean": "/workspace/scratch/e53c21997fd6/agents/03/replacement/proof-mo-239951.lean",
+    "EXPLANATION.md": "/workspace/scratch/e53c21997fd6/agents/03/replacement/EXPLANATION.md",
+    "source.json": "/workspace/scratch/e53c21997fd6/agents/03/replacement/source.json",
+    "verification.log": "/workspace/scratch/e53c21997fd6/agents/03/replacement/verification.log",
+    "exact-check.log": "/workspace/scratch/e53c21997fd6/agents/03/replacement/exact-check.log",
+    "lint-proof.json": "/workspace/scratch/e53c21997fd6/agents/03/replacement/lint-proof.json",
+    "lint-statement.json": "/workspace/scratch/e53c21997fd6/agents/03/replacement/lint-statement.json"
+  },
+  "sha256": {
+    "mo-239951.lean": "df263f6753e152a14710009daad08e134efb8a8add69ee506f458ee6df450ed7",
+    "statement-mo-239951.lean": "926d91195a25098e3cc805e12a6b16c35ea34194beea6eb0d56d21426a6cf18c",
+    "proof-mo-239951.lean": "f1dbc9e539aaa18de322cc87618b1beb7ee31d0ae5620c92907f023bb11853e0",
+    "ExactCheck.lean": "962dfb3c3d455dad97368058614d3374c8554e8db9dc386a2f469691c0ed3ad2"
+  },
+  "lean_version": "4.33.1",
+  "compiled_on": "2026-11-28T05:43:55.396348+00:00",
+  "exact_target_compile_exit": 0,
+  "exact_target_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

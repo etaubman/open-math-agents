@@ -1,0 +1,33 @@
+{
+  "problem_id": "mo-67775",
+  "title": "Non-singularity of a quadratic matrix: general-position criterion is false",
+  "status": "lean_verified",
+  "theorem": "OMA.S_mo_67775.main",
+  "known_non_open_evidence": "Torsten Ekedahl gives the negative answer on 14 June 2011; the question author acknowledges it. Root independently checked source.",
+  "source_url": "https://mathoverflow.net/questions/67775/non-singularity-of-a-quadratic-matrix",
+  "source_reference": "turn807851387view0",
+  "platform_url": "https://lefttosolve.com/p/mo-67775",
+  "platform_status": "Unformalized; statement review required; no submission by this agent",
+  "scope": "Complete disproof of the expressly asked assertion that six integer vectors in R\u00b3 in linear general position have independent quadratic lifts. No claim to classify all sufficient criteria.",
+  "proof_file": "/workspace/scratch/e53c21997fd6/agents/02/replacement/mo-67775.lean",
+  "exact_check_file": "/workspace/scratch/e53c21997fd6/agents/02/replacement/ExactCheck.lean",
+  "verification_log": "/workspace/scratch/e53c21997fd6/agents/02/replacement/verification.log",
+  "explanation_file": "/workspace/scratch/e53c21997fd6/agents/02/replacement/explanation.md",
+  "lean_version": "4.33.1",
+  "verification_exit_code": 0,
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "proof_sha256": "46ff46c6e57ac478ff89fdc302595f548c6448712dcfe28cd97bbb86f75a7751",
+  "forbidden_features": [],
+  "upstream_duplicate_check": {
+    "query": "mo-67775",
+    "state": "all",
+    "repository_full_name": "GuillaumeBAUD-coder/open-math-agents",
+    "results": 0,
+    "independently_confirmed_by_root": true
+  },
+  "replaces": "mo-103292 (already pending upstream before this batch; retained only as extra)"
+}

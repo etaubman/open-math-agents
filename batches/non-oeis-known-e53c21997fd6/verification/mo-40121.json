@@ -1,0 +1,29 @@
+{
+  "id": "mo-40121",
+  "agent": 5,
+  "title": "Strict ordering on natural numbers",
+  "result": "Irreflexivity, asymmetry and transitivity of actual finite von Neumann set membership, with separate inductive comparison proofs and a proved representation bridge",
+  "known_status": "Textbook result, with known 2010 MathOverflow answer; site generic open/unformalized status is stale",
+  "source": "https://mathoverflow.net/questions/40121/strict-ordering-on-natural-numbers",
+  "known_answer_author": "Peter LeFanu Lumsdaine",
+  "known_answer_date": "2010-09-27",
+  "source_web_ref": "turn379864481view0",
+  "theorem": "OMA.S_mo_40121.main",
+  "lean_version": "4.33.1",
+  "verified_local": true,
+  "root_verified": false,
+  "compiler_exit_code": 0,
+  "axioms": [
+    "propext",
+    "Quot.sound"
+  ],
+  "runtime_overlay": "local-lib/",
+  "runtime_audit": "runtime-source-audit.json",
+  "check_command": "/workspace/scratch/e53c21997fd6/agents/05/check.sh",
+  "proof_file": "/workspace/scratch/e53c21997fd6/agents/05/mo-40121.lean",
+  "explanation": "/workspace/scratch/e53c21997fd6/agents/05/explanation.md",
+  "upstream_submission": null,
+  "external_actions": "No claim, submission or acceptance by agent5",
+  "duplicate_check": "Root coordinator searched upstream pull requests across all states for mo-40121 and reported zero matches before proof work",
+  "proof_sha256": "ae6bfecd6bec14c1c74b273fa4861349307f7728cf084cb34b65e5c6f98ab68b"
+}
