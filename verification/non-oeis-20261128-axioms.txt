@@ -1,0 +1,51 @@
+Lean 4.33.1; Mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+Complete proof axiom audits, preserved from compiler output.
+
+=== mse-3754342 | agent 01 ===
+'OMA.S_mse_3754342.main' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_mse_3754342.denominator_one_two_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_mse_3754342.quotient_one_two_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== mse-2397343 | agent 02 ===
+'OMA.S_mse_2397343.refutation' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== mse-4439933 | agent 03 ===
+'OMA.S_mse_4439933.main' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_mse_4439933.product_equation_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== mo-384388 | agent 04 ===
+'OMA.S_mo_384388.main' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== mo-292809 | agent 05 ===
+'OMA.S_mo_292809.refutation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_mo_292809.refutation_rank_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_mo_292809.no_ordered_cholesky' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== mo-371077 | agent 06 ===
+'OMA.S_mo_371077.main' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_mo_371077.counterexample_normalized' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== mo-91250 | agent 07 ===
+'OMA.S_mo_91250.main' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_mo_91250.dimension_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== mo-375001 | agent 08 ===
+'OMA.S_mo_375001.main' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== mo-16670 | agent 09 ===
+'OMA.S_mo_16670.refutation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_mo_16670.compatible_infinite' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== mo-88509 | agent 10 ===
+'OMA.S_mo_88509.main' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_mo_88509.blockExample_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_mo_88509.blockExample_nonsingular' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== BONUS: mo-229028 (not counted among ten) ===
+'OMA.S_mo_229028.refutation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_mo_229028.not_log_concave_on' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== BONUS: mse-4265952 (not counted among ten) ===
+'OMA.S_mse_4265952.main' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_mse_4265952.vertex_centroid_refutation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_mse_4265952.vertices_strictly_convex' depends on axioms: [propext, Classical.choice, Quot.sound]

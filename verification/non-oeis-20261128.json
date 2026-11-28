@@ -1,0 +1,498 @@
+{
+  "completed_at_utc": "2026-11-28T05:11:15.274698+00:00",
+  "requested_solving_agents": 10,
+  "distinct_solving_agents_spawned": 10,
+  "concurrency": "Agents were run in waves; maximum three simultaneous solving subagents.",
+  "selected_problem_count": 10,
+  "source_counts": {
+    "Mathematics Stack Exchange": 3,
+    "MathOverflow": 7,
+    "OEIS": 0
+  },
+  "additional_verified_results": 2,
+  "compiler": {
+    "name": "Lean",
+    "version": "4.33.1",
+    "commit": "819816b2e0a3bf405af45ae5c7af2491d8f5bee6"
+  },
+  "mathlib_commit": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "formal_conjectures_commit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "allowed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "publication": {
+    "review_prs_open": 10,
+    "review_prs_merged": 0,
+    "upstream_proofs_accepted": 0,
+    "note": "Complete proofs are published in the user fork. Upstream PRs contain statement-only translation reviews, each with the single required placeholder. Acceptance and points are not claimed."
+  },
+  "novelty_note": "Includes attributed formalizations of known source-comment constructions; no claim of ten new research discoveries.",
+  "results": [
+    {
+      "agent": "/root/problem01",
+      "problem_id": "mse-3754342",
+      "title": "Decimal denominator iteration",
+      "result_type": "counterexample",
+      "source_url": "https://math.stackexchange.com/questions/3754342",
+      "result": "Start 1/2: denominator becomes 5/2 and quotient becomes 2/5, then both remain constant.",
+      "scope": "Refutes the denominator-irrationality conjecture; does not settle the separate numerator iteration.",
+      "proof_file": "verified/mse-3754342.lean",
+      "proof_sha256": "448baca33e47add74b059e420ea632ccfad11739d03c729e0a0f0c704784a3c1",
+      "immutable_proof_url": "https://github.com/etaubman/open-math-agents/blob/9edad6d99243fcf2efcd138e98e811d42dc09938/verified/mse-3754342.lean",
+      "proof_declaration": "OMA.S_mse_3754342.main",
+      "kernel_verified": true,
+      "statement_compiles": true,
+      "statement_lint_passed": true,
+      "axiom_audits": [
+        {
+          "declaration": "OMA.S_mse_3754342.main",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "declaration": "OMA.S_mse_3754342.denominator_one_two_limit",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "declaration": "OMA.S_mse_3754342.quotient_one_two_limit",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      ],
+      "review": {
+        "id": "mse-3754342",
+        "number": 20423,
+        "url": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/20423",
+        "title": "mse-3754342",
+        "state": "open",
+        "merged": false,
+        "changed_files": 1,
+        "head_sha": "98fb5989fec4e0ee5324afd01d7d0d43ab44edeb"
+      }
+    },
+    {
+      "agent": "/root/problem02",
+      "problem_id": "mse-2397343",
+      "title": "2-in-3 SAT versus Gaussian elimination",
+      "result_type": "counterexample",
+      "source_url": "https://math.stackexchange.com/questions/2397343",
+      "result": "Five clauses on six variables admit a mod-3 solution but no Boolean solution.",
+      "scope": "Refutes the proposed equivalence; makes no P versus NP claim.",
+      "proof_file": "verified/mse-2397343.lean",
+      "proof_sha256": "8b3176675a33e5647d577b224fa5c10d1d93fcb226496d401ae3734e6f863391",
+      "immutable_proof_url": "https://github.com/etaubman/open-math-agents/blob/9edad6d99243fcf2efcd138e98e811d42dc09938/verified/mse-2397343.lean",
+      "proof_declaration": "OMA.S_mse_2397343.refutation",
+      "kernel_verified": true,
+      "statement_compiles": true,
+      "statement_lint_passed": true,
+      "axiom_audits": [
+        {
+          "declaration": "OMA.S_mse_2397343.refutation",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      ],
+      "review": {
+        "id": "mse-2397343",
+        "number": 20313,
+        "url": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/20313",
+        "title": "mse-2397343",
+        "state": "open",
+        "merged": false,
+        "changed_files": 1,
+        "head_sha": "636fe169e63ec9c46248ea9b22c561f71bb53344"
+      }
+    },
+    {
+      "agent": "/root/problem03",
+      "problem_id": "mse-4439933",
+      "title": "Finite-product derivative equation",
+      "result_type": "theorem",
+      "source_url": "https://math.stackexchange.com/questions/4439933",
+      "result": "Exact scalar ODE equivalence plus explicit exponential-integral solutions and uniqueness for every real initial value on regular open intervals.",
+      "scope": "The undivided equivalence holds everywhere; the explicit divided formula requires B-A nowhere zero on the interval.",
+      "proof_file": "verified/mse-4439933.lean",
+      "proof_sha256": "89e8900c9fe326dfea1fd0d6b50d51103c50ae4bba1b2ff894c7dc1015b6d405",
+      "immutable_proof_url": "https://github.com/etaubman/open-math-agents/blob/9edad6d99243fcf2efcd138e98e811d42dc09938/verified/mse-4439933.lean",
+      "proof_declaration": "OMA.S_mse_4439933.main",
+      "kernel_verified": true,
+      "statement_compiles": true,
+      "statement_lint_passed": true,
+      "axiom_audits": [
+        {
+          "declaration": "OMA.S_mse_4439933.main",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "declaration": "OMA.S_mse_4439933.product_equation_iff",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      ],
+      "review": {
+        "id": "mse-4439933",
+        "number": 20446,
+        "url": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/20446",
+        "title": "mse-4439933",
+        "state": "open",
+        "merged": false,
+        "changed_files": 1,
+        "head_sha": "ec7789f79dd4f25420a23ba7e8cc0318433ab46e"
+      }
+    },
+    {
+      "agent": "/root/problem04",
+      "problem_id": "mo-384388",
+      "title": "Weighted Catalan recurrence bounds",
+      "result_type": "theorem",
+      "source_url": "https://mathoverflow.net/questions/384388",
+      "result": "For alpha>=0: 0<=C_n<=Catalan_n*(n!)^alpha<=4^n*(n!)^alpha/(n+1); C_n>=2^(n-1)*(n!)^alpha for n>=1.",
+      "scope": "Uniform bounds for every nonnegative real alpha, not sharp asymptotics; alpha=0 equals the Catalan numbers.",
+      "proof_file": "verified/mo-384388.lean",
+      "proof_sha256": "c2197d92cdacf9d2ad1702aebec9f949019eccf0024670fabd262f0ee2f65bfb",
+      "immutable_proof_url": "https://github.com/etaubman/open-math-agents/blob/9edad6d99243fcf2efcd138e98e811d42dc09938/verified/mo-384388.lean",
+      "proof_declaration": "OMA.S_mo_384388.main",
+      "kernel_verified": true,
+      "statement_compiles": true,
+      "statement_lint_passed": true,
+      "axiom_audits": [
+        {
+          "declaration": "OMA.S_mo_384388.main",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      ],
+      "review": {
+        "id": "mo-384388",
+        "number": 20453,
+        "url": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/20453",
+        "title": "mo-384388",
+        "state": "open",
+        "merged": false,
+        "changed_files": 1,
+        "head_sha": "7b85068c345239956599756d6de61ba4c3161a7b"
+      }
+    },
+    {
+      "agent": "/root/problem05",
+      "problem_id": "mo-292809",
+      "title": "Signs of successive principal minors",
+      "result_type": "counterexample",
+      "source_url": "https://mathoverflow.net/questions/292809",
+      "result": "The rational matrix diag(1,-1) has nonzero leading minors but D2/D1=D2*D1=-1.",
+      "scope": "Main refutes the nonsingular ratio claim over ordered number fields; supplemental theorem covers the rank-r product formulation.",
+      "proof_file": "verified/mo-292809.lean",
+      "proof_sha256": "44acce6abd080c5ffb54bdee0451e2c5ade07cb22f2a46cea2475978ccde63b3",
+      "immutable_proof_url": "https://github.com/etaubman/open-math-agents/blob/9edad6d99243fcf2efcd138e98e811d42dc09938/verified/mo-292809.lean",
+      "proof_declaration": "OMA.S_mo_292809.refutation",
+      "kernel_verified": true,
+      "statement_compiles": true,
+      "statement_lint_passed": true,
+      "axiom_audits": [
+        {
+          "declaration": "OMA.S_mo_292809.refutation",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "declaration": "OMA.S_mo_292809.refutation_rank_product",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "declaration": "OMA.S_mo_292809.no_ordered_cholesky",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      ],
+      "review": {
+        "id": "mo-292809",
+        "number": 20558,
+        "url": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/20558",
+        "title": "mo-292809",
+        "state": "open",
+        "merged": false,
+        "changed_files": 1,
+        "head_sha": "7288729809c18344705b126705f528b4b4dfe5f1"
+      }
+    },
+    {
+      "agent": "/root/problem06",
+      "problem_id": "mo-371077",
+      "title": "Logarithmic-derivative bound",
+      "result_type": "counterexample",
+      "source_url": "https://mathoverflow.net/questions/371077",
+      "result": "P(z)=(2z-1)/3 has unit-circle maximum 1, but at z=1 the proposed left side is 2 and its upper bound is 2/3.",
+      "scope": "Full universal claim for nonzero complex polynomials with the stated normalization; every assumption is checked.",
+      "proof_file": "verified/mo-371077.lean",
+      "proof_sha256": "a56a385849f2b1c1a613ff061c325ee265a50ba76d46f6c548c26939c5e68348",
+      "immutable_proof_url": "https://github.com/etaubman/open-math-agents/blob/9edad6d99243fcf2efcd138e98e811d42dc09938/verified/mo-371077.lean",
+      "proof_declaration": "OMA.S_mo_371077.main",
+      "kernel_verified": true,
+      "statement_compiles": true,
+      "statement_lint_passed": true,
+      "axiom_audits": [
+        {
+          "declaration": "OMA.S_mo_371077.main",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "declaration": "OMA.S_mo_371077.counterexample_normalized",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      ],
+      "review": {
+        "id": "mo-371077",
+        "number": 20564,
+        "url": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/20564",
+        "title": "mo-371077",
+        "state": "open",
+        "merged": false,
+        "changed_files": 1,
+        "head_sha": "adf6d432e6f83f68e49f0c4852cd4a84796b37b3"
+      }
+    },
+    {
+      "agent": "/root/problem07",
+      "problem_id": "mo-91250",
+      "title": "Dominant-matrix determinant bound",
+      "result_type": "theorem",
+      "source_url": "https://mathoverflow.net/questions/91250",
+      "result": "For each positive dimension n, K=n suffices; a nonzero B entry gives a 1-by-1 witness, and B=0 uses all of A.",
+      "scope": "Dimension-dependent sufficient threshold; no uniform-in-dimension constant or general K=2 claim.",
+      "proof_file": "verified/mo-91250.lean",
+      "proof_sha256": "cce896acc194572619879ac9e610ffe6f783cd10cbd11ff8b873dc7401364448",
+      "immutable_proof_url": "https://github.com/etaubman/open-math-agents/blob/9edad6d99243fcf2efcd138e98e811d42dc09938/verified/mo-91250.lean",
+      "proof_declaration": "OMA.S_mo_91250.main",
+      "kernel_verified": true,
+      "statement_compiles": true,
+      "statement_lint_passed": true,
+      "axiom_audits": [
+        {
+          "declaration": "OMA.S_mo_91250.main",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "declaration": "OMA.S_mo_91250.dimension_threshold",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      ],
+      "review": {
+        "id": "mo-91250",
+        "number": 20478,
+        "url": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/20478",
+        "title": "mo-91250",
+        "state": "open",
+        "merged": false,
+        "changed_files": 1,
+        "head_sha": "18693ecac6e5a65050b3b8a828ff61154e50850a"
+      }
+    },
+    {
+      "agent": "/root/problem08",
+      "problem_id": "mo-375001",
+      "title": "First agreement of matrix power orbits",
+      "result_type": "counterexample",
+      "source_url": "https://mathoverflow.net/questions/375001",
+      "result": "For every positive n, two nonnegative substochastic matrix orbits first agree at n with nonzero value and agree forever thereafter.",
+      "scope": "Dimension is n+1; counterexamples exist above every fixed numerical threshold for n. Additional dimension-dependent assumptions are not addressed.",
+      "proof_file": "verified/mo-375001.lean",
+      "proof_sha256": "dd36d4f24e7cf8e84ea637536133ee438aeeb572e599ad29dd3ccfe92304be48",
+      "immutable_proof_url": "https://github.com/etaubman/open-math-agents/blob/9edad6d99243fcf2efcd138e98e811d42dc09938/verified/mo-375001.lean",
+      "proof_declaration": "OMA.S_mo_375001.main",
+      "kernel_verified": true,
+      "statement_compiles": true,
+      "statement_lint_passed": true,
+      "axiom_audits": [
+        {
+          "declaration": "OMA.S_mo_375001.main",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      ],
+      "review": {
+        "id": "mo-375001",
+        "number": 20497,
+        "url": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/20497",
+        "title": "mo-375001",
+        "state": "open",
+        "merged": false,
+        "changed_files": 1,
+        "head_sha": "138d1772937a73adbc418c33ec134a318c655917"
+      }
+    },
+    {
+      "agent": "/root/problem09",
+      "problem_id": "mo-16670",
+      "title": "Perron eigenvector finiteness",
+      "result_type": "counterexample",
+      "source_url": "https://mathoverflow.net/questions/16670",
+      "result": "B_m=[[1,m],[0,0]] form an infinite compatible family with eigenvalue 1 and probability Perron vector (1,0), even in dimension two.",
+      "scope": "Uses the zero coordinates explicitly allowed in the question; does not address the additional irreducible variant.",
+      "proof_file": "verified/mo-16670.lean",
+      "proof_sha256": "a4497b387337572fc97e8370f839cedb8aee0926d2c2e77d60bc0a53aae83643",
+      "immutable_proof_url": "https://github.com/etaubman/open-math-agents/blob/9edad6d99243fcf2efcd138e98e811d42dc09938/verified/mo-16670.lean",
+      "proof_declaration": "OMA.S_mo_16670.refutation",
+      "kernel_verified": true,
+      "statement_compiles": true,
+      "statement_lint_passed": true,
+      "axiom_audits": [
+        {
+          "declaration": "OMA.S_mo_16670.refutation",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "declaration": "OMA.S_mo_16670.compatible_infinite",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      ],
+      "review": {
+        "id": "mo-16670",
+        "number": 20521,
+        "url": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/20521",
+        "title": "mo-16670",
+        "state": "open",
+        "merged": false,
+        "changed_files": 1,
+        "head_sha": "d0d92ea2032d820da5b0c9a195285fa4ac33c1b5"
+      }
+    },
+    {
+      "agent": "/root/problem10",
+      "problem_id": "mo-88509",
+      "title": "Minimum rank with nonsingular antisymmetric part",
+      "result_type": "theorem",
+      "source_url": "https://mathoverflow.net/questions/88509",
+      "result": "Odd dimensions are impossible; for real matrices of size 2k the minimum rank is exactly k.",
+      "scope": "Explicitly chooses the real-field interpretation because the source leaves its field unspecified.",
+      "proof_file": "verified/mo-88509.lean",
+      "proof_sha256": "c56964c8f9cac5dbe29098dedc2ac6f3186e2326ac6e4bf3f56377da73c2dd70",
+      "immutable_proof_url": "https://github.com/etaubman/open-math-agents/blob/9edad6d99243fcf2efcd138e98e811d42dc09938/verified/mo-88509.lean",
+      "proof_declaration": "OMA.S_mo_88509.main",
+      "kernel_verified": true,
+      "statement_compiles": true,
+      "statement_lint_passed": true,
+      "axiom_audits": [
+        {
+          "declaration": "OMA.S_mo_88509.main",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "declaration": "OMA.S_mo_88509.blockExample_rank",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "declaration": "OMA.S_mo_88509.blockExample_nonsingular",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      ],
+      "review": {
+        "id": "mo-88509",
+        "number": 20535,
+        "url": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/20535",
+        "title": "mo-88509",
+        "state": "open",
+        "merged": false,
+        "changed_files": 1,
+        "head_sha": "d6db7b59ba275b312eb6de23a96307d6320e3b47"
+      }
+    }
+  ],
+  "bonuses": [
+    {
+      "problem_id": "mo-229028",
+      "result": "Known log-concavity counterexample 1+x+x^2, attributed to David E. Speyer.",
+      "kernel_verified": true,
+      "proof_file": "verified/mo-229028.lean",
+      "proof_sha256": "7c9ad89c5a8a03119a025465f45397dcbe45b66fe0c7350d3387ce60567516c9",
+      "immutable_proof_url": "https://github.com/etaubman/open-math-agents/blob/9edad6d99243fcf2efcd138e98e811d42dc09938/verified/mo-229028.lean",
+      "excluded_from_main_ten": true,
+      "reason": "Pre-existing pending upstream submission; the same agent solved a fresh replacement.",
+      "existing_review_url": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/17068"
+    },
+    {
+      "problem_id": "mse-4265952",
+      "result": "Exact convex pentagon counterexample, including area and vertex centroid conventions.",
+      "kernel_verified": true,
+      "proof_file": "verified/mse-4265952.lean",
+      "proof_sha256": "db1aa67b6411bb3e3c400f5771e550643c11a6c63d50d13cfe5b698a9b354e04",
+      "immutable_proof_url": "https://github.com/etaubman/open-math-agents/blob/9edad6d99243fcf2efcd138e98e811d42dc09938/verified/mse-4265952.lean",
+      "excluded_from_main_ten": true,
+      "reason": "Pre-existing pending upstream submission; the same agent solved a fresh replacement.",
+      "existing_review_url": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/14938"
+    }
+  ]
+}
